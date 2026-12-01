@@ -702,6 +702,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#Component"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Component"/>
         <rdfs:comment xml:lang="en">Superclass for TopNodes and BottomNodes classification (HG003, HG004, HG005)</rdfs:comment>
+            <rdfs:label xml:lang="en">connected with</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -716,6 +717,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">BottomNodeDesignation flowsFrom TopNodeDesignation</rdfs:comment>
         <rdfs:label xml:lang="de">fließtVon</rdfs:label>
+            <rdfs:label xml:lang="en">flows from</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -728,6 +730,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">TopNodeDesignation flowsTo BottomNodeDesignation</rdfs:comment>
+            <rdfs:label xml:lang="en">flows to</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -741,6 +744,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#AreaCode"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an area code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG106 and KG106.</rdfs:comment>
+            <rdfs:label xml:lang="en">has area code</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -754,6 +758,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Person"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI205 and KI205.</rdfs:comment>
+            <rdfs:label xml:lang="en">has assessor</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -767,6 +772,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#BackflowPrevention"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a backflow prevention. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI109 and KI109.</rdfs:comment>
+            <rdfs:label xml:lang="en">has backflow prevention</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -776,6 +782,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:ObjectProperty rdf:about="https://l-jamora.github.io/m150-onto#hasBasicData">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its basic data. Characteristics: irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has basic data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -789,6 +796,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#CameraSystem"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a camera system. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI006 and KI006.</rdfs:comment>
+            <rdfs:label xml:lang="en">has camera system used</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -802,6 +810,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#CatchmentAreaCode"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a catchment area code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG107 and KG107.</rdfs:comment>
+            <rdfs:label xml:lang="en">has catchment area code</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -815,6 +824,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Person"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a person. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ205 and KZ205.</rdfs:comment>
+            <rdfs:label xml:lang="en">has classifier</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -828,6 +838,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Cleaning"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a cleaning. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI107 and KI107.</rdfs:comment>
+            <rdfs:label xml:lang="en">has cleaning</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -841,6 +852,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Person"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI001 and KI001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has client</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -854,6 +866,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#CodingSystem"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a coding system. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI005 and KI005.</rdfs:comment>
+            <rdfs:label xml:lang="en">has coding system</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -867,6 +880,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Organization"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an organization. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI111 and KI111.</rdfs:comment>
+            <rdfs:label xml:lang="en">has company</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -878,6 +892,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its condition data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -891,6 +906,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#CoordinateSystem"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a coordinate system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP002.</rdfs:comment>
+            <rdfs:label xml:lang="en">has coordinate system</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -904,6 +920,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#DataStatus"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has data status</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -917,6 +934,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#DistrictCode"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a district code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG103 and KG103.</rdfs:comment>
+            <rdfs:label xml:lang="en">has district code</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -930,6 +948,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#District"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a district. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG104 and KG104.</rdfs:comment>
+            <rdfs:label xml:lang="en">has district name</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -943,6 +962,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ElevationAccuracy"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an elevation accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP009.</rdfs:comment>
+            <rdfs:label xml:lang="en">has elevation accuracy</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -956,6 +976,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ElevationSystem"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an elevation system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP010.</rdfs:comment>
+            <rdfs:label xml:lang="en">has elevation system</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -969,6 +990,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#FloodArea"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a flood area. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG406 and KG406.</rdfs:comment>
+            <rdfs:label xml:lang="en">has flood area</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -982,6 +1004,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#FloodingFrequency"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a flooding frequency. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG408 and KG408.</rdfs:comment>
+            <rdfs:label xml:lang="en">has flooding frequency</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -992,6 +1015,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its geometry object data. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry object data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1005,6 +1029,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#GeometryObjectIdentification"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a geometry object identification. Subproperty of hasGeometryObjectData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GO002.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry object identifier</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1018,6 +1043,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#GeometryObjectType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a geometry object type. Subproperty of hasGeometryObjectData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GO003.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry object type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1029,6 +1055,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its geometry point data. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry point data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1042,6 +1069,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Groundwater"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a groundwater. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG405 and KG405.</rdfs:comment>
+            <rdfs:label xml:lang="en">has groundwater level</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1055,6 +1083,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Photo"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a photo. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ009 and KZ009.</rdfs:comment>
+            <rdfs:label xml:lang="en">has image name</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1066,6 +1095,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its inspection data. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has inspection data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1079,6 +1109,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#InspectionReason"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an inspection reason. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI004 and KI004.</rdfs:comment>
+            <rdfs:label xml:lang="en">has inspection reason</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1092,6 +1123,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#InspectionType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an inspection type. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI103 and KI103.</rdfs:comment>
+            <rdfs:label xml:lang="en">has inspection type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1106,6 +1138,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Person"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a person. Subproperty of hasInspectionData. Inverse of isInspectorIn. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI112 and KI112.</rdfs:comment>
+            <rdfs:label xml:lang="en">has inspector</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1120,6 +1153,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a material. Subproperty of hasBasicData. Inverse of isMaterialOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG304 and KG304.</rdfs:comment>
+            <rdfs:label xml:lang="en">has material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1131,6 +1165,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its measurement data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has measurement data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1144,6 +1179,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#MeasurementValueType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a measurement value type. Subproperty of hasMeasurementData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HM002.</rdfs:comment>
+            <rdfs:label xml:lang="en">has measurement value type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1157,6 +1193,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#MunicipalityCode"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a municipality code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG105 and KG105.</rdfs:comment>
+            <rdfs:label xml:lang="en">has municipality code</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1168,6 +1205,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its node basic data. Subproperty of hasBasicData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node basic data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1181,6 +1219,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG320.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node bench material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1194,6 +1233,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG317.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node channel material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1207,6 +1247,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Shape"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG316.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node channel shape</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1220,6 +1261,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ClimbingAid"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a climbing aid. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG323.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node climbing aid</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1233,6 +1275,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ClimbingAidMaterial"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a climbing aid material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG325.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node climbing aid material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1244,6 +1287,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its node condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node condition data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1257,6 +1301,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#LocalizedRepairNode"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a localized repair node. Subproperty of hasNodeConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KZ016.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node condition localized repair</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1270,6 +1315,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#CoverClass"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a cover class. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG312.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node cover class</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1283,6 +1329,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG311.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node cover material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1296,6 +1343,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Shape"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG310.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node cover shape</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1309,6 +1357,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#AmbientAir"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an ambient air. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI121.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection ambient air</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1322,6 +1371,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#AmbientPhoto"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an ambient photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI122.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection ambient photo</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1335,6 +1385,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#CircumferentialReferencePoint"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a circumferential reference point. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI102.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection circumferential reference point</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1346,6 +1397,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its node inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1359,6 +1411,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#DigitalPhoto"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a digital photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI118.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection digital photo name</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1372,6 +1425,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#VerticalReferencePoint"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a vertical reference point. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI101.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection vertical reference point</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1385,6 +1439,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#InternalProtection"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an internal protection. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG321.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node internal protection</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1398,6 +1453,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG322.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node internal protection material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1411,6 +1467,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Shape"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG307.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node manhole shape</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1424,6 +1481,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#MeasurementTechnology"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a measurement technology. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG326.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node measurement technology</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1437,6 +1495,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#NodeStructureComponent"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a node structure component. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure component</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1448,6 +1507,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its node structure data. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1461,6 +1521,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a material. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA002.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1474,6 +1535,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Shape"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a shape. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA007.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure shape</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1487,6 +1549,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#NodeStructureType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a structure type. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG306.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1500,6 +1563,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#NodeType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a node type. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG305.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1513,6 +1577,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#OperationalStatus"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an operational status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG401 and KG401.</rdfs:comment>
+            <rdfs:label xml:lang="en">has operational status</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1526,6 +1591,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Orientation"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an orientation. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP102.</rdfs:comment>
+            <rdfs:label xml:lang="en">has orientation</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1539,6 +1605,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Ownership"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an ownership. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG402 and KG402.</rdfs:comment>
+            <rdfs:label xml:lang="en">has owner</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1552,6 +1619,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#PhotoStorageMedium"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a photo storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI117 and KI117.</rdfs:comment>
+            <rdfs:label xml:lang="en">has photo storage medium</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1562,6 +1630,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasBasicData"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its pipe section basic data. Subproperty of hasBasicData. Characteristics: irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section basic data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1575,6 +1644,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#BeddingType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a bedding type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG411.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section bedding type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1587,6 +1657,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its pipe section bottom node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionTopNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG004.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section bottom node designation</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1598,6 +1669,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its pipe section condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section condition data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1611,6 +1683,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#LocalizedRepairSewer"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a localized repair sewer. Subproperty of hasPipeSectionConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HZ016.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section condition localized repair</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1623,6 +1696,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#FlowingDirection"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a flowing direction. Subproperty of hasPipeSectionBasicData. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG008.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section connecting pipe stationing direction</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1635,6 +1709,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its pipe section end point designation. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG005.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section end point designation</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1648,6 +1723,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#NodeType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a node type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG010.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section end point type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1659,6 +1735,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its pipe section inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section inspection data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1671,6 +1748,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#FlowingDirection"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a flowing direction. Subproperty of hasPipeSectionInspectionData. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HI101.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section inspection direction</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1684,6 +1762,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#PipeSectionInspectionReferencePointStart"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a pipe section inspection start reference point. Subproperty of hasPipeSectionInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HI102.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section inspection reference point start</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1697,6 +1776,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ObjectType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to an object type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG006.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section object type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1710,6 +1790,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ProfileLining"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a profile lining. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG308.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section profile lining</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1723,6 +1804,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a material. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG309.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section profile lining material</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1736,6 +1818,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ProfileType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a profile type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG305.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section profile type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1749,6 +1832,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#DataStatus"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a data status. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG315.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section status profile detail</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1760,6 +1844,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to its pipe section top node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionBottomNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG003.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section top node designation</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1773,6 +1858,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#PipeSectionType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a pipe section type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG313.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1786,6 +1872,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#PointTypeInCircularArc"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a point type in circular arc. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP101.</rdfs:comment>
+            <rdfs:label xml:lang="en">has point type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1799,6 +1886,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#PositionAccuracy"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a position accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP008.</rdfs:comment>
+            <rdfs:label xml:lang="en">has positional accuracy</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1812,6 +1900,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ProcessingStatus"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a processing status. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI007 and KI007.</rdfs:comment>
+            <rdfs:label xml:lang="en">has processing status</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1825,6 +1914,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#ReferenceReport"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a reference report. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI201, KI201, HZ201 and KZ201.</rdfs:comment>
+            <rdfs:label xml:lang="en">has report</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1838,6 +1928,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Person"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI203, KI203, HZ203 and KZ203.</rdfs:comment>
+            <rdfs:label xml:lang="en">has reporter</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1849,6 +1940,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <owl:inverseOf rdf:resource="https://l-jamora.github.io/m150-onto#isRoleOf"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a role. Inverse of isRoleOf.</rdfs:comment>
+            <rdfs:label xml:lang="en">has role</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1863,6 +1955,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#SewerType"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a sewer type. Subproperty of hasBasicData. Inverse of isSewerTypeOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG301 and KG301.</rdfs:comment>
+            <rdfs:label xml:lang="en">has sewer type</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1876,6 +1969,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#SewerUsage"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a sewer usage. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG302 and KG302.</rdfs:comment>
+            <rdfs:label xml:lang="en">has sewer usage</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1889,6 +1983,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Person"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI113 and KI113.</rdfs:comment>
+            <rdfs:label xml:lang="en">has site management</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1902,6 +1997,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#SoilGroup"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a soil group. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG409 and KG409.</rdfs:comment>
+            <rdfs:label xml:lang="en">has soil group</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1915,6 +2011,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#DataStatus"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG407 and KG407.</rdfs:comment>
+            <rdfs:label xml:lang="en">has status data</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1928,6 +2025,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#StreetCode"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a street code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG101 and KG101.</rdfs:comment>
+            <rdfs:label xml:lang="en">has street code</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1942,6 +2040,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Street"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a street. Subproperty of hasBasicData. Inverse of isStreetOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG102 and KG102.</rdfs:comment>
+            <rdfs:label xml:lang="en">has street name</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1955,6 +2054,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#TrafficAreaLocation"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a location in traffic area. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG404 and KG404.</rdfs:comment>
+            <rdfs:label xml:lang="en">has traffic area</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1968,6 +2068,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#TreatmentPlant"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a treatment plant. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG108 and KG108.</rdfs:comment>
+            <rdfs:label xml:lang="en">has treatment plant number</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1981,6 +2082,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#VideoFile"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a video file. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI116 and KI116.</rdfs:comment>
+            <rdfs:label xml:lang="en">has video filename</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -1994,6 +2096,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#VideoStorageMedium"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a video storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI114 and KI114.</rdfs:comment>
+            <rdfs:label xml:lang="en">has video storage medium</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2007,6 +2110,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#VideoStorageMedium"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a video storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI115 and KI115.</rdfs:comment>
+            <rdfs:label xml:lang="en">has video storage medium name</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2020,6 +2124,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#WaterProtectionZone"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a water protection zone. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG403 and KG403.</rdfs:comment>
+            <rdfs:label xml:lang="en">has water protection zone</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2033,6 +2138,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Weather"/>
         <rdfs:comment xml:lang="en">Object property relating an individual to a weather. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI106 and KI106.</rdfs:comment>
+            <rdfs:label xml:lang="en">has weather</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2045,6 +2151,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Report"/>
         <rdfs:comment xml:lang="en">Used in Class Inspection (Template: [Individual:Inspection[HG001]] inspects [Individual:PipeSection[HG001]])</rdfs:comment>
+            <rdfs:label xml:lang="en">inspected in</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2058,6 +2165,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#Report"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Component"/>
         <rdfs:comment xml:lang="en">Inverse of inspectedIn</rdfs:comment>
+            <rdfs:label xml:lang="en">inspects</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2071,6 +2179,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:comment xml:lang="en">Used for HG012 (Kind von/Child Of [Pipe])</rdfs:comment>
         <rdfs:comment xml:lang="en">Used in Class Condition (Template: &quot;Condition[HG001]_[ConditionStation]_[Code]&quot; isChildOf Inspection)</rdfs:comment>
         <rdfs:comment xml:lang="en">Used in Geometry Objects and Points</rdfs:comment>
+            <rdfs:label xml:lang="en">is child of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2083,6 +2192,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#Person"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#InspectionReport"/>
         <rdfs:comment xml:lang="en">Object property relating a person to an inspection report. Inverse of hasInspector. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">is inspector in</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2095,6 +2205,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#Material"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Component"/>
         <rdfs:comment xml:lang="en">Object property relating a material to a component. Inverse of hasMaterial. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">is material of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2105,6 +2216,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:comment xml:lang="en">Inverse of isChildOf</rdfs:comment>
+            <rdfs:label xml:lang="en">is parent of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2116,6 +2228,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
         <rdfs:comment xml:lang="en">Object property relating a role to another individual. Inverse of hasRole. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">is role of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2128,6 +2241,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#SewerType"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Component"/>
         <rdfs:comment xml:lang="en">Object property relating a sewer type to a component. Inverse of hasSewerType. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">is sewer type of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2140,6 +2254,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#Street"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Component"/>
         <rdfs:comment xml:lang="en">Object property relating a street to a component. Inverse of hasStreetName. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+            <rdfs:label xml:lang="en">is street of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2152,6 +2267,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:range rdf:resource="https://l-jamora.github.io/m150-onto#Geometry"/>
         <rdfs:comment xml:lang="en">A Component is renderedBy a Geometry</rdfs:comment>
+            <rdfs:label xml:lang="en">rendered by</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2164,6 +2280,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:domain rdf:resource="https://l-jamora.github.io/m150-onto#Geometry"/>
         <rdfs:comment xml:lang="en">Inverse of renderedBy</rdfs:comment>
+            <rdfs:label xml:lang="en">renders</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -2185,6 +2302,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its alternative designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG002 and KG002.</rdfs:comment>
+            <rdfs:label xml:lang="en">has alternative designation</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2195,6 +2313,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its assessment class as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI216 and KI216.</rdfs:comment>
+            <rdfs:label xml:lang="en">has assessment class</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2205,6 +2324,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its assessment date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI204 and KI204.</rdfs:comment>
+            <rdfs:label xml:lang="en">has assessment date</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2214,6 +2334,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasBasicDataProperty">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its basic data property as a value as a literal.</rdfs:comment>
+            <rdfs:label xml:lang="en">has basic data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2224,6 +2345,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its camera specific data placeholder as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ997 and KZ997.</rdfs:comment>
+            <rdfs:label xml:lang="en">has camera specific data placeholder</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2234,6 +2356,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its characterization1 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ014 and KZ014.</rdfs:comment>
+            <rdfs:label xml:lang="en">has characterization 1</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2244,6 +2367,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its characterization2 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ015 and KZ015.</rdfs:comment>
+            <rdfs:label xml:lang="en">has characterization 2</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2254,6 +2378,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its classification date as a value of type xsd:dateTime. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ204 and KZ204.</rdfs:comment>
+            <rdfs:label xml:lang="en">has classification date</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2264,6 +2389,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition class operational safety as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ208 and KZ208.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition class operational safety</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2274,6 +2400,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition class structural stability as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ207 and KZ207.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition class structural stability</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2284,6 +2411,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition class tightness as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ206 and KZ206.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition class tightness</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2294,6 +2422,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition code as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ002 and KZ002.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition code</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2303,6 +2432,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasConditionDataProperty">
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition data property as a value as a literal. Subproperty of hasInspectionDataProperty.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2313,6 +2443,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI211 and KI211.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition points operational safety</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2323,6 +2454,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI210 and KI210.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition points structural stability</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2333,6 +2465,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its condition points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI209 and KI209.</rdfs:comment>
+            <rdfs:label xml:lang="en">has condition points tightness</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2343,6 +2476,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment>Issue: for some reason, DWA-M 150 classifies this as an alphanumerical string instead of a boolean. A boolean would be the better choice: Yes: an einer Verbindung aufgetreten; No: nicht an einer Verbindung aufgetreten. Instead: M150 says if empty then no, if A then yes.This will have to be reflected in the OntoParser somehow.</rdfs:comment>
+            <rdfs:label xml:lang="en">has connection</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2366,6 +2500,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG001 and KG001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has designation</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2376,6 +2511,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its east coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP005.</rdfs:comment>
+            <rdfs:label xml:lang="en">has east coordinate</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2386,6 +2522,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its easting as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP003.</rdfs:comment>
+            <rdfs:label xml:lang="en">has easting</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2396,6 +2533,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its evaluation points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI214 and KI214.</rdfs:comment>
+            <rdfs:label xml:lang="en">has evaluation points operational safety</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2406,6 +2544,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its evaluation points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI213 and KI213.</rdfs:comment>
+            <rdfs:label xml:lang="en">has evaluation points structural stability</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2416,6 +2555,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its evaluation points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI212 and KI212.</rdfs:comment>
+            <rdfs:label xml:lang="en">has evaluation points tightness</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2425,6 +2565,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasGeometryObjectDataProperty">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its geometry object data property as a value as a literal.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry object data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2435,6 +2576,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasGeometryObjectDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its geometry object designation as a value of type xsd:string. Subproperty of hasGeometryObjectDataProperty. It corresponds to DWA-M 150 field GO001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry object designation</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2444,6 +2586,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its geometry point data property as a value as a literal.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry point data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2454,6 +2597,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its geometry point designation as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has geometry point designation</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2464,6 +2608,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its height as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP007.</rdfs:comment>
+            <rdfs:label xml:lang="en">has height</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2473,6 +2618,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its inspection data property as a value as a literal.</rdfs:comment>
+            <rdfs:label xml:lang="en">has inspection data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2483,6 +2629,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its inspection date time as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI104, KI104, HI105 and KI105.</rdfs:comment>
+            <rdfs:label xml:lang="en">has inspection date time</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2493,6 +2640,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its inspection number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI003 and KI003.</rdfs:comment>
+            <rdfs:label xml:lang="en">has inspection number</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2503,6 +2651,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its linear damage as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ005 and KZ005.</rdfs:comment>
+            <rdfs:label xml:lang="en">has linear damage</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2513,6 +2662,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its long text as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ010 and KZ010.</rdfs:comment>
+            <rdfs:label xml:lang="en">has long text</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2523,6 +2673,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its maximum condition class operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI208 and KI208.</rdfs:comment>
+            <rdfs:label xml:lang="en">has maximum condition class operational safety</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2533,6 +2684,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its maximum condition class structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI207 and KI207.</rdfs:comment>
+            <rdfs:label xml:lang="en">has maximum condition class structural stability</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2543,6 +2695,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its maximum condition class tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI206 and KI206.</rdfs:comment>
+            <rdfs:label xml:lang="en">has maximum condition class tightness</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2552,6 +2705,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasMeasurementDataProperty">
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its measurement data property as a value as a literal. Subproperty of hasInspectionDataProperty.</rdfs:comment>
+            <rdfs:label xml:lang="en">has measurement data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2562,6 +2716,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasMeasurementDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its measurement station as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has measurement station</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2572,6 +2727,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasMeasurementDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its measurement unit as a value of type xsd:string. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM102.</rdfs:comment>
+            <rdfs:label xml:lang="en">has measurement unit</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2582,6 +2738,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasMeasurementDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its measurement value as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM101.</rdfs:comment>
+            <rdfs:label xml:lang="en">has measurement value</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2591,6 +2748,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty">
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasBasicDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node basic data property as a value as a literal. Subproperty of hasBasicDataProperty.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node basic data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2601,6 +2759,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node channel length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG319.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node channel length</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2611,6 +2770,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node channel width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG318.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node channel width</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2620,6 +2780,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasNodeConditionDataProperty">
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node condition data property as a value as a literal. Subproperty of hasConditionDataProperty.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node condition data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2630,6 +2791,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node condition depth as a value of type xsd:decimal. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node condition depth</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2640,6 +2802,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node condition manhole area as a value of type xsd:string. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ013.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node condition manhole area</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2650,6 +2813,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node cover length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG314.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node cover length</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2660,6 +2824,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node cover width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG313.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node cover width</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2670,6 +2835,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node inspection correct cone as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI120.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection correct cone</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2679,6 +2845,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasNodeInspectionDataProperty">
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node inspection data property as a value as a literal. Subproperty of hasInspectionDataProperty.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2689,6 +2856,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node inspection operational safety as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI119.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node inspection operational safety</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2699,6 +2867,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node manhole length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG308.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node manhole length</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2709,6 +2878,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node manhole width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG309.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node manhole width</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2719,6 +2889,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node number of climbing irons as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG324.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node number of climbing irons</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2728,6 +2899,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasNodeStructureDataProperty">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node structure data property as a value as a literal.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2738,6 +2910,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeStructureDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node structure height as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA004.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure height</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2748,6 +2921,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeStructureDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node structure length as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA006.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure length</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2758,6 +2932,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeStructureDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node structure quantity as a value of type xsd:integer. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA003.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure quantity</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2768,6 +2943,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeStructureDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its node structure width as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA005.</rdfs:comment>
+            <rdfs:label xml:lang="en">has node structure width</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2778,6 +2954,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its north coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP006.</rdfs:comment>
+            <rdfs:label xml:lang="en">has north coordinate</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2788,6 +2965,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its northing as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP004.</rdfs:comment>
+            <rdfs:label xml:lang="en">has northing</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2797,6 +2975,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty">
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasBasicDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section basic data property as a value as a literal. Subproperty of hasBasicDataProperty.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section basic data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2806,6 +2985,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <owl:DatatypeProperty rdf:about="https://l-jamora.github.io/m150-onto#hasPipeSectionConditionDataProperty">
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section condition data property as a value as a literal. Subproperty of hasConditionDataProperty.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section condition data property</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2816,6 +2996,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section condition lining as a value of type xsd:boolean. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ012.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section condition lining</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2826,6 +3007,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section condition station as a value of type xsd:decimal. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ001.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section condition station</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2836,6 +3018,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section connecting pipe positioning as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG009.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section connecting pipe positioning</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2846,6 +3029,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section connecting pipe stationing as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG007.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section connecting pipe stationing</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2856,6 +3040,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section gradient as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG311.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section gradient</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2866,6 +3051,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG310.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section length</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2876,6 +3062,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section pipe length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG314.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section pipe length</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2886,6 +3073,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section pipeline designation as a value of type xsd:string. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG011.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section pipeline designation</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2896,6 +3084,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section profile height as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG307.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section profile height</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2906,6 +3095,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section profile width as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG306.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section profile width</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2916,6 +3106,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section self supporting lining as a value of type xsd:boolean. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG316.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section self supporting lining</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2926,6 +3117,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its pipe section wall thickness as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG410.</rdfs:comment>
+            <rdfs:label xml:lang="en">has pipe section wall thickness</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2936,6 +3128,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its position from as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ006 and KZ006.</rdfs:comment>
+            <rdfs:label xml:lang="en">has position from</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2946,6 +3139,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its position to as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ007 and KZ007.</rdfs:comment>
+            <rdfs:label xml:lang="en">has position to</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2956,6 +3150,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its priority as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI217 and KI217.</rdfs:comment>
+            <rdfs:label xml:lang="en">has priority</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2966,6 +3161,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its processing note as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI008 and KI008.</rdfs:comment>
+            <rdfs:label xml:lang="en">has processing note</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2976,6 +3172,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its project number as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI002 and KI002.</rdfs:comment>
+            <rdfs:label xml:lang="en">has project number</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2986,6 +3183,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its quantification1 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ003 and KZ003.</rdfs:comment>
+            <rdfs:label xml:lang="en">has quantification 1</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -2996,6 +3194,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its quantification2 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ004 and KZ004.</rdfs:comment>
+            <rdfs:label xml:lang="en">has quantification 2</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3006,6 +3205,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its rehabilitation requirement number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI215 and KI215.</rdfs:comment>
+            <rdfs:label xml:lang="en">has rehabilitation requirement number</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3016,6 +3216,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its report date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI202, KI202, HZ202 and KZ202.</rdfs:comment>
+            <rdfs:label xml:lang="en">has report date</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3026,6 +3227,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its standardized comment as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ017 and KZ017.</rdfs:comment>
+            <rdfs:label xml:lang="en">has standardized comment</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3036,6 +3238,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its temperature as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI108 and KI108.</rdfs:comment>
+            <rdfs:label xml:lang="en">has temperature</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3046,6 +3249,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasConditionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its video counter reading as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ008 and KZ008.</rdfs:comment>
+            <rdfs:label xml:lang="en">has video counter reading</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3056,6 +3260,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its water level as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI110 and KI110.</rdfs:comment>
+            <rdfs:label xml:lang="en">has water level</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3066,6 +3271,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its year of construction as a value of type xsd:integer. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG303 and KG303.</rdfs:comment>
+            <rdfs:label xml:lang="en">has year of construction</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -3076,6 +3282,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <rdfs:subPropertyOf rdf:resource="https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:comment xml:lang="en">Datatype property giving an individual its is node cover bolted as a value of type xsd:boolean. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG315.</rdfs:comment>
+            <rdfs:label xml:lang="en">is node cover bolted</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -4107,6 +4314,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#AgainstFlowingDirection">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#FlowingDirection"/>
+            <rdfs:label xml:lang="en">against flowing direction</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -4115,6 +4323,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Assessor">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
+            <rdfs:label xml:lang="en">assessor</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -4123,6 +4332,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Client">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
+            <rdfs:label xml:lang="en">client</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -4131,6 +4341,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Clockwise">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Orientation"/>
+            <rdfs:label xml:lang="en">clockwise</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -4139,6 +4350,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Company">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
+            <rdfs:label xml:lang="en">company</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -4147,6 +4359,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#CounterClockwise">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Orientation"/>
+            <rdfs:label xml:lang="en">counter clockwise</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -4155,6 +4368,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#InFlowingDirection">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#FlowingDirection"/>
+            <rdfs:label xml:lang="en">in flowing direction</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -4163,6 +4377,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Inspector">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
+            <rdfs:label xml:lang="en">inspector</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -7687,6 +7902,7 @@ It is recommended to create individuals for Nodes with the template:
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Manhole001">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Node"/>
         <flowsTo rdf:resource="https://l-jamora.github.io/m150-onto#PipeSection001"/>
+            <rdfs:label xml:lang="en">manhole 001</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -7696,6 +7912,7 @@ It is recommended to create individuals for Nodes with the template:
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Manhole002">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Node"/>
         <flowsTo rdf:resource="https://l-jamora.github.io/m150-onto#PipeSection002"/>
+            <rdfs:label xml:lang="en">manhole 002</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -7704,6 +7921,7 @@ It is recommended to create individuals for Nodes with the template:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Manhole003">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Node"/>
+            <rdfs:label xml:lang="en">manhole 003</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -7716,6 +7934,7 @@ It is recommended to create individuals for Nodes with the template:
         <hasMaterial rdf:resource="https://l-jamora.github.io/m150-onto#M150_RT105_B"/>
         <hasSewerType rdf:resource="https://l-jamora.github.io/m150-onto#M150_RT103_K"/>
         <hasWaterProtectionZone rdf:resource="https://l-jamora.github.io/m150-onto#M150_RT111_III"/>
+            <rdfs:label xml:lang="en">pipe section 001</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -7725,6 +7944,7 @@ It is recommended to create individuals for Nodes with the template:
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#PipeSection002">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#PipeSection"/>
         <flowsTo rdf:resource="https://l-jamora.github.io/m150-onto#Manhole003"/>
+            <rdfs:label xml:lang="en">pipe section 002</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -7733,6 +7953,7 @@ It is recommended to create individuals for Nodes with the template:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#Reporter">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
+            <rdfs:label xml:lang="en">reporter</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -7741,6 +7962,7 @@ It is recommended to create individuals for Nodes with the template:
 
     <owl:NamedIndividual rdf:about="https://l-jamora.github.io/m150-onto#SiteManager">
         <rdf:type rdf:resource="https://l-jamora.github.io/m150-onto#Role"/>
+            <rdfs:label xml:lang="en">site manager</rdfs:label>
     </owl:NamedIndividual>
     
 
