@@ -441,6 +441,9 @@
     "@id" : "http://purl.org/dc/elements/1.1/date"
   } ]
 }, {
+  "@id" : "http://purl.org/ontology/bibo/status",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/vocab/vann/preferredNamespacePrefix",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
@@ -458,21 +461,46 @@
   "http://purl.org/dc/terms/abstract" : [ {
     "@value" : "Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.\n\nTo address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures."
   } ],
+  "http://purl.org/dc/terms/bibliographicCitation" : [ {
+    "@value" : "Jamora, L. (2026). M150-Onto, version 0.6.0. ICoM, RWTH Aachen University. https://github.com/l-jamora/m150-onto"
+  } ],
   "http://purl.org/dc/terms/contributor" : [ {
     "@value" : "https://orcid.org/0009-0009-1744-1658"
   } ],
+  "http://purl.org/dc/terms/created" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2025-04-01"
+  } ],
   "http://purl.org/dc/terms/creator" : [ {
-    "@value" : "https://orcid.org/0009-0007-7722-7798"
+    "@value" : "Luis Jamora (https://orcid.org/0009-0007-7722-7798)"
   } ],
   "http://purl.org/dc/terms/description" : [ {
     "@language" : "en",
-    "@value" : "This ontology covers the assets and condition assesment of a sewage system, mirroring the elements as defined per the national advisory leaflet DWA-M 150 of German sewage systems.\n\nhttps://shop.dwa.de/DWA-M-150-Datenaustauschformat-fuer-die-Zustandserfassung-von-Entwaesserungssystemen-April-2010-Stand-korrigierte-Fassung-November-2018/M-150-10\n\nThis ontology was created as part of a Bachelors Thesis into an investigation of existing ontologies for underground infrastructure."
+    "@value" : "An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology."
+  } ],
+  "http://purl.org/dc/terms/issued" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2025-08-08"
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@value" : "https://creativecommons.org/licenses/by/4.0/"
   } ],
+  "http://purl.org/dc/terms/modified" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2026-12-01"
+  } ],
+  "http://purl.org/dc/terms/publisher" : [ {
+    "@language" : "en",
+    "@value" : "Institute of Construction Management, Digital Engineering and Robotics in Construction (ICoM), RWTH Aachen University"
+  } ],
+  "http://purl.org/dc/terms/source" : [ {
+    "@value" : "DWA-M 150 (April 2010, corrected version November 2018): Datenaustauschformat für die Zustandserfassung von Entwässerungssystemen. DWA Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall e. V."
+  } ],
   "http://purl.org/dc/terms/title" : [ {
     "@value" : "M150-Onto"
+  } ],
+  "http://purl.org/ontology/bibo/status" : [ {
+    "@value" : "stable"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
     "@value" : "m150-onto"
@@ -486,13 +514,13 @@
     "@value" : "M150-Onto"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://l-jamora.github.io/m150-onto/0.4.0"
-  } ],
-  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto/0.5.0"
   } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "https://l-jamora.github.io/m150-onto/0.6.0"
+  } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.5.0"
+    "@value" : "0.6.0"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#AgainstFlowingDirection",
@@ -503,6 +531,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#AmbientAir",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an ambient air, a kind of reference. It is the range of hasNodeInspectionAmbientAir. Defined by DWA-M 150 Reference Table 212."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 212"
   } ],
@@ -519,6 +551,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#AmbientPhoto",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an ambient photo, a kind of photo. It is the range of hasNodeInspectionAmbientPhoto. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -535,6 +571,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#AreaCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an area code, a kind of information entity. It is the range of hasAreaCode. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -557,6 +597,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#BackflowPrevention",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a backflow prevention, a kind of reference. It is the range of hasBackflowPrevention. Defined by DWA-M 150 Reference Table 206."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 206"
   } ],
@@ -573,6 +617,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#BeddingType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a bedding type, a kind of reference. It is the range of hasPipeSectionBeddingType. Defined by DWA-M 150 Reference Table 127."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 127"
   } ],
@@ -606,6 +654,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#CatchmentAreaCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a catchment area code, a kind of information entity. It is the range of hasCatchmentAreaCode. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -622,6 +674,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#CircumferentialReferencePoint",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a circumferential reference point, a kind of reference. It is the range of hasNodeInspectionCircumferentialReferencePoint. Defined by DWA-M 150 Reference Table 211."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 211"
   } ],
@@ -638,6 +694,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#Cleaning",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a cleaning, a kind of reference. It is the range of hasCleaning. Defined by DWA-M 150 Reference Table 205."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 205"
   } ],
@@ -660,6 +720,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ClimbingAid",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a climbing aid, a kind of reference. It is the range of hasNodeClimbingAid. Defined by DWA-M 150 Reference Table 121."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 121"
   } ],
@@ -676,6 +740,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ClimbingAidMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a climbing aid material, a kind of reference. It is the range of hasNodeClimbingAidMaterial. Defined by DWA-M 150 Reference Table 122."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 122"
   } ],
@@ -758,6 +826,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#CoordinateSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a coordinate system, a kind of reference. It is the range of hasCoordinateSystem. Defined by DWA-M 150 Reference Table 302."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 302"
   } ],
@@ -780,6 +852,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#CoverClass",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a cover class, a kind of reference. It is the range of hasNodeCoverClass. Defined by DWA-M 150 Reference Table 119."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 119"
   } ],
@@ -796,6 +872,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#DataStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a data status, a kind of reference. It is the range of hasDataStatus, hasPipeSectionStatusProfileDetail and hasStatusData. Defined by DWA-M 150 Reference Table 115."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 115"
   } ],
@@ -812,6 +892,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#DigitalPhoto",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a digital photo, a kind of photo. It is the range of hasNodeInspectionDigitalPhotoName. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -842,6 +926,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#District",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a district, a kind of spatial entity. It is the range of hasDistrictName. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -858,6 +946,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#DistrictCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a district code, a kind of information entity. It is the range of hasDistrictCode. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -874,6 +966,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ElevationAccuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an elevation accuracy, a kind of reference. It is the range of hasElevationAccuracy. Defined by DWA-M 150 Reference Table 102."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 102"
   } ],
@@ -890,6 +986,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ElevationSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an elevation system, a kind of reference. It is the range of hasElevationSystem. Defined by DWA-M 150 Reference Table 303."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 303"
   } ],
@@ -906,6 +1006,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#FloodArea",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a flood area, a kind of reference. It is the range of hasFloodArea. Defined by DWA-M 150 Reference Table 114."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 114"
   } ],
@@ -922,6 +1026,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#FloodingFrequency",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a flooding frequency, a kind of reference. It is the range of hasFloodingFrequency. Defined by DWA-M 150 Reference Table 125."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 125"
   } ],
@@ -999,6 +1107,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#GeometryObjectIdentification",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a geometry object identification, a kind of reference. It is the range of hasGeometryObjectIdentifier. Defined by DWA-M 150 Reference Table 300."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 300"
   } ],
@@ -1015,6 +1127,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#GeometryObjectType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a geometry object type, a kind of reference. It is the range of hasGeometryObjectType. Defined by DWA-M 150 Reference Table 301."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 301"
   } ],
@@ -1051,6 +1167,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#Groundwater",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a groundwater, a kind of reference. It is the range of hasGroundwaterLevel. Defined by DWA-M 150 Reference Table 113."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 113"
   } ],
@@ -1087,6 +1207,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#InspectionReason",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an inspection reason, a kind of reference. It is the range of hasInspectionReason. Defined by DWA-M 150 Reference Table 201."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 201"
   } ],
@@ -1123,6 +1247,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#InspectionType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an inspection type, a kind of reference. It is the range of hasInspectionType. Defined by DWA-M 150 Reference Table 203."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 203"
   } ],
@@ -1145,6 +1273,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#InternalProtection",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an internal protection, a kind of reference. It is the range of hasNodeInternalProtection. Defined by DWA-M 150 Reference Table 120."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 120"
   } ],
@@ -1161,6 +1293,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#LocalizedRepairNode",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a localized repair node, a kind of reference. It is the range of hasNodeConditionLocalizedRepair. Defined by DWA-M 150 Reference Table 214."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 214"
   } ],
@@ -1177,6 +1313,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#LocalizedRepairSewer",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a localized repair sewer, a kind of reference. It is the range of hasPipeSectionConditionLocalizedRepair. Defined by DWA-M 150 Reference Table 213."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 213"
   } ],
@@ -6361,6 +6501,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#MeasurementTechnology",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a measurement technology, a kind of reference. It is the range of hasNodeMeasurementTechnology. Defined by DWA-M 150 Reference Table 123."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 123"
   } ],
@@ -6377,6 +6521,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#MeasurementValueType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a measurement value type, a kind of reference. It is the range of hasMeasurementValueType. Defined by DWA-M 150 Reference Table 401."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 401"
   } ],
@@ -6393,6 +6541,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#MunicipalityCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a municipality code, a kind of information entity. It is the range of hasMunicipalityCode. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -6432,6 +6584,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#NodeStructureComponent",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a node structure component, a kind of reference. It is the range of hasNodeStructureComponent. Defined by DWA-M 150 Reference Table 124."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 124"
   } ],
@@ -6448,6 +6604,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#NodeStructureType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a structure type, a kind of reference. It is the range of hasNodeStructureType. Defined by DWA-M 150 Reference Table 117."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 117"
   } ],
@@ -6464,6 +6624,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#NodeType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a node type, a kind of reference. It is the range of hasNodeType and hasPipeSectionEndPointType. Defined by DWA-M 150 Reference Table 116."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 116"
   } ],
@@ -6480,6 +6644,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ObjectType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an object type, a kind of reference. It is the range of hasPipeSectionObjectType. Defined by DWA-M 150 Reference Table 128."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 128"
   } ],
@@ -6496,6 +6664,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#OperationalStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an operational status, a kind of reference. It is the range of hasOperationalStatus. Defined by DWA-M 150 Reference Table 109."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 109"
   } ],
@@ -6546,6 +6718,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#Ownership",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing an ownership, a kind of reference. It is the range of hasOwner. Defined by DWA-M 150 Reference Table 110."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 110"
   } ],
@@ -6593,6 +6769,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#PhotoStorageMedium",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a photo storage medium, a kind of reference. It is the range of hasPhotoStorageMedium. Defined by DWA-M 150 Reference Table 208."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 208"
   } ],
@@ -6656,6 +6836,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#PipeSectionInspectionReferencePoint",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a pipe section inspection reference point, a kind of spatial entity. Its subclasses are pipe section inspection start reference point. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -6672,6 +6856,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#PipeSectionInspectionReferencePointStart",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a pipe section inspection start reference point, a kind of pipe section inspection reference point. It is the range of hasPipeSectionInspectionReferencePointStart. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -6688,6 +6876,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#PipeSectionType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a pipe section type, a kind of reference. It is the range of hasPipeSectionType. Defined by DWA-M 150 Reference Table 108."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 108"
   } ],
@@ -6704,6 +6896,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#PointTypeInCircularArc",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a point type in circular arc, a kind of reference. It is the range of hasPointType. Defined by DWA-M 150 Reference Table 304."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 304"
   } ],
@@ -6720,6 +6916,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#PositionAccuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a position accuracy, a kind of reference. It is the range of hasPositionalAccuracy. Defined by DWA-M 150 Reference Table 101."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 101"
   } ],
@@ -6736,6 +6936,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ProcessingStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a processing status, a kind of reference. It is the range of hasProcessingStatus. Defined by DWA-M 150 Reference Table 215."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 215"
   } ],
@@ -6752,6 +6956,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ProfileLining",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a profile lining, a kind of reference. It is the range of hasPipeSectionProfileLining. Defined by DWA-M 150 Reference Table 107."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 107"
   } ],
@@ -6768,6 +6976,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ProfileType",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a profile type, a kind of reference. It is the range of hasPipeSectionProfileType. Defined by DWA-M 150 Reference Table 106."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 106"
   } ],
@@ -6805,6 +7017,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#ReferenceReport",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a reference report, a kind of reference. It is the range of hasReport. Defined by DWA-M 150 Reference Table 209."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 209"
   } ],
@@ -6879,6 +7095,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#SewerUsage",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a sewer usage, a kind of reference. It is the range of hasSewerUsage. Defined by DWA-M 150 Reference Table 104."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 104"
   } ],
@@ -6895,6 +7115,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#Shape",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a shape, a kind of reference. It is the range of hasNodeChannelShape, hasNodeCoverShape, hasNodeManholeShape and hasNodeStructureShape. Defined by DWA-M 150 Reference Table 118."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 118"
   } ],
@@ -6917,6 +7141,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#SoilGroup",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a soil group, a kind of reference. It is the range of hasSoilGroup. Defined by DWA-M 150 Reference Table 126."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 126"
   } ],
@@ -6947,6 +7175,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#Street",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a street, a kind of spatial entity. It is the range of hasStreetName. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -6963,6 +7195,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#StreetCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a street code, a kind of information entity. It is the range of hasStreetCode. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -6979,6 +7215,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#TrafficAreaLocation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a location in traffic area, a kind of reference. It is the range of hasTrafficArea. Defined by DWA-M 150 Reference Table 112."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 112"
   } ],
@@ -6995,6 +7235,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#TreatmentPlant",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a treatment plant, a kind of spatial entity. It is the range of hasTreatmentPlantNumber. Defined by DWA-M 150."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150"
   } ],
@@ -7011,6 +7255,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#VerticalReferencePoint",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a vertical reference point, a kind of reference. It is the range of hasNodeInspectionVerticalReferencePoint. Defined by DWA-M 150 Reference Table 210."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 210"
   } ],
@@ -7044,6 +7292,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#VideoStorageMedium",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a video storage medium, a kind of reference. It is the range of hasVideoStorageMedium and hasVideoStorageMediumName. Defined by DWA-M 150 Reference Table 207."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 207"
   } ],
@@ -7060,6 +7312,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#WaterProtectionZone",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a water protection zone, a kind of reference. It is the range of hasWaterProtectionZone. Defined by DWA-M 150 Reference Table 111."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 111"
   } ],
@@ -7076,6 +7332,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#Weather",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Class representing a weather, a kind of reference. It is the range of hasWeather. Defined by DWA-M 150 Reference Table 204."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@value" : "DWA-M 150 Reference Table 204"
   } ],
@@ -7138,6 +7398,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasAlternativeDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its alternative designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG002 and KG002."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7147,6 +7411,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasAreaCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an area code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG106 and KG106."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#AreaCode"
   } ],
@@ -7156,6 +7424,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasAssessmentClass",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its assessment class as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI216 and KI216."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7165,6 +7437,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasAssessmentDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its assessment date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI204 and KI204."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ],
@@ -7174,6 +7450,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasAssessor",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI205 and KI205."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Person"
   } ],
@@ -7183,6 +7463,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasBackflowPrevention",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a backflow prevention. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI109 and KI109."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#BackflowPrevention"
   } ],
@@ -7191,16 +7475,28 @@
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasBasicData",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its basic data. Characteristics: irreflexive."
+  } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasBasicDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its basic data property as a value as a literal."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCameraSpecificDataPlaceholder",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its camera specific data placeholder as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ997 and KZ997."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7210,6 +7506,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCameraSystemUsed",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a camera system. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI006 and KI006."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#CameraSystem"
   } ],
@@ -7219,6 +7519,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCatchmentAreaCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a catchment area code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG107 and KG107."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#CatchmentAreaCode"
   } ],
@@ -7228,6 +7532,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCharacterization1",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its characterization1 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ014 and KZ014."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7237,6 +7545,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCharacterization2",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its characterization2 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ015 and KZ015."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7246,6 +7558,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasClassificationDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its classification date as a value of type xsd:dateTime. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ204 and KZ204."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ],
@@ -7255,6 +7571,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasClassifier",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a person. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ205 and KZ205."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Person"
   } ],
@@ -7264,6 +7584,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCleaning",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a cleaning. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI107 and KI107."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Cleaning"
   } ],
@@ -7273,6 +7597,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasClient",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI001 and KI001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Person"
   } ],
@@ -7282,6 +7610,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCodingSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a coding system. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI005 and KI005."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#CodingSystem"
   } ],
@@ -7291,6 +7623,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCompany",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an organization. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI111 and KI111."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Organization"
   } ],
@@ -7300,6 +7636,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionClassOperationalSafety",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition class operational safety as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ208 and KZ208."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7309,6 +7649,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionClassStructuralStability",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition class structural stability as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ207 and KZ207."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7318,6 +7662,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionClassTightness",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition class tightness as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ206 and KZ206."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7327,6 +7675,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition code as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ002 and KZ002."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7336,18 +7688,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its condition data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition data property as a value as a literal. Subproperty of hasInspectionDataProperty."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionPointsOperationalSafety",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI211 and KI211."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7357,6 +7721,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionPointsStructuralStability",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI210 and KI210."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7366,6 +7734,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasConditionPointsTightness",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its condition points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI209 and KI209."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7387,6 +7759,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasCoordinateSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a coordinate system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP002."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#CoordinateSystem"
   } ],
@@ -7396,6 +7772,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasDataStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#DataStatus"
   } ],
@@ -7405,6 +7785,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasDepth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving a component its depth as a value of type xsd:decimal. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG312 and KG211."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Component"
   } ],
@@ -7424,6 +7808,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG001 and KG001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7433,6 +7821,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasDistrictCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a district code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG103 and KG103."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#DistrictCode"
   } ],
@@ -7442,6 +7834,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasDistrictName",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a district. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG104 and KG104."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#District"
   } ],
@@ -7451,6 +7847,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasEastCoordinate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its east coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP005."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7460,6 +7860,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasEasting",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its easting as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP003."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -7469,6 +7873,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasElevationAccuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an elevation accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP009."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ElevationAccuracy"
   } ],
@@ -7478,6 +7886,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasElevationSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an elevation system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP010."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ElevationSystem"
   } ],
@@ -7487,6 +7899,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasEvaluationPointsOperationalSafety",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its evaluation points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI214 and KI214."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7496,6 +7912,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasEvaluationPointsStructuralStability",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its evaluation points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI213 and KI213."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7505,6 +7925,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasEvaluationPointsTightness",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its evaluation points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI212 and KI212."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7514,6 +7938,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasFloodArea",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a flood area. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG406 and KG406."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#FloodArea"
   } ],
@@ -7523,6 +7951,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasFloodingFrequency",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a flooding frequency. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG408 and KG408."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#FloodingFrequency"
   } ],
@@ -7531,16 +7963,28 @@
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectData",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its geometry object data. Characteristics: asymmetric and irreflexive."
+  } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its geometry object data property as a value as a literal."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its geometry object designation as a value of type xsd:string. Subproperty of hasGeometryObjectDataProperty. It corresponds to DWA-M 150 field GO001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7550,6 +7994,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectIdentifier",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a geometry object identification. Subproperty of hasGeometryObjectData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GO002."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#GeometryObjectIdentification"
   } ],
@@ -7559,6 +8007,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a geometry object type. Subproperty of hasGeometryObjectData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GO003."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#GeometryObjectType"
   } ],
@@ -7568,18 +8020,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryPointData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its geometry point data. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its geometry point data property as a value as a literal."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGeometryPointDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its geometry point designation as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7589,6 +8053,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasGroundwaterLevel",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a groundwater. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG405 and KG405."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Groundwater"
   } ],
@@ -7598,6 +8066,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasHeight",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its height as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP007."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -7607,6 +8079,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasImageName",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a photo. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ009 and KZ009."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Photo"
   } ],
@@ -7616,18 +8092,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its inspection data. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its inspection data property as a value as a literal."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionDateTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its inspection date time as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI104, KI104, HI105 and KI105."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ],
@@ -7637,6 +8125,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionNumber",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its inspection number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI003 and KI003."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7646,6 +8138,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionReason",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an inspection reason. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI004 and KI004."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#InspectionReason"
   } ],
@@ -7655,6 +8151,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an inspection type. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI103 and KI103."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#InspectionType"
   } ],
@@ -7664,6 +8164,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasInspector",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a person. Subproperty of hasInspectionData. Inverse of isInspectorIn. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI112 and KI112."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Person"
   } ],
@@ -7676,6 +8180,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasLinearDamage",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its linear damage as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ005 and KZ005."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7685,6 +8193,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasLongText",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its long text as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ010 and KZ010."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7694,6 +8206,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a material. Subproperty of hasBasicData. Inverse of isMaterialOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG304 and KG304."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -7706,6 +8222,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMaximumConditionClassOperationalSafety",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its maximum condition class operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI208 and KI208."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7715,6 +8235,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMaximumConditionClassStructuralStability",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its maximum condition class structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI207 and KI207."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7724,6 +8248,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMaximumConditionClassTightness",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its maximum condition class tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI206 and KI206."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7733,18 +8261,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMeasurementData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its measurement data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMeasurementDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its measurement data property as a value as a literal. Subproperty of hasInspectionDataProperty."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMeasurementStation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its measurement station as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -7754,6 +8294,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMeasurementUnit",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its measurement unit as a value of type xsd:string. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM102."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7763,6 +8307,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMeasurementValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its measurement value as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM101."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -7772,6 +8320,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMeasurementValueType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a measurement value type. Subproperty of hasMeasurementData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HM002."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#MeasurementValueType"
   } ],
@@ -7781,6 +8333,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasMunicipalityCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a municipality code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG105 and KG105."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#MunicipalityCode"
   } ],
@@ -7790,18 +8346,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeBasicData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its node basic data. Subproperty of hasBasicData. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasBasicData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node basic data property as a value as a literal. Subproperty of hasBasicDataProperty."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasBasicDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeBenchMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG320."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -7811,6 +8379,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeChannelLength",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node channel length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG319."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7820,6 +8392,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeChannelMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG317."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -7829,6 +8405,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeChannelShape",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG316."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Shape"
   } ],
@@ -7838,6 +8418,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeChannelWidth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node channel width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG318."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7847,6 +8431,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeClimbingAid",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a climbing aid. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG323."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ClimbingAid"
   } ],
@@ -7856,6 +8444,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeClimbingAidMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a climbing aid material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG325."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ClimbingAidMaterial"
   } ],
@@ -7865,18 +8457,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeConditionData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its node condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasConditionData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeConditionDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node condition data property as a value as a literal. Subproperty of hasConditionDataProperty."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasConditionDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeConditionDepth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node condition depth as a value of type xsd:decimal. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -7886,6 +8490,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeConditionLocalizedRepair",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a localized repair node. Subproperty of hasNodeConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KZ016."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#LocalizedRepairNode"
   } ],
@@ -7895,6 +8503,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeConditionManholeArea",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node condition manhole area as a value of type xsd:string. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ013."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -7904,6 +8516,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeCoverClass",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a cover class. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG312."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#CoverClass"
   } ],
@@ -7913,6 +8529,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeCoverLength",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node cover length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG314."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7922,6 +8542,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeCoverMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG311."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -7931,6 +8555,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeCoverShape",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG310."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Shape"
   } ],
@@ -7940,6 +8568,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeCoverWidth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node cover width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG313."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -7949,6 +8581,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionAmbientAir",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an ambient air. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI121."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#AmbientAir"
   } ],
@@ -7958,6 +8594,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionAmbientPhoto",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an ambient photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI122."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#AmbientPhoto"
   } ],
@@ -7967,6 +8607,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionCircumferentialReferencePoint",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a circumferential reference point. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI102."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#CircumferentialReferencePoint"
   } ],
@@ -7976,6 +8620,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionCorrectCone",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node inspection correct cone as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI120."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
@@ -7985,18 +8633,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its node inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node inspection data property as a value as a literal. Subproperty of hasInspectionDataProperty."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionDigitalPhotoName",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a digital photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI118."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#DigitalPhoto"
   } ],
@@ -8006,6 +8666,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionOperationalSafety",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node inspection operational safety as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI119."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
@@ -8015,6 +8679,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionVerticalReferencePoint",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a vertical reference point. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI101."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#VerticalReferencePoint"
   } ],
@@ -8024,6 +8692,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInternalProtection",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an internal protection. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG321."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#InternalProtection"
   } ],
@@ -8033,6 +8705,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeInternalProtectionMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG322."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -8042,6 +8718,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeManholeLength",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node manhole length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG308."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8051,6 +8731,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeManholeShape",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG307."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Shape"
   } ],
@@ -8060,6 +8744,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeManholeWidth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node manhole width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG309."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8069,6 +8757,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeMeasurementTechnology",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a measurement technology. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG326."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#MeasurementTechnology"
   } ],
@@ -8078,6 +8770,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeNumberOfClimbingIrons",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node number of climbing irons as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG324."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8087,6 +8783,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureComponent",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a node structure component. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#NodeStructureComponent"
   } ],
@@ -8096,18 +8796,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its node structure data. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node structure data property as a value as a literal."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureHeight",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node structure height as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA004."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8117,6 +8829,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureLength",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node structure length as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA006."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8126,6 +8842,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a material. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA002."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -8135,6 +8855,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureQuantity",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node structure quantity as a value of type xsd:integer. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA003."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8144,6 +8868,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureShape",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a shape. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA007."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Shape"
   } ],
@@ -8153,6 +8881,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a structure type. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG306."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#NodeStructureType"
   } ],
@@ -8162,6 +8894,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeStructureWidth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its node structure width as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA005."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8171,6 +8907,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNodeType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a node type. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG305."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#NodeType"
   } ],
@@ -8180,6 +8920,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNorthCoordinate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its north coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP006."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8189,6 +8933,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasNorthing",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its northing as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP004."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8198,6 +8946,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasOperationalStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an operational status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG401 and KG401."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#OperationalStatus"
   } ],
@@ -8207,6 +8959,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasOrientation",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an orientation. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP102."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Orientation"
   } ],
@@ -8216,6 +8972,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasOwner",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an ownership. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG402 and KG402."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Ownership"
   } ],
@@ -8225,6 +8985,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPhotoStorageMedium",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a photo storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI117 and KI117."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#PhotoStorageMedium"
   } ],
@@ -8234,18 +8998,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBasicData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its pipe section basic data. Subproperty of hasBasicData. Characteristics: irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasBasicData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section basic data property as a value as a literal. Subproperty of hasBasicDataProperty."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasBasicDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBeddingType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a bedding type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG411."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#BeddingType"
   } ],
@@ -8255,6 +9031,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBottomNodeDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its pipe section bottom node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionTopNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG004."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBasicData"
   } ],
@@ -8264,18 +9044,30 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConditionData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its pipe section condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasConditionData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConditionDataProperty",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section condition data property as a value as a literal. Subproperty of hasConditionDataProperty."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasConditionDataProperty"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConditionLining",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section condition lining as a value of type xsd:boolean. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ012."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
@@ -8285,6 +9077,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConditionLocalizedRepair",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a localized repair sewer. Subproperty of hasPipeSectionConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HZ016."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#LocalizedRepairSewer"
   } ],
@@ -8294,6 +9090,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConditionStation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section condition station as a value of type xsd:decimal. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ001."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8303,6 +9103,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConnectingPipePositioning",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section connecting pipe positioning as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG009."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8312,6 +9116,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConnectingPipeStationing",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section connecting pipe stationing as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG007."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8321,6 +9129,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConnectingPipeStationingDirection",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a flowing direction. Subproperty of hasPipeSectionBasicData. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG008."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#FlowingDirection"
   } ],
@@ -8330,12 +9142,20 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionEndPointDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its pipe section end point designation. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG005."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBasicData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionEndPointType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a node type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG010."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#NodeType"
   } ],
@@ -8345,6 +9165,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionGradient",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section gradient as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG311."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8354,12 +9178,20 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its pipe section inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasInspectionData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionDirection",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a flowing direction. Subproperty of hasPipeSectionInspectionData. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HI101."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#FlowingDirection"
   } ],
@@ -8369,6 +9201,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionReferencePointStart",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a pipe section inspection start reference point. Subproperty of hasPipeSectionInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HI102."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#PipeSectionInspectionReferencePointStart"
   } ],
@@ -8378,6 +9214,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionLength",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG310."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8387,6 +9227,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionObjectType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to an object type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG006."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ObjectType"
   } ],
@@ -8396,6 +9240,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionPipeLength",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section pipe length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG314."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8405,6 +9253,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionPipelineDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section pipeline designation as a value of type xsd:string. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG011."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8414,6 +9266,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileHeight",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section profile height as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG307."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8423,6 +9279,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileLining",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a profile lining. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG308."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ProfileLining"
   } ],
@@ -8432,6 +9292,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileLiningMaterial",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a material. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG309."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -8441,6 +9305,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a profile type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG305."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ProfileType"
   } ],
@@ -8450,6 +9318,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileWidth",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section profile width as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG306."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8459,6 +9331,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionSelfSupportingLining",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section self supporting lining as a value of type xsd:boolean. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG316."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
@@ -8468,6 +9344,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionStatusProfileDetail",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a data status. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG315."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#DataStatus"
   } ],
@@ -8477,12 +9357,20 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionTopNodeDesignation",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to its pipe section top node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionBottomNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG003."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBasicData"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a pipe section type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG313."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#PipeSectionType"
   } ],
@@ -8492,6 +9380,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPipeSectionWallThickness",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its pipe section wall thickness as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG410."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8501,6 +9393,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPointType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a point type in circular arc. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP101."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#PointTypeInCircularArc"
   } ],
@@ -8510,6 +9406,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPositionFrom",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its position from as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ006 and KZ006."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8519,6 +9419,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPositionTo",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its position to as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ007 and KZ007."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8528,6 +9432,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPositionalAccuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a position accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP008."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#PositionAccuracy"
   } ],
@@ -8537,6 +9445,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasPriority",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its priority as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI217 and KI217."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8546,6 +9458,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasProcessingNote",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its processing note as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI008 and KI008."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8555,6 +9471,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasProcessingStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a processing status. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI007 and KI007."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ProcessingStatus"
   } ],
@@ -8564,6 +9484,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasProjectNumber",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its project number as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI002 and KI002."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8573,6 +9497,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasQuantification1",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its quantification1 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ003 and KZ003."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8582,6 +9510,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasQuantification2",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its quantification2 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ004 and KZ004."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ],
@@ -8591,6 +9523,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasRehabilitationRequirementNumber",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its rehabilitation requirement number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI215 and KI215."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8600,6 +9536,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasReport",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a reference report. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI201, KI201, HZ201 and KZ201."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#ReferenceReport"
   } ],
@@ -8609,6 +9549,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasReportDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its report date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI202, KI202, HZ202 and KZ202."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ],
@@ -8618,6 +9562,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasReporter",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI203, KI203, HZ203 and KZ203."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Person"
   } ],
@@ -8627,6 +9575,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasRole",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a role. Inverse of isRoleOf."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Role"
   } ],
@@ -8639,6 +9591,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasSewerType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a sewer type. Subproperty of hasBasicData. Inverse of isSewerTypeOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG301 and KG301."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#SewerType"
   } ],
@@ -8651,6 +9607,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasSewerUsage",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a sewer usage. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG302 and KG302."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#SewerUsage"
   } ],
@@ -8660,6 +9620,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasSiteManagement",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI113 and KI113."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Person"
   } ],
@@ -8669,6 +9633,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasSoilGroup",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a soil group. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG409 and KG409."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#SoilGroup"
   } ],
@@ -8678,6 +9646,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasStandardizedComment",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its standardized comment as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ017 and KZ017."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8687,6 +9659,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasStatusData",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG407 and KG407."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#DataStatus"
   } ],
@@ -8696,6 +9672,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasStreetCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a street code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG101 and KG101."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#StreetCode"
   } ],
@@ -8705,6 +9685,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasStreetName",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a street. Subproperty of hasBasicData. Inverse of isStreetOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG102 and KG102."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Street"
   } ],
@@ -8717,6 +9701,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasTemperature",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its temperature as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI108 and KI108."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8726,6 +9714,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasTrafficArea",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a location in traffic area. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG404 and KG404."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#TrafficAreaLocation"
   } ],
@@ -8735,6 +9727,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasTreatmentPlantNumber",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a treatment plant. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG108 and KG108."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#TreatmentPlant"
   } ],
@@ -8744,6 +9740,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasVideoCounterReading",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its video counter reading as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ008 and KZ008."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ],
@@ -8753,6 +9753,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasVideoFilename",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a video file. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI116 and KI116."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#VideoFile"
   } ],
@@ -8762,6 +9766,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasVideoStorageMedium",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a video storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI114 and KI114."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#VideoStorageMedium"
   } ],
@@ -8771,6 +9779,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasVideoStorageMediumName",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a video storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI115 and KI115."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#VideoStorageMedium"
   } ],
@@ -8780,6 +9792,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasWaterLevel",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its water level as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI110 and KI110."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8789,6 +9805,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasWaterProtectionZone",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a water protection zone. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG403 and KG403."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#WaterProtectionZone"
   } ],
@@ -8798,6 +9818,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasWeather",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating an individual to a weather. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI106 and KI106."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Weather"
   } ],
@@ -8807,6 +9831,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#hasYearOfConstruction",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its year of construction as a value of type xsd:integer. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG303 and KG303."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ],
@@ -8861,6 +9889,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#isInspectorIn",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating a person to an inspection report. Inverse of hasInspector. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Person"
   } ],
@@ -8870,6 +9902,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#isMaterialOf",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating a material to a component. Inverse of hasMaterial. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Material"
   } ],
@@ -8879,6 +9915,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#isNodeCoverBolted",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Datatype property giving an individual its is node cover bolted as a value of type xsd:boolean. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG315."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
@@ -8895,12 +9935,20 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#isRoleOf",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating a role to another individual. Inverse of hasRole. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Role"
   } ]
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#isSewerTypeOf",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating a sewer type to a component. Inverse of hasSewerType. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#SewerType"
   } ],
@@ -8910,6 +9958,10 @@
 }, {
   "@id" : "https://l-jamora.github.io/m150-onto#isStreetOf",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#AsymmetricProperty", "http://www.w3.org/2002/07/owl#IrreflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Object property relating a street to a component. Inverse of hasStreetName. Characteristics: asymmetric and irreflexive."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto#Street"
   } ],

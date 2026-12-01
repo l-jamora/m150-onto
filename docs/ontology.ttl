@@ -7,24 +7,27 @@
 @base <https://l-jamora.github.io/m150-onto#> .
 
 <https://l-jamora.github.io/m150-onto> rdf:type owl:Ontology ;
-                                        owl:versionIRI <https://l-jamora.github.io/m150-onto/0.5.0> ;
+                                        owl:versionIRI <https://l-jamora.github.io/m150-onto/0.6.0> ;
                                         <http://purl.org/dc/terms/abstract> """Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.
 
 To address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures.""" ;
+                                        <http://purl.org/dc/terms/bibliographicCitation> "Jamora, L. (2026). M150-Onto, version 0.6.0. ICoM, RWTH Aachen University. https://github.com/l-jamora/m150-onto" ;
                                         <http://purl.org/dc/terms/contributor> "https://orcid.org/0009-0009-1744-1658" ;
-                                        <http://purl.org/dc/terms/creator> "https://orcid.org/0009-0007-7722-7798" ;
-                                        <http://purl.org/dc/terms/description> """This ontology covers the assets and condition assesment of a sewage system, mirroring the elements as defined per the national advisory leaflet DWA-M 150 of German sewage systems.
-
-https://shop.dwa.de/DWA-M-150-Datenaustauschformat-fuer-die-Zustandserfassung-von-Entwaesserungssystemen-April-2010-Stand-korrigierte-Fassung-November-2018/M-150-10
-
-This ontology was created as part of a Bachelors Thesis into an investigation of existing ontologies for underground infrastructure."""@en ;
+                                        <http://purl.org/dc/terms/created> "2025-04-01"^^xsd:date ;
+                                        <http://purl.org/dc/terms/creator> "Luis Jamora (https://orcid.org/0009-0007-7722-7798)" ;
+                                        <http://purl.org/dc/terms/description> "An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology."@en ;
+                                        <http://purl.org/dc/terms/issued> "2025-08-08"^^xsd:date ;
                                         <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/" ;
+                                        <http://purl.org/dc/terms/modified> "2026-12-01"^^xsd:date ;
+                                        <http://purl.org/dc/terms/publisher> "Institute of Construction Management, Digital Engineering and Robotics in Construction (ICoM), RWTH Aachen University"@en ;
+                                        <http://purl.org/dc/terms/source> "DWA-M 150 (April 2010, corrected version November 2018): Datenaustauschformat für die Zustandserfassung von Entwässerungssystemen. DWA Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall e. V." ;
                                         <http://purl.org/dc/terms/title> "M150-Onto" ;
+                                        <http://purl.org/ontology/bibo/status> "stable" ;
                                         <http://purl.org/vocab/vann/preferredNamespacePrefix> "m150-onto" ;
                                         <http://purl.org/vocab/vann/preferredNamespaceUri> "https://l-jamora.github.io/m150-onto#"^^rdfs:Literal ;
                                         rdfs:label "M150-Onto"@en ;
-                                        owl:priorVersion <https://l-jamora.github.io/m150-onto/0.4.0> ;
-                                        owl:versionInfo "0.5.0" .
+                                        owl:priorVersion <https://l-jamora.github.io/m150-onto/0.5.0> ;
+                                        owl:versionInfo "0.6.0" .
 
 #################################################################
 #    Annotation properties
@@ -367,6 +370,10 @@ This ontology was created as part of a Bachelors Thesis into an investigation of
                                  rdfs:subPropertyOf <http://purl.org/dc/elements/1.1/date> .
 
 
+###  http://purl.org/ontology/bibo/status
+<http://purl.org/ontology/bibo/status> rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/vocab/vann/preferredNamespacePrefix
 <http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
 
@@ -474,7 +481,8 @@ xsd:date rdf:type rdfs:Datatype .
              rdf:type owl:FunctionalProperty ,
                       owl:AsymmetricProperty ,
                       owl:IrreflexiveProperty ;
-             rdfs:range :AreaCode .
+             rdfs:range :AreaCode ;
+             rdfs:comment "Object property relating an individual to an area code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG106 and KG106."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasAssessor
@@ -483,7 +491,8 @@ xsd:date rdf:type rdfs:Datatype .
              rdf:type owl:FunctionalProperty ,
                       owl:AsymmetricProperty ,
                       owl:IrreflexiveProperty ;
-             rdfs:range :Person .
+             rdfs:range :Person ;
+             rdfs:comment "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI205 and KI205."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasBackflowPrevention
@@ -492,12 +501,14 @@ xsd:date rdf:type rdfs:Datatype .
                        rdf:type owl:FunctionalProperty ,
                                 owl:AsymmetricProperty ,
                                 owl:IrreflexiveProperty ;
-                       rdfs:range :BackflowPrevention .
+                       rdfs:range :BackflowPrevention ;
+                       rdfs:comment "Object property relating an individual to a backflow prevention. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI109 and KI109."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasBasicData
 :hasBasicData rdf:type owl:ObjectProperty ,
-                       owl:IrreflexiveProperty .
+                       owl:IrreflexiveProperty ;
+              rdfs:comment "Object property relating an individual to its basic data. Characteristics: irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCameraSystemUsed
@@ -506,7 +517,8 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :CameraSystem .
+                     rdfs:range :CameraSystem ;
+                     rdfs:comment "Object property relating an individual to a camera system. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI006 and KI006."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCatchmentAreaCode
@@ -515,7 +527,8 @@ xsd:date rdf:type rdfs:Datatype .
                       rdf:type owl:FunctionalProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:range :CatchmentAreaCode .
+                      rdfs:range :CatchmentAreaCode ;
+                      rdfs:comment "Object property relating an individual to a catchment area code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG107 and KG107."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasClassifier
@@ -524,7 +537,8 @@ xsd:date rdf:type rdfs:Datatype .
                rdf:type owl:FunctionalProperty ,
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
-               rdfs:range :Person .
+               rdfs:range :Person ;
+               rdfs:comment "Object property relating an individual to a person. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ205 and KZ205."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCleaning
@@ -533,7 +547,8 @@ xsd:date rdf:type rdfs:Datatype .
              rdf:type owl:FunctionalProperty ,
                       owl:AsymmetricProperty ,
                       owl:IrreflexiveProperty ;
-             rdfs:range :Cleaning .
+             rdfs:range :Cleaning ;
+             rdfs:comment "Object property relating an individual to a cleaning. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI107 and KI107."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasClient
@@ -542,7 +557,8 @@ xsd:date rdf:type rdfs:Datatype .
            rdf:type owl:FunctionalProperty ,
                     owl:AsymmetricProperty ,
                     owl:IrreflexiveProperty ;
-           rdfs:range :Person .
+           rdfs:range :Person ;
+           rdfs:comment "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI001 and KI001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCodingSystem
@@ -551,7 +567,8 @@ xsd:date rdf:type rdfs:Datatype .
                  rdf:type owl:FunctionalProperty ,
                           owl:AsymmetricProperty ,
                           owl:IrreflexiveProperty ;
-                 rdfs:range :CodingSystem .
+                 rdfs:range :CodingSystem ;
+                 rdfs:comment "Object property relating an individual to a coding system. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI005 and KI005."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCompany
@@ -560,14 +577,16 @@ xsd:date rdf:type rdfs:Datatype .
             rdf:type owl:FunctionalProperty ,
                      owl:AsymmetricProperty ,
                      owl:IrreflexiveProperty ;
-            rdfs:range :Organization .
+            rdfs:range :Organization ;
+            rdfs:comment "Object property relating an individual to an organization. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI111 and KI111."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionData
 :hasConditionData rdf:type owl:ObjectProperty ;
                   rdfs:subPropertyOf :hasInspectionData ;
                   rdf:type owl:AsymmetricProperty ,
-                           owl:IrreflexiveProperty .
+                           owl:IrreflexiveProperty ;
+                  rdfs:comment "Object property relating an individual to its condition data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCoordinateSystem
@@ -576,7 +595,8 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :CoordinateSystem .
+                     rdfs:range :CoordinateSystem ;
+                     rdfs:comment "Object property relating an individual to a coordinate system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP002."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasDataStatus
@@ -585,7 +605,8 @@ xsd:date rdf:type rdfs:Datatype .
                rdf:type owl:FunctionalProperty ,
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
-               rdfs:range :DataStatus .
+               rdfs:range :DataStatus ;
+               rdfs:comment "Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasDistrictCode
@@ -594,7 +615,8 @@ xsd:date rdf:type rdfs:Datatype .
                  rdf:type owl:FunctionalProperty ,
                           owl:AsymmetricProperty ,
                           owl:IrreflexiveProperty ;
-                 rdfs:range :DistrictCode .
+                 rdfs:range :DistrictCode ;
+                 rdfs:comment "Object property relating an individual to a district code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG103 and KG103."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasDistrictName
@@ -603,7 +625,8 @@ xsd:date rdf:type rdfs:Datatype .
                  rdf:type owl:FunctionalProperty ,
                           owl:AsymmetricProperty ,
                           owl:IrreflexiveProperty ;
-                 rdfs:range :District .
+                 rdfs:range :District ;
+                 rdfs:comment "Object property relating an individual to a district. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG104 and KG104."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasElevationAccuracy
@@ -612,7 +635,8 @@ xsd:date rdf:type rdfs:Datatype .
                       rdf:type owl:FunctionalProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:range :ElevationAccuracy .
+                      rdfs:range :ElevationAccuracy ;
+                      rdfs:comment "Object property relating an individual to an elevation accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP009."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasElevationSystem
@@ -621,7 +645,8 @@ xsd:date rdf:type rdfs:Datatype .
                     rdf:type owl:FunctionalProperty ,
                              owl:AsymmetricProperty ,
                              owl:IrreflexiveProperty ;
-                    rdfs:range :ElevationSystem .
+                    rdfs:range :ElevationSystem ;
+                    rdfs:comment "Object property relating an individual to an elevation system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP010."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasFloodArea
@@ -630,7 +655,8 @@ xsd:date rdf:type rdfs:Datatype .
               rdf:type owl:FunctionalProperty ,
                        owl:AsymmetricProperty ,
                        owl:IrreflexiveProperty ;
-              rdfs:range :FloodArea .
+              rdfs:range :FloodArea ;
+              rdfs:comment "Object property relating an individual to a flood area. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG406 and KG406."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasFloodingFrequency
@@ -639,13 +665,15 @@ xsd:date rdf:type rdfs:Datatype .
                       rdf:type owl:FunctionalProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:range :FloodingFrequency .
+                      rdfs:range :FloodingFrequency ;
+                      rdfs:comment "Object property relating an individual to a flooding frequency. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG408 and KG408."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryObjectData
 :hasGeometryObjectData rdf:type owl:ObjectProperty ,
                                 owl:AsymmetricProperty ,
-                                owl:IrreflexiveProperty .
+                                owl:IrreflexiveProperty ;
+                       rdfs:comment "Object property relating an individual to its geometry object data. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryObjectIdentifier
@@ -654,7 +682,8 @@ xsd:date rdf:type rdfs:Datatype .
                              rdf:type owl:FunctionalProperty ,
                                       owl:AsymmetricProperty ,
                                       owl:IrreflexiveProperty ;
-                             rdfs:range :GeometryObjectIdentification .
+                             rdfs:range :GeometryObjectIdentification ;
+                             rdfs:comment "Object property relating an individual to a geometry object identification. Subproperty of hasGeometryObjectData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GO002."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryObjectType
@@ -663,14 +692,16 @@ xsd:date rdf:type rdfs:Datatype .
                        rdf:type owl:FunctionalProperty ,
                                 owl:AsymmetricProperty ,
                                 owl:IrreflexiveProperty ;
-                       rdfs:range :GeometryObjectType .
+                       rdfs:range :GeometryObjectType ;
+                       rdfs:comment "Object property relating an individual to a geometry object type. Subproperty of hasGeometryObjectData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GO003."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryPointData
 :hasGeometryPointData rdf:type owl:ObjectProperty ;
                       rdfs:subPropertyOf owl:topObjectProperty ;
                       rdf:type owl:AsymmetricProperty ,
-                               owl:IrreflexiveProperty .
+                               owl:IrreflexiveProperty ;
+                      rdfs:comment "Object property relating an individual to its geometry point data. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGroundwaterLevel
@@ -679,7 +710,8 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :Groundwater .
+                     rdfs:range :Groundwater ;
+                     rdfs:comment "Object property relating an individual to a groundwater. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG405 and KG405."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasImageName
@@ -688,14 +720,16 @@ xsd:date rdf:type rdfs:Datatype .
               rdf:type owl:FunctionalProperty ,
                        owl:AsymmetricProperty ,
                        owl:IrreflexiveProperty ;
-              rdfs:range :Photo .
+              rdfs:range :Photo ;
+              rdfs:comment "Object property relating an individual to a photo. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ009 and KZ009."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasInspectionData
 :hasInspectionData rdf:type owl:ObjectProperty ;
                    rdfs:subPropertyOf owl:topObjectProperty ;
                    rdf:type owl:AsymmetricProperty ,
-                            owl:IrreflexiveProperty .
+                            owl:IrreflexiveProperty ;
+                   rdfs:comment "Object property relating an individual to its inspection data. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasInspectionReason
@@ -704,7 +738,8 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :InspectionReason .
+                     rdfs:range :InspectionReason ;
+                     rdfs:comment "Object property relating an individual to an inspection reason. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI004 and KI004."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasInspectionType
@@ -713,7 +748,8 @@ xsd:date rdf:type rdfs:Datatype .
                    rdf:type owl:FunctionalProperty ,
                             owl:AsymmetricProperty ,
                             owl:IrreflexiveProperty ;
-                   rdfs:range :InspectionType .
+                   rdfs:range :InspectionType ;
+                   rdfs:comment "Object property relating an individual to an inspection type. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI103 and KI103."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasInspector
@@ -723,7 +759,8 @@ xsd:date rdf:type rdfs:Datatype .
               rdf:type owl:FunctionalProperty ,
                        owl:AsymmetricProperty ,
                        owl:IrreflexiveProperty ;
-              rdfs:range :Person .
+              rdfs:range :Person ;
+              rdfs:comment "Object property relating an individual to a person. Subproperty of hasInspectionData. Inverse of isInspectorIn. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI112 and KI112."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMaterial
@@ -733,14 +770,16 @@ xsd:date rdf:type rdfs:Datatype .
              rdf:type owl:FunctionalProperty ,
                       owl:AsymmetricProperty ,
                       owl:IrreflexiveProperty ;
-             rdfs:range :Material .
+             rdfs:range :Material ;
+             rdfs:comment "Object property relating an individual to a material. Subproperty of hasBasicData. Inverse of isMaterialOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG304 and KG304."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMeasurementData
 :hasMeasurementData rdf:type owl:ObjectProperty ;
                     rdfs:subPropertyOf :hasInspectionData ;
                     rdf:type owl:AsymmetricProperty ,
-                             owl:IrreflexiveProperty .
+                             owl:IrreflexiveProperty ;
+                    rdfs:comment "Object property relating an individual to its measurement data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMeasurementValueType
@@ -749,7 +788,8 @@ xsd:date rdf:type rdfs:Datatype .
                          rdf:type owl:FunctionalProperty ,
                                   owl:AsymmetricProperty ,
                                   owl:IrreflexiveProperty ;
-                         rdfs:range :MeasurementValueType .
+                         rdfs:range :MeasurementValueType ;
+                         rdfs:comment "Object property relating an individual to a measurement value type. Subproperty of hasMeasurementData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HM002."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMunicipalityCode
@@ -758,14 +798,16 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :MunicipalityCode .
+                     rdfs:range :MunicipalityCode ;
+                     rdfs:comment "Object property relating an individual to a municipality code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG105 and KG105."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeBasicData
 :hasNodeBasicData rdf:type owl:ObjectProperty ;
                   rdfs:subPropertyOf :hasBasicData ;
                   rdf:type owl:AsymmetricProperty ,
-                           owl:IrreflexiveProperty .
+                           owl:IrreflexiveProperty ;
+                  rdfs:comment "Object property relating an individual to its node basic data. Subproperty of hasBasicData. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeBenchMaterial
@@ -774,7 +816,8 @@ xsd:date rdf:type rdfs:Datatype .
                       rdf:type owl:FunctionalProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:range :Material .
+                      rdfs:range :Material ;
+                      rdfs:comment "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG320."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeChannelMaterial
@@ -783,7 +826,8 @@ xsd:date rdf:type rdfs:Datatype .
                         rdf:type owl:FunctionalProperty ,
                                  owl:AsymmetricProperty ,
                                  owl:IrreflexiveProperty ;
-                        rdfs:range :Material .
+                        rdfs:range :Material ;
+                        rdfs:comment "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG317."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeChannelShape
@@ -792,7 +836,8 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :Shape .
+                     rdfs:range :Shape ;
+                     rdfs:comment "Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG316."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeClimbingAid
@@ -801,7 +846,8 @@ xsd:date rdf:type rdfs:Datatype .
                     rdf:type owl:FunctionalProperty ,
                              owl:AsymmetricProperty ,
                              owl:IrreflexiveProperty ;
-                    rdfs:range :ClimbingAid .
+                    rdfs:range :ClimbingAid ;
+                    rdfs:comment "Object property relating an individual to a climbing aid. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG323."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeClimbingAidMaterial
@@ -810,14 +856,16 @@ xsd:date rdf:type rdfs:Datatype .
                             rdf:type owl:FunctionalProperty ,
                                      owl:AsymmetricProperty ,
                                      owl:IrreflexiveProperty ;
-                            rdfs:range :ClimbingAidMaterial .
+                            rdfs:range :ClimbingAidMaterial ;
+                            rdfs:comment "Object property relating an individual to a climbing aid material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG325."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeConditionData
 :hasNodeConditionData rdf:type owl:ObjectProperty ;
                       rdfs:subPropertyOf :hasConditionData ;
                       rdf:type owl:AsymmetricProperty ,
-                               owl:IrreflexiveProperty .
+                               owl:IrreflexiveProperty ;
+                      rdfs:comment "Object property relating an individual to its node condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeConditionLocalizedRepair
@@ -826,7 +874,8 @@ xsd:date rdf:type rdfs:Datatype .
                                  rdf:type owl:FunctionalProperty ,
                                           owl:AsymmetricProperty ,
                                           owl:IrreflexiveProperty ;
-                                 rdfs:range :LocalizedRepairNode .
+                                 rdfs:range :LocalizedRepairNode ;
+                                 rdfs:comment "Object property relating an individual to a localized repair node. Subproperty of hasNodeConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KZ016."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeCoverClass
@@ -835,7 +884,8 @@ xsd:date rdf:type rdfs:Datatype .
                    rdf:type owl:FunctionalProperty ,
                             owl:AsymmetricProperty ,
                             owl:IrreflexiveProperty ;
-                   rdfs:range :CoverClass .
+                   rdfs:range :CoverClass ;
+                   rdfs:comment "Object property relating an individual to a cover class. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG312."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeCoverMaterial
@@ -844,7 +894,8 @@ xsd:date rdf:type rdfs:Datatype .
                       rdf:type owl:FunctionalProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:range :Material .
+                      rdfs:range :Material ;
+                      rdfs:comment "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG311."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeCoverShape
@@ -853,7 +904,8 @@ xsd:date rdf:type rdfs:Datatype .
                    rdf:type owl:FunctionalProperty ,
                             owl:AsymmetricProperty ,
                             owl:IrreflexiveProperty ;
-                   rdfs:range :Shape .
+                   rdfs:range :Shape ;
+                   rdfs:comment "Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG310."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionAmbientAir
@@ -862,7 +914,8 @@ xsd:date rdf:type rdfs:Datatype .
                              rdf:type owl:FunctionalProperty ,
                                       owl:AsymmetricProperty ,
                                       owl:IrreflexiveProperty ;
-                             rdfs:range :AmbientAir .
+                             rdfs:range :AmbientAir ;
+                             rdfs:comment "Object property relating an individual to an ambient air. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI121."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionAmbientPhoto
@@ -871,7 +924,8 @@ xsd:date rdf:type rdfs:Datatype .
                                rdf:type owl:FunctionalProperty ,
                                         owl:AsymmetricProperty ,
                                         owl:IrreflexiveProperty ;
-                               rdfs:range :AmbientPhoto .
+                               rdfs:range :AmbientPhoto ;
+                               rdfs:comment "Object property relating an individual to an ambient photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI122."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionCircumferentialReferencePoint
@@ -880,14 +934,16 @@ xsd:date rdf:type rdfs:Datatype .
                                                 rdf:type owl:FunctionalProperty ,
                                                          owl:AsymmetricProperty ,
                                                          owl:IrreflexiveProperty ;
-                                                rdfs:range :CircumferentialReferencePoint .
+                                                rdfs:range :CircumferentialReferencePoint ;
+                                                rdfs:comment "Object property relating an individual to a circumferential reference point. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI102."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionData
 :hasNodeInspectionData rdf:type owl:ObjectProperty ;
                        rdfs:subPropertyOf :hasInspectionData ;
                        rdf:type owl:AsymmetricProperty ,
-                                owl:IrreflexiveProperty .
+                                owl:IrreflexiveProperty ;
+                       rdfs:comment "Object property relating an individual to its node inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionDigitalPhotoName
@@ -896,7 +952,8 @@ xsd:date rdf:type rdfs:Datatype .
                                    rdf:type owl:FunctionalProperty ,
                                             owl:AsymmetricProperty ,
                                             owl:IrreflexiveProperty ;
-                                   rdfs:range :DigitalPhoto .
+                                   rdfs:range :DigitalPhoto ;
+                                   rdfs:comment "Object property relating an individual to a digital photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI118."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionVerticalReferencePoint
@@ -905,7 +962,8 @@ xsd:date rdf:type rdfs:Datatype .
                                          rdf:type owl:FunctionalProperty ,
                                                   owl:AsymmetricProperty ,
                                                   owl:IrreflexiveProperty ;
-                                         rdfs:range :VerticalReferencePoint .
+                                         rdfs:range :VerticalReferencePoint ;
+                                         rdfs:comment "Object property relating an individual to a vertical reference point. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI101."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInternalProtection
@@ -914,7 +972,8 @@ xsd:date rdf:type rdfs:Datatype .
                            rdf:type owl:FunctionalProperty ,
                                     owl:AsymmetricProperty ,
                                     owl:IrreflexiveProperty ;
-                           rdfs:range :InternalProtection .
+                           rdfs:range :InternalProtection ;
+                           rdfs:comment "Object property relating an individual to an internal protection. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG321."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInternalProtectionMaterial
@@ -923,7 +982,8 @@ xsd:date rdf:type rdfs:Datatype .
                                    rdf:type owl:FunctionalProperty ,
                                             owl:AsymmetricProperty ,
                                             owl:IrreflexiveProperty ;
-                                   rdfs:range :Material .
+                                   rdfs:range :Material ;
+                                   rdfs:comment "Object property relating an individual to a material. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG322."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeManholeShape
@@ -932,7 +992,8 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :Shape .
+                     rdfs:range :Shape ;
+                     rdfs:comment "Object property relating an individual to a shape. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG307."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeMeasurementTechnology
@@ -941,7 +1002,8 @@ xsd:date rdf:type rdfs:Datatype .
                               rdf:type owl:FunctionalProperty ,
                                        owl:AsymmetricProperty ,
                                        owl:IrreflexiveProperty ;
-                              rdfs:range :MeasurementTechnology .
+                              rdfs:range :MeasurementTechnology ;
+                              rdfs:comment "Object property relating an individual to a measurement technology. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG326."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureComponent
@@ -950,14 +1012,16 @@ xsd:date rdf:type rdfs:Datatype .
                            rdf:type owl:FunctionalProperty ,
                                     owl:AsymmetricProperty ,
                                     owl:IrreflexiveProperty ;
-                           rdfs:range :NodeStructureComponent .
+                           rdfs:range :NodeStructureComponent ;
+                           rdfs:comment "Object property relating an individual to a node structure component. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureData
 :hasNodeStructureData rdf:type owl:ObjectProperty ;
                       rdfs:subPropertyOf owl:topObjectProperty ;
                       rdf:type owl:AsymmetricProperty ,
-                               owl:IrreflexiveProperty .
+                               owl:IrreflexiveProperty ;
+                      rdfs:comment "Object property relating an individual to its node structure data. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureMaterial
@@ -966,7 +1030,8 @@ xsd:date rdf:type rdfs:Datatype .
                           rdf:type owl:FunctionalProperty ,
                                    owl:AsymmetricProperty ,
                                    owl:IrreflexiveProperty ;
-                          rdfs:range :Material .
+                          rdfs:range :Material ;
+                          rdfs:comment "Object property relating an individual to a material. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA002."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureShape
@@ -975,7 +1040,8 @@ xsd:date rdf:type rdfs:Datatype .
                        rdf:type owl:FunctionalProperty ,
                                 owl:AsymmetricProperty ,
                                 owl:IrreflexiveProperty ;
-                       rdfs:range :Shape .
+                       rdfs:range :Shape ;
+                       rdfs:comment "Object property relating an individual to a shape. Subproperty of hasNodeStructureData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KA007."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureType
@@ -984,7 +1050,8 @@ xsd:date rdf:type rdfs:Datatype .
                       rdf:type owl:FunctionalProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:range :NodeStructureType .
+                      rdfs:range :NodeStructureType ;
+                      rdfs:comment "Object property relating an individual to a structure type. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG306."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeType
@@ -993,7 +1060,8 @@ xsd:date rdf:type rdfs:Datatype .
              rdf:type owl:FunctionalProperty ,
                       owl:AsymmetricProperty ,
                       owl:IrreflexiveProperty ;
-             rdfs:range :NodeType .
+             rdfs:range :NodeType ;
+             rdfs:comment "Object property relating an individual to a node type. Subproperty of hasNodeBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KG305."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasOperationalStatus
@@ -1002,7 +1070,8 @@ xsd:date rdf:type rdfs:Datatype .
                       rdf:type owl:FunctionalProperty ,
                                owl:AsymmetricProperty ,
                                owl:IrreflexiveProperty ;
-                      rdfs:range :OperationalStatus .
+                      rdfs:range :OperationalStatus ;
+                      rdfs:comment "Object property relating an individual to an operational status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG401 and KG401."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasOrientation
@@ -1011,7 +1080,8 @@ xsd:date rdf:type rdfs:Datatype .
                 rdf:type owl:FunctionalProperty ,
                          owl:AsymmetricProperty ,
                          owl:IrreflexiveProperty ;
-                rdfs:range :Orientation .
+                rdfs:range :Orientation ;
+                rdfs:comment "Object property relating an individual to an orientation. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP102."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasOwner
@@ -1020,7 +1090,8 @@ xsd:date rdf:type rdfs:Datatype .
           rdf:type owl:FunctionalProperty ,
                    owl:AsymmetricProperty ,
                    owl:IrreflexiveProperty ;
-          rdfs:range :Ownership .
+          rdfs:range :Ownership ;
+          rdfs:comment "Object property relating an individual to an ownership. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG402 and KG402."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPhotoStorageMedium
@@ -1029,13 +1100,15 @@ xsd:date rdf:type rdfs:Datatype .
                        rdf:type owl:FunctionalProperty ,
                                 owl:AsymmetricProperty ,
                                 owl:IrreflexiveProperty ;
-                       rdfs:range :PhotoStorageMedium .
+                       rdfs:range :PhotoStorageMedium ;
+                       rdfs:comment "Object property relating an individual to a photo storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI117 and KI117."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionBasicData
 :hasPipeSectionBasicData rdf:type owl:ObjectProperty ;
                          rdfs:subPropertyOf :hasBasicData ;
-                         rdf:type owl:IrreflexiveProperty .
+                         rdf:type owl:IrreflexiveProperty ;
+                         rdfs:comment "Object property relating an individual to its pipe section basic data. Subproperty of hasBasicData. Characteristics: irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionBeddingType
@@ -1044,7 +1117,8 @@ xsd:date rdf:type rdfs:Datatype .
                            rdf:type owl:FunctionalProperty ,
                                     owl:AsymmetricProperty ,
                                     owl:IrreflexiveProperty ;
-                           rdfs:range :BeddingType .
+                           rdfs:range :BeddingType ;
+                           rdfs:comment "Object property relating an individual to a bedding type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG411."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionBottomNodeDesignation
@@ -1052,14 +1126,16 @@ xsd:date rdf:type rdfs:Datatype .
                                      rdfs:subPropertyOf :hasPipeSectionBasicData ;
                                      owl:inverseOf :hasPipeSectionTopNodeDesignation ;
                                      rdf:type owl:AsymmetricProperty ,
-                                              owl:IrreflexiveProperty .
+                                              owl:IrreflexiveProperty ;
+                                     rdfs:comment "Object property relating an individual to its pipe section bottom node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionTopNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG004."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConditionData
 :hasPipeSectionConditionData rdf:type owl:ObjectProperty ;
                              rdfs:subPropertyOf :hasConditionData ;
                              rdf:type owl:AsymmetricProperty ,
-                                      owl:IrreflexiveProperty .
+                                      owl:IrreflexiveProperty ;
+                             rdfs:comment "Object property relating an individual to its pipe section condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConditionLocalizedRepair
@@ -1068,7 +1144,8 @@ xsd:date rdf:type rdfs:Datatype .
                                         rdf:type owl:FunctionalProperty ,
                                                  owl:AsymmetricProperty ,
                                                  owl:IrreflexiveProperty ;
-                                        rdfs:range :LocalizedRepairSewer .
+                                        rdfs:range :LocalizedRepairSewer ;
+                                        rdfs:comment "Object property relating an individual to a localized repair sewer. Subproperty of hasPipeSectionConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HZ016."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConnectingPipeStationingDirection
@@ -1076,7 +1153,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                  rdfs:subPropertyOf :hasPipeSectionBasicData ;
                                                  rdf:type owl:AsymmetricProperty ,
                                                           owl:IrreflexiveProperty ;
-                                                 rdfs:range :FlowingDirection .
+                                                 rdfs:range :FlowingDirection ;
+                                                 rdfs:comment "Object property relating an individual to a flowing direction. Subproperty of hasPipeSectionBasicData. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG008."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionEndPointDesignation
@@ -1084,7 +1162,8 @@ xsd:date rdf:type rdfs:Datatype .
                                    rdfs:subPropertyOf :hasPipeSectionBasicData ;
                                    rdf:type owl:FunctionalProperty ,
                                             owl:AsymmetricProperty ,
-                                            owl:IrreflexiveProperty .
+                                            owl:IrreflexiveProperty ;
+                                   rdfs:comment "Object property relating an individual to its pipe section end point designation. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG005."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionEndPointType
@@ -1093,14 +1172,16 @@ xsd:date rdf:type rdfs:Datatype .
                             rdf:type owl:FunctionalProperty ,
                                      owl:AsymmetricProperty ,
                                      owl:IrreflexiveProperty ;
-                            rdfs:range :NodeType .
+                            rdfs:range :NodeType ;
+                            rdfs:comment "Object property relating an individual to a node type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG010."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionData
 :hasPipeSectionInspectionData rdf:type owl:ObjectProperty ;
                               rdfs:subPropertyOf :hasInspectionData ;
                               rdf:type owl:AsymmetricProperty ,
-                                       owl:IrreflexiveProperty .
+                                       owl:IrreflexiveProperty ;
+                              rdfs:comment "Object property relating an individual to its pipe section inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionDirection
@@ -1108,7 +1189,8 @@ xsd:date rdf:type rdfs:Datatype .
                                    rdfs:subPropertyOf :hasPipeSectionInspectionData ;
                                    rdf:type owl:AsymmetricProperty ,
                                             owl:IrreflexiveProperty ;
-                                   rdfs:range :FlowingDirection .
+                                   rdfs:range :FlowingDirection ;
+                                   rdfs:comment "Object property relating an individual to a flowing direction. Subproperty of hasPipeSectionInspectionData. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HI101."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionReferencePointStart
@@ -1117,7 +1199,8 @@ xsd:date rdf:type rdfs:Datatype .
                                              rdf:type owl:FunctionalProperty ,
                                                       owl:AsymmetricProperty ,
                                                       owl:IrreflexiveProperty ;
-                                             rdfs:range :PipeSectionInspectionReferencePointStart .
+                                             rdfs:range :PipeSectionInspectionReferencePointStart ;
+                                             rdfs:comment "Object property relating an individual to a pipe section inspection start reference point. Subproperty of hasPipeSectionInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HI102."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionObjectType
@@ -1126,7 +1209,8 @@ xsd:date rdf:type rdfs:Datatype .
                           rdf:type owl:FunctionalProperty ,
                                    owl:AsymmetricProperty ,
                                    owl:IrreflexiveProperty ;
-                          rdfs:range :ObjectType .
+                          rdfs:range :ObjectType ;
+                          rdfs:comment "Object property relating an individual to an object type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG006."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionProfileLining
@@ -1135,7 +1219,8 @@ xsd:date rdf:type rdfs:Datatype .
                              rdf:type owl:FunctionalProperty ,
                                       owl:AsymmetricProperty ,
                                       owl:IrreflexiveProperty ;
-                             rdfs:range :ProfileLining .
+                             rdfs:range :ProfileLining ;
+                             rdfs:comment "Object property relating an individual to a profile lining. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG308."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionProfileLiningMaterial
@@ -1144,7 +1229,8 @@ xsd:date rdf:type rdfs:Datatype .
                                      rdf:type owl:FunctionalProperty ,
                                               owl:AsymmetricProperty ,
                                               owl:IrreflexiveProperty ;
-                                     rdfs:range :Material .
+                                     rdfs:range :Material ;
+                                     rdfs:comment "Object property relating an individual to a material. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG309."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionProfileType
@@ -1153,7 +1239,8 @@ xsd:date rdf:type rdfs:Datatype .
                            rdf:type owl:FunctionalProperty ,
                                     owl:AsymmetricProperty ,
                                     owl:IrreflexiveProperty ;
-                           rdfs:range :ProfileType .
+                           rdfs:range :ProfileType ;
+                           rdfs:comment "Object property relating an individual to a profile type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG305."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionStatusProfileDetail
@@ -1162,14 +1249,16 @@ xsd:date rdf:type rdfs:Datatype .
                                    rdf:type owl:FunctionalProperty ,
                                             owl:AsymmetricProperty ,
                                             owl:IrreflexiveProperty ;
-                                   rdfs:range :DataStatus .
+                                   rdfs:range :DataStatus ;
+                                   rdfs:comment "Object property relating an individual to a data status. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG315."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionTopNodeDesignation
 :hasPipeSectionTopNodeDesignation rdf:type owl:ObjectProperty ;
                                   rdfs:subPropertyOf :hasPipeSectionBasicData ;
                                   rdf:type owl:AsymmetricProperty ,
-                                           owl:IrreflexiveProperty .
+                                           owl:IrreflexiveProperty ;
+                                  rdfs:comment "Object property relating an individual to its pipe section top node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionBottomNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG003."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionType
@@ -1178,7 +1267,8 @@ xsd:date rdf:type rdfs:Datatype .
                     rdf:type owl:FunctionalProperty ,
                              owl:AsymmetricProperty ,
                              owl:IrreflexiveProperty ;
-                    rdfs:range :PipeSectionType .
+                    rdfs:range :PipeSectionType ;
+                    rdfs:comment "Object property relating an individual to a pipe section type. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG313."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPointType
@@ -1187,7 +1277,8 @@ xsd:date rdf:type rdfs:Datatype .
               rdf:type owl:FunctionalProperty ,
                        owl:AsymmetricProperty ,
                        owl:IrreflexiveProperty ;
-              rdfs:range :PointTypeInCircularArc .
+              rdfs:range :PointTypeInCircularArc ;
+              rdfs:comment "Object property relating an individual to a point type in circular arc. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP101."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPositionalAccuracy
@@ -1196,7 +1287,8 @@ xsd:date rdf:type rdfs:Datatype .
                        rdf:type owl:FunctionalProperty ,
                                 owl:AsymmetricProperty ,
                                 owl:IrreflexiveProperty ;
-                       rdfs:range :PositionAccuracy .
+                       rdfs:range :PositionAccuracy ;
+                       rdfs:comment "Object property relating an individual to a position accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP008."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasProcessingStatus
@@ -1205,7 +1297,8 @@ xsd:date rdf:type rdfs:Datatype .
                      rdf:type owl:FunctionalProperty ,
                               owl:AsymmetricProperty ,
                               owl:IrreflexiveProperty ;
-                     rdfs:range :ProcessingStatus .
+                     rdfs:range :ProcessingStatus ;
+                     rdfs:comment "Object property relating an individual to a processing status. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI007 and KI007."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasReport
@@ -1214,7 +1307,8 @@ xsd:date rdf:type rdfs:Datatype .
            rdf:type owl:FunctionalProperty ,
                     owl:AsymmetricProperty ,
                     owl:IrreflexiveProperty ;
-           rdfs:range :ReferenceReport .
+           rdfs:range :ReferenceReport ;
+           rdfs:comment "Object property relating an individual to a reference report. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI201, KI201, HZ201 and KZ201."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasReporter
@@ -1223,14 +1317,16 @@ xsd:date rdf:type rdfs:Datatype .
              rdf:type owl:FunctionalProperty ,
                       owl:AsymmetricProperty ,
                       owl:IrreflexiveProperty ;
-             rdfs:range :Person .
+             rdfs:range :Person ;
+             rdfs:comment "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI203, KI203, HZ203 and KZ203."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasRole
 :hasRole rdf:type owl:ObjectProperty ;
          rdfs:subPropertyOf owl:topObjectProperty ;
          owl:inverseOf :isRoleOf ;
-         rdfs:range :Role .
+         rdfs:range :Role ;
+         rdfs:comment "Object property relating an individual to a role. Inverse of isRoleOf."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasSewerType
@@ -1240,7 +1336,8 @@ xsd:date rdf:type rdfs:Datatype .
               rdf:type owl:FunctionalProperty ,
                        owl:AsymmetricProperty ,
                        owl:IrreflexiveProperty ;
-              rdfs:range :SewerType .
+              rdfs:range :SewerType ;
+              rdfs:comment "Object property relating an individual to a sewer type. Subproperty of hasBasicData. Inverse of isSewerTypeOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG301 and KG301."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasSewerUsage
@@ -1249,7 +1346,8 @@ xsd:date rdf:type rdfs:Datatype .
                rdf:type owl:FunctionalProperty ,
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
-               rdfs:range :SewerUsage .
+               rdfs:range :SewerUsage ;
+               rdfs:comment "Object property relating an individual to a sewer usage. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG302 and KG302."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasSiteManagement
@@ -1258,7 +1356,8 @@ xsd:date rdf:type rdfs:Datatype .
                    rdf:type owl:FunctionalProperty ,
                             owl:AsymmetricProperty ,
                             owl:IrreflexiveProperty ;
-                   rdfs:range :Person .
+                   rdfs:range :Person ;
+                   rdfs:comment "Object property relating an individual to a person. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI113 and KI113."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasSoilGroup
@@ -1267,7 +1366,8 @@ xsd:date rdf:type rdfs:Datatype .
               rdf:type owl:FunctionalProperty ,
                        owl:AsymmetricProperty ,
                        owl:IrreflexiveProperty ;
-              rdfs:range :SoilGroup .
+              rdfs:range :SoilGroup ;
+              rdfs:comment "Object property relating an individual to a soil group. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG409 and KG409."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasStatusData
@@ -1276,7 +1376,8 @@ xsd:date rdf:type rdfs:Datatype .
                rdf:type owl:FunctionalProperty ,
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
-               rdfs:range :DataStatus .
+               rdfs:range :DataStatus ;
+               rdfs:comment "Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG407 and KG407."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasStreetCode
@@ -1285,7 +1386,8 @@ xsd:date rdf:type rdfs:Datatype .
                rdf:type owl:FunctionalProperty ,
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
-               rdfs:range :StreetCode .
+               rdfs:range :StreetCode ;
+               rdfs:comment "Object property relating an individual to a street code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG101 and KG101."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasStreetName
@@ -1295,7 +1397,8 @@ xsd:date rdf:type rdfs:Datatype .
                rdf:type owl:FunctionalProperty ,
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
-               rdfs:range :Street .
+               rdfs:range :Street ;
+               rdfs:comment "Object property relating an individual to a street. Subproperty of hasBasicData. Inverse of isStreetOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG102 and KG102."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasTrafficArea
@@ -1304,7 +1407,8 @@ xsd:date rdf:type rdfs:Datatype .
                 rdf:type owl:FunctionalProperty ,
                          owl:AsymmetricProperty ,
                          owl:IrreflexiveProperty ;
-                rdfs:range :TrafficAreaLocation .
+                rdfs:range :TrafficAreaLocation ;
+                rdfs:comment "Object property relating an individual to a location in traffic area. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG404 and KG404."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasTreatmentPlantNumber
@@ -1313,7 +1417,8 @@ xsd:date rdf:type rdfs:Datatype .
                          rdf:type owl:FunctionalProperty ,
                                   owl:AsymmetricProperty ,
                                   owl:IrreflexiveProperty ;
-                         rdfs:range :TreatmentPlant .
+                         rdfs:range :TreatmentPlant ;
+                         rdfs:comment "Object property relating an individual to a treatment plant. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG108 and KG108."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasVideoFilename
@@ -1322,7 +1427,8 @@ xsd:date rdf:type rdfs:Datatype .
                   rdf:type owl:FunctionalProperty ,
                            owl:AsymmetricProperty ,
                            owl:IrreflexiveProperty ;
-                  rdfs:range :VideoFile .
+                  rdfs:range :VideoFile ;
+                  rdfs:comment "Object property relating an individual to a video file. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI116 and KI116."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasVideoStorageMedium
@@ -1331,7 +1437,8 @@ xsd:date rdf:type rdfs:Datatype .
                        rdf:type owl:FunctionalProperty ,
                                 owl:AsymmetricProperty ,
                                 owl:IrreflexiveProperty ;
-                       rdfs:range :VideoStorageMedium .
+                       rdfs:range :VideoStorageMedium ;
+                       rdfs:comment "Object property relating an individual to a video storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI114 and KI114."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasVideoStorageMediumName
@@ -1340,7 +1447,8 @@ xsd:date rdf:type rdfs:Datatype .
                            rdf:type owl:FunctionalProperty ,
                                     owl:AsymmetricProperty ,
                                     owl:IrreflexiveProperty ;
-                           rdfs:range :VideoStorageMedium .
+                           rdfs:range :VideoStorageMedium ;
+                           rdfs:comment "Object property relating an individual to a video storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI115 and KI115."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasWaterProtectionZone
@@ -1349,7 +1457,8 @@ xsd:date rdf:type rdfs:Datatype .
                         rdf:type owl:FunctionalProperty ,
                                  owl:AsymmetricProperty ,
                                  owl:IrreflexiveProperty ;
-                        rdfs:range :WaterProtectionZone .
+                        rdfs:range :WaterProtectionZone ;
+                        rdfs:comment "Object property relating an individual to a water protection zone. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG403 and KG403."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasWeather
@@ -1358,7 +1467,8 @@ xsd:date rdf:type rdfs:Datatype .
             rdf:type owl:FunctionalProperty ,
                      owl:AsymmetricProperty ,
                      owl:IrreflexiveProperty ;
-            rdfs:range :Weather .
+            rdfs:range :Weather ;
+            rdfs:comment "Object property relating an individual to a weather. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI106 and KI106."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#inspectedIn
@@ -1395,7 +1505,8 @@ xsd:date rdf:type rdfs:Datatype .
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
                rdfs:domain :Person ;
-               rdfs:range :InspectionReport .
+               rdfs:range :InspectionReport ;
+               rdfs:comment "Object property relating a person to an inspection report. Inverse of hasInspector. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#isMaterialOf
@@ -1403,7 +1514,8 @@ xsd:date rdf:type rdfs:Datatype .
                        owl:AsymmetricProperty ,
                        owl:IrreflexiveProperty ;
               rdfs:domain :Material ;
-              rdfs:range :Component .
+              rdfs:range :Component ;
+              rdfs:comment "Object property relating a material to a component. Inverse of hasMaterial. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#isParentOf
@@ -1417,7 +1529,8 @@ xsd:date rdf:type rdfs:Datatype .
 :isRoleOf rdf:type owl:ObjectProperty ,
                    owl:AsymmetricProperty ,
                    owl:IrreflexiveProperty ;
-          rdfs:domain :Role .
+          rdfs:domain :Role ;
+          rdfs:comment "Object property relating a role to another individual. Inverse of hasRole. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#isSewerTypeOf
@@ -1425,7 +1538,8 @@ xsd:date rdf:type rdfs:Datatype .
                         owl:AsymmetricProperty ,
                         owl:IrreflexiveProperty ;
                rdfs:domain :SewerType ;
-               rdfs:range :Component .
+               rdfs:range :Component ;
+               rdfs:comment "Object property relating a sewer type to a component. Inverse of hasSewerType. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#isStreetOf
@@ -1433,7 +1547,8 @@ xsd:date rdf:type rdfs:Datatype .
                      owl:AsymmetricProperty ,
                      owl:IrreflexiveProperty ;
             rdfs:domain :Street ;
-            rdfs:range :Component .
+            rdfs:range :Component ;
+            rdfs:comment "Object property relating a street to a component. Inverse of hasStreetName. Characteristics: asymmetric and irreflexive."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#renderedBy
@@ -1461,95 +1576,111 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#hasAlternativeDesignation
 :hasAlternativeDesignation rdf:type owl:DatatypeProperty ;
                            rdfs:subPropertyOf :hasBasicDataProperty ;
-                           rdfs:range xsd:string .
+                           rdfs:range xsd:string ;
+                           rdfs:comment "Datatype property giving an individual its alternative designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG002 and KG002."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasAssessmentClass
 :hasAssessmentClass rdf:type owl:DatatypeProperty ;
                     rdfs:subPropertyOf :hasInspectionDataProperty ;
-                    rdfs:range xsd:integer .
+                    rdfs:range xsd:integer ;
+                    rdfs:comment "Datatype property giving an individual its assessment class as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI216 and KI216."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasAssessmentDate
 :hasAssessmentDate rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf :hasInspectionDataProperty ;
-                   rdfs:range xsd:dateTime .
+                   rdfs:range xsd:dateTime ;
+                   rdfs:comment "Datatype property giving an individual its assessment date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI204 and KI204."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasBasicDataProperty
 :hasBasicDataProperty rdf:type owl:DatatypeProperty ;
-                      rdfs:subPropertyOf owl:topDataProperty .
+                      rdfs:subPropertyOf owl:topDataProperty ;
+                      rdfs:comment "Datatype property giving an individual its basic data property as a value as a literal."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCameraSpecificDataPlaceholder
 :hasCameraSpecificDataPlaceholder rdf:type owl:DatatypeProperty ;
                                   rdfs:subPropertyOf :hasConditionDataProperty ;
-                                  rdfs:range xsd:string .
+                                  rdfs:range xsd:string ;
+                                  rdfs:comment "Datatype property giving an individual its camera specific data placeholder as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ997 and KZ997."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCharacterization1
 :hasCharacterization1 rdf:type owl:DatatypeProperty ;
                       rdfs:subPropertyOf :hasConditionDataProperty ;
-                      rdfs:range xsd:string .
+                      rdfs:range xsd:string ;
+                      rdfs:comment "Datatype property giving an individual its characterization1 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ014 and KZ014."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasCharacterization2
 :hasCharacterization2 rdf:type owl:DatatypeProperty ;
                       rdfs:subPropertyOf :hasConditionDataProperty ;
-                      rdfs:range xsd:string .
+                      rdfs:range xsd:string ;
+                      rdfs:comment "Datatype property giving an individual its characterization2 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ015 and KZ015."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasClassificationDate
 :hasClassificationDate rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf :hasConditionDataProperty ;
-                       rdfs:range xsd:dateTime .
+                       rdfs:range xsd:dateTime ;
+                       rdfs:comment "Datatype property giving an individual its classification date as a value of type xsd:dateTime. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ204 and KZ204."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionClassOperationalSafety
 :hasConditionClassOperationalSafety rdf:type owl:DatatypeProperty ;
                                     rdfs:subPropertyOf :hasConditionDataProperty ;
-                                    rdfs:range xsd:integer .
+                                    rdfs:range xsd:integer ;
+                                    rdfs:comment "Datatype property giving an individual its condition class operational safety as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ208 and KZ208."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionClassStructuralStability
 :hasConditionClassStructuralStability rdf:type owl:DatatypeProperty ;
                                       rdfs:subPropertyOf :hasConditionDataProperty ;
-                                      rdfs:range xsd:integer .
+                                      rdfs:range xsd:integer ;
+                                      rdfs:comment "Datatype property giving an individual its condition class structural stability as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ207 and KZ207."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionClassTightness
 :hasConditionClassTightness rdf:type owl:DatatypeProperty ;
                             rdfs:subPropertyOf :hasConditionDataProperty ;
-                            rdfs:range xsd:integer .
+                            rdfs:range xsd:integer ;
+                            rdfs:comment "Datatype property giving an individual its condition class tightness as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ206 and KZ206."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionCode
 :hasConditionCode rdf:type owl:DatatypeProperty ;
                   rdfs:subPropertyOf :hasConditionDataProperty ;
-                  rdfs:range xsd:string .
+                  rdfs:range xsd:string ;
+                  rdfs:comment "Datatype property giving an individual its condition code as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ002 and KZ002."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionDataProperty
 :hasConditionDataProperty rdf:type owl:DatatypeProperty ;
-                          rdfs:subPropertyOf :hasInspectionDataProperty .
+                          rdfs:subPropertyOf :hasInspectionDataProperty ;
+                          rdfs:comment "Datatype property giving an individual its condition data property as a value as a literal. Subproperty of hasInspectionDataProperty."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionPointsOperationalSafety
 :hasConditionPointsOperationalSafety rdf:type owl:DatatypeProperty ;
                                      rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                     rdfs:range xsd:integer .
+                                     rdfs:range xsd:integer ;
+                                     rdfs:comment "Datatype property giving an individual its condition points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI211 and KI211."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionPointsStructuralStability
 :hasConditionPointsStructuralStability rdf:type owl:DatatypeProperty ;
                                        rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                       rdfs:range xsd:integer .
+                                       rdfs:range xsd:integer ;
+                                       rdfs:comment "Datatype property giving an individual its condition points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI210 and KI210."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConditionPointsTightness
 :hasConditionPointsTightness rdf:type owl:DatatypeProperty ;
                              rdfs:subPropertyOf :hasInspectionDataProperty ;
-                             rdfs:range xsd:integer .
+                             rdfs:range xsd:integer ;
+                             rdfs:comment "Datatype property giving an individual its condition points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI209 and KI209."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasConnection
@@ -1564,6 +1695,7 @@ xsd:date rdf:type rdfs:Datatype .
           rdfs:subPropertyOf :hasBasicDataProperty ;
           rdfs:domain :Component ;
           rdfs:range xsd:decimal ;
+          rdfs:comment "Datatype property giving a component its depth as a value of type xsd:decimal. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG312 and KG211."@en ;
           rdfs:label "hasDepth"@en ,
                      "hatTiefe"@de .
 
@@ -1571,429 +1703,502 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#hasDesignation
 :hasDesignation rdf:type owl:DatatypeProperty ;
                 rdfs:subPropertyOf :hasBasicDataProperty ;
-                rdfs:range xsd:string .
+                rdfs:range xsd:string ;
+                rdfs:comment "Datatype property giving an individual its designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG001 and KG001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasEastCoordinate
 :hasEastCoordinate rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf :hasGeometryPointDataProperty ;
-                   rdfs:range xsd:string .
+                   rdfs:range xsd:string ;
+                   rdfs:comment "Datatype property giving an individual its east coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP005."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasEasting
 :hasEasting rdf:type owl:DatatypeProperty ;
             rdfs:subPropertyOf :hasGeometryPointDataProperty ;
-            rdfs:range xsd:decimal .
+            rdfs:range xsd:decimal ;
+            rdfs:comment "Datatype property giving an individual its easting as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP003."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasEvaluationPointsOperationalSafety
 :hasEvaluationPointsOperationalSafety rdf:type owl:DatatypeProperty ;
                                       rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                      rdfs:range xsd:integer .
+                                      rdfs:range xsd:integer ;
+                                      rdfs:comment "Datatype property giving an individual its evaluation points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI214 and KI214."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasEvaluationPointsStructuralStability
 :hasEvaluationPointsStructuralStability rdf:type owl:DatatypeProperty ;
                                         rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                        rdfs:range xsd:integer .
+                                        rdfs:range xsd:integer ;
+                                        rdfs:comment "Datatype property giving an individual its evaluation points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI213 and KI213."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasEvaluationPointsTightness
 :hasEvaluationPointsTightness rdf:type owl:DatatypeProperty ;
                               rdfs:subPropertyOf :hasInspectionDataProperty ;
-                              rdfs:range xsd:integer .
+                              rdfs:range xsd:integer ;
+                              rdfs:comment "Datatype property giving an individual its evaluation points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI212 and KI212."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryObjectDataProperty
 :hasGeometryObjectDataProperty rdf:type owl:DatatypeProperty ;
-                               rdfs:subPropertyOf owl:topDataProperty .
+                               rdfs:subPropertyOf owl:topDataProperty ;
+                               rdfs:comment "Datatype property giving an individual its geometry object data property as a value as a literal."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryObjectDesignation
 :hasGeometryObjectDesignation rdf:type owl:DatatypeProperty ;
                               rdfs:subPropertyOf :hasGeometryObjectDataProperty ;
-                              rdfs:range xsd:string .
+                              rdfs:range xsd:string ;
+                              rdfs:comment "Datatype property giving an individual its geometry object designation as a value of type xsd:string. Subproperty of hasGeometryObjectDataProperty. It corresponds to DWA-M 150 field GO001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryPointDataProperty
 :hasGeometryPointDataProperty rdf:type owl:DatatypeProperty ;
-                              rdfs:subPropertyOf owl:topDataProperty .
+                              rdfs:subPropertyOf owl:topDataProperty ;
+                              rdfs:comment "Datatype property giving an individual its geometry point data property as a value as a literal."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasGeometryPointDesignation
 :hasGeometryPointDesignation rdf:type owl:DatatypeProperty ;
                              rdfs:subPropertyOf :hasGeometryPointDataProperty ;
-                             rdfs:range xsd:string .
+                             rdfs:range xsd:string ;
+                             rdfs:comment "Datatype property giving an individual its geometry point designation as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasHeight
 :hasHeight rdf:type owl:DatatypeProperty ;
            rdfs:subPropertyOf :hasGeometryPointDataProperty ;
-           rdfs:range xsd:decimal .
+           rdfs:range xsd:decimal ;
+           rdfs:comment "Datatype property giving an individual its height as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP007."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasInspectionDataProperty
 :hasInspectionDataProperty rdf:type owl:DatatypeProperty ;
-                           rdfs:subPropertyOf owl:topDataProperty .
+                           rdfs:subPropertyOf owl:topDataProperty ;
+                           rdfs:comment "Datatype property giving an individual its inspection data property as a value as a literal."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasInspectionDateTime
 :hasInspectionDateTime rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf :hasInspectionDataProperty ;
-                       rdfs:range xsd:dateTime .
+                       rdfs:range xsd:dateTime ;
+                       rdfs:comment "Datatype property giving an individual its inspection date time as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI104, KI104, HI105 and KI105."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasInspectionNumber
 :hasInspectionNumber rdf:type owl:DatatypeProperty ;
                      rdfs:subPropertyOf :hasInspectionDataProperty ;
-                     rdfs:range xsd:integer .
+                     rdfs:range xsd:integer ;
+                     rdfs:comment "Datatype property giving an individual its inspection number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI003 and KI003."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasLinearDamage
 :hasLinearDamage rdf:type owl:DatatypeProperty ;
                  rdfs:subPropertyOf :hasConditionDataProperty ;
-                 rdfs:range xsd:string .
+                 rdfs:range xsd:string ;
+                 rdfs:comment "Datatype property giving an individual its linear damage as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ005 and KZ005."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasLongText
 :hasLongText rdf:type owl:DatatypeProperty ;
              rdfs:subPropertyOf :hasConditionDataProperty ;
-             rdfs:range xsd:string .
+             rdfs:range xsd:string ;
+             rdfs:comment "Datatype property giving an individual its long text as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ010 and KZ010."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMaximumConditionClassOperationalSafety
 :hasMaximumConditionClassOperationalSafety rdf:type owl:DatatypeProperty ;
                                            rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                           rdfs:range xsd:integer .
+                                           rdfs:range xsd:integer ;
+                                           rdfs:comment "Datatype property giving an individual its maximum condition class operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI208 and KI208."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMaximumConditionClassStructuralStability
 :hasMaximumConditionClassStructuralStability rdf:type owl:DatatypeProperty ;
                                              rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                             rdfs:range xsd:integer .
+                                             rdfs:range xsd:integer ;
+                                             rdfs:comment "Datatype property giving an individual its maximum condition class structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI207 and KI207."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMaximumConditionClassTightness
 :hasMaximumConditionClassTightness rdf:type owl:DatatypeProperty ;
                                    rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                   rdfs:range xsd:integer .
+                                   rdfs:range xsd:integer ;
+                                   rdfs:comment "Datatype property giving an individual its maximum condition class tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI206 and KI206."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMeasurementDataProperty
 :hasMeasurementDataProperty rdf:type owl:DatatypeProperty ;
-                            rdfs:subPropertyOf :hasInspectionDataProperty .
+                            rdfs:subPropertyOf :hasInspectionDataProperty ;
+                            rdfs:comment "Datatype property giving an individual its measurement data property as a value as a literal. Subproperty of hasInspectionDataProperty."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMeasurementStation
 :hasMeasurementStation rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf :hasMeasurementDataProperty ;
-                       rdfs:range xsd:decimal .
+                       rdfs:range xsd:decimal ;
+                       rdfs:comment "Datatype property giving an individual its measurement station as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMeasurementUnit
 :hasMeasurementUnit rdf:type owl:DatatypeProperty ;
                     rdfs:subPropertyOf :hasMeasurementDataProperty ;
-                    rdfs:range xsd:string .
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Datatype property giving an individual its measurement unit as a value of type xsd:string. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM102."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasMeasurementValue
 :hasMeasurementValue rdf:type owl:DatatypeProperty ;
                      rdfs:subPropertyOf :hasMeasurementDataProperty ;
-                     rdfs:range xsd:decimal .
+                     rdfs:range xsd:decimal ;
+                     rdfs:comment "Datatype property giving an individual its measurement value as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM101."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeBasicDataProperty
 :hasNodeBasicDataProperty rdf:type owl:DatatypeProperty ;
-                          rdfs:subPropertyOf :hasBasicDataProperty .
+                          rdfs:subPropertyOf :hasBasicDataProperty ;
+                          rdfs:comment "Datatype property giving an individual its node basic data property as a value as a literal. Subproperty of hasBasicDataProperty."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeChannelLength
 :hasNodeChannelLength rdf:type owl:DatatypeProperty ;
                       rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                      rdfs:range xsd:integer .
+                      rdfs:range xsd:integer ;
+                      rdfs:comment "Datatype property giving an individual its node channel length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG319."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeChannelWidth
 :hasNodeChannelWidth rdf:type owl:DatatypeProperty ;
                      rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                     rdfs:range xsd:integer .
+                     rdfs:range xsd:integer ;
+                     rdfs:comment "Datatype property giving an individual its node channel width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG318."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeConditionDataProperty
 :hasNodeConditionDataProperty rdf:type owl:DatatypeProperty ;
-                              rdfs:subPropertyOf :hasConditionDataProperty .
+                              rdfs:subPropertyOf :hasConditionDataProperty ;
+                              rdfs:comment "Datatype property giving an individual its node condition data property as a value as a literal. Subproperty of hasConditionDataProperty."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeConditionDepth
 :hasNodeConditionDepth rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf :hasNodeConditionDataProperty ;
-                       rdfs:range xsd:decimal .
+                       rdfs:range xsd:decimal ;
+                       rdfs:comment "Datatype property giving an individual its node condition depth as a value of type xsd:decimal. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeConditionManholeArea
 :hasNodeConditionManholeArea rdf:type owl:DatatypeProperty ;
                              rdfs:subPropertyOf :hasNodeConditionDataProperty ;
-                             rdfs:range xsd:string .
+                             rdfs:range xsd:string ;
+                             rdfs:comment "Datatype property giving an individual its node condition manhole area as a value of type xsd:string. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ013."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeCoverLength
 :hasNodeCoverLength rdf:type owl:DatatypeProperty ;
                     rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                    rdfs:range xsd:integer .
+                    rdfs:range xsd:integer ;
+                    rdfs:comment "Datatype property giving an individual its node cover length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG314."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeCoverWidth
 :hasNodeCoverWidth rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                   rdfs:range xsd:integer .
+                   rdfs:range xsd:integer ;
+                   rdfs:comment "Datatype property giving an individual its node cover width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG313."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionCorrectCone
 :hasNodeInspectionCorrectCone rdf:type owl:DatatypeProperty ;
                               rdfs:subPropertyOf :hasNodeInspectionDataProperty ;
-                              rdfs:range xsd:boolean .
+                              rdfs:range xsd:boolean ;
+                              rdfs:comment "Datatype property giving an individual its node inspection correct cone as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI120."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionDataProperty
 :hasNodeInspectionDataProperty rdf:type owl:DatatypeProperty ;
-                               rdfs:subPropertyOf :hasInspectionDataProperty .
+                               rdfs:subPropertyOf :hasInspectionDataProperty ;
+                               rdfs:comment "Datatype property giving an individual its node inspection data property as a value as a literal. Subproperty of hasInspectionDataProperty."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeInspectionOperationalSafety
 :hasNodeInspectionOperationalSafety rdf:type owl:DatatypeProperty ;
                                     rdfs:subPropertyOf :hasNodeInspectionDataProperty ;
-                                    rdfs:range xsd:boolean .
+                                    rdfs:range xsd:boolean ;
+                                    rdfs:comment "Datatype property giving an individual its node inspection operational safety as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI119."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeManholeLength
 :hasNodeManholeLength rdf:type owl:DatatypeProperty ;
                       rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                      rdfs:range xsd:integer .
+                      rdfs:range xsd:integer ;
+                      rdfs:comment "Datatype property giving an individual its node manhole length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG308."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeManholeWidth
 :hasNodeManholeWidth rdf:type owl:DatatypeProperty ;
                      rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                     rdfs:range xsd:integer .
+                     rdfs:range xsd:integer ;
+                     rdfs:comment "Datatype property giving an individual its node manhole width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG309."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeNumberOfClimbingIrons
 :hasNodeNumberOfClimbingIrons rdf:type owl:DatatypeProperty ;
                               rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                              rdfs:range xsd:integer .
+                              rdfs:range xsd:integer ;
+                              rdfs:comment "Datatype property giving an individual its node number of climbing irons as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG324."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureDataProperty
 :hasNodeStructureDataProperty rdf:type owl:DatatypeProperty ;
-                              rdfs:subPropertyOf owl:topDataProperty .
+                              rdfs:subPropertyOf owl:topDataProperty ;
+                              rdfs:comment "Datatype property giving an individual its node structure data property as a value as a literal."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureHeight
 :hasNodeStructureHeight rdf:type owl:DatatypeProperty ;
                         rdfs:subPropertyOf :hasNodeStructureDataProperty ;
-                        rdfs:range xsd:decimal .
+                        rdfs:range xsd:decimal ;
+                        rdfs:comment "Datatype property giving an individual its node structure height as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA004."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureLength
 :hasNodeStructureLength rdf:type owl:DatatypeProperty ;
                         rdfs:subPropertyOf :hasNodeStructureDataProperty ;
-                        rdfs:range xsd:decimal .
+                        rdfs:range xsd:decimal ;
+                        rdfs:comment "Datatype property giving an individual its node structure length as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA006."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureQuantity
 :hasNodeStructureQuantity rdf:type owl:DatatypeProperty ;
                           rdfs:subPropertyOf :hasNodeStructureDataProperty ;
-                          rdfs:range xsd:integer .
+                          rdfs:range xsd:integer ;
+                          rdfs:comment "Datatype property giving an individual its node structure quantity as a value of type xsd:integer. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA003."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNodeStructureWidth
 :hasNodeStructureWidth rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf :hasNodeStructureDataProperty ;
-                       rdfs:range xsd:decimal .
+                       rdfs:range xsd:decimal ;
+                       rdfs:comment "Datatype property giving an individual its node structure width as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA005."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNorthCoordinate
 :hasNorthCoordinate rdf:type owl:DatatypeProperty ;
                     rdfs:subPropertyOf :hasGeometryPointDataProperty ;
-                    rdfs:range xsd:string .
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Datatype property giving an individual its north coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP006."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasNorthing
 :hasNorthing rdf:type owl:DatatypeProperty ;
              rdfs:subPropertyOf :hasGeometryPointDataProperty ;
-             rdfs:range xsd:decimal .
+             rdfs:range xsd:decimal ;
+             rdfs:comment "Datatype property giving an individual its northing as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP004."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionBasicDataProperty
 :hasPipeSectionBasicDataProperty rdf:type owl:DatatypeProperty ;
-                                 rdfs:subPropertyOf :hasBasicDataProperty .
+                                 rdfs:subPropertyOf :hasBasicDataProperty ;
+                                 rdfs:comment "Datatype property giving an individual its pipe section basic data property as a value as a literal. Subproperty of hasBasicDataProperty."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConditionDataProperty
 :hasPipeSectionConditionDataProperty rdf:type owl:DatatypeProperty ;
-                                     rdfs:subPropertyOf :hasConditionDataProperty .
+                                     rdfs:subPropertyOf :hasConditionDataProperty ;
+                                     rdfs:comment "Datatype property giving an individual its pipe section condition data property as a value as a literal. Subproperty of hasConditionDataProperty."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConditionLining
 :hasPipeSectionConditionLining rdf:type owl:DatatypeProperty ;
                                rdfs:subPropertyOf :hasPipeSectionConditionDataProperty ;
-                               rdfs:range xsd:boolean .
+                               rdfs:range xsd:boolean ;
+                               rdfs:comment "Datatype property giving an individual its pipe section condition lining as a value of type xsd:boolean. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ012."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConditionStation
 :hasPipeSectionConditionStation rdf:type owl:DatatypeProperty ;
                                 rdfs:subPropertyOf :hasPipeSectionConditionDataProperty ;
-                                rdfs:range xsd:decimal .
+                                rdfs:range xsd:decimal ;
+                                rdfs:comment "Datatype property giving an individual its pipe section condition station as a value of type xsd:decimal. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ001."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConnectingPipePositioning
 :hasPipeSectionConnectingPipePositioning rdf:type owl:DatatypeProperty ;
                                          rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                                         rdfs:range xsd:integer .
+                                         rdfs:range xsd:integer ;
+                                         rdfs:comment "Datatype property giving an individual its pipe section connecting pipe positioning as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG009."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionConnectingPipeStationing
 :hasPipeSectionConnectingPipeStationing rdf:type owl:DatatypeProperty ;
                                         rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                                        rdfs:range xsd:decimal .
+                                        rdfs:range xsd:decimal ;
+                                        rdfs:comment "Datatype property giving an individual its pipe section connecting pipe stationing as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG007."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionGradient
 :hasPipeSectionGradient rdf:type owl:DatatypeProperty ;
                         rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                        rdfs:range xsd:decimal .
+                        rdfs:range xsd:decimal ;
+                        rdfs:comment "Datatype property giving an individual its pipe section gradient as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG311."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionLength
 :hasPipeSectionLength rdf:type owl:DatatypeProperty ;
                       rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                      rdfs:range xsd:decimal .
+                      rdfs:range xsd:decimal ;
+                      rdfs:comment "Datatype property giving an individual its pipe section length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG310."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionPipeLength
 :hasPipeSectionPipeLength rdf:type owl:DatatypeProperty ;
                           rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                          rdfs:range xsd:decimal .
+                          rdfs:range xsd:decimal ;
+                          rdfs:comment "Datatype property giving an individual its pipe section pipe length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG314."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionPipelineDesignation
 :hasPipeSectionPipelineDesignation rdf:type owl:DatatypeProperty ;
                                    rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                                   rdfs:range xsd:string .
+                                   rdfs:range xsd:string ;
+                                   rdfs:comment "Datatype property giving an individual its pipe section pipeline designation as a value of type xsd:string. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG011."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionProfileHeight
 :hasPipeSectionProfileHeight rdf:type owl:DatatypeProperty ;
                              rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                             rdfs:range xsd:integer .
+                             rdfs:range xsd:integer ;
+                             rdfs:comment "Datatype property giving an individual its pipe section profile height as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG307."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionProfileWidth
 :hasPipeSectionProfileWidth rdf:type owl:DatatypeProperty ;
                             rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                            rdfs:range xsd:integer .
+                            rdfs:range xsd:integer ;
+                            rdfs:comment "Datatype property giving an individual its pipe section profile width as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG306."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionSelfSupportingLining
 :hasPipeSectionSelfSupportingLining rdf:type owl:DatatypeProperty ;
                                     rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                                    rdfs:range xsd:boolean .
+                                    rdfs:range xsd:boolean ;
+                                    rdfs:comment "Datatype property giving an individual its pipe section self supporting lining as a value of type xsd:boolean. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG316."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPipeSectionWallThickness
 :hasPipeSectionWallThickness rdf:type owl:DatatypeProperty ;
                              rdfs:subPropertyOf :hasPipeSectionBasicDataProperty ;
-                             rdfs:range xsd:integer .
+                             rdfs:range xsd:integer ;
+                             rdfs:comment "Datatype property giving an individual its pipe section wall thickness as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG410."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPositionFrom
 :hasPositionFrom rdf:type owl:DatatypeProperty ;
                  rdfs:subPropertyOf :hasConditionDataProperty ;
-                 rdfs:range xsd:string .
+                 rdfs:range xsd:string ;
+                 rdfs:comment "Datatype property giving an individual its position from as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ006 and KZ006."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPositionTo
 :hasPositionTo rdf:type owl:DatatypeProperty ;
                rdfs:subPropertyOf :hasConditionDataProperty ;
-               rdfs:range xsd:string .
+               rdfs:range xsd:string ;
+               rdfs:comment "Datatype property giving an individual its position to as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ007 and KZ007."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasPriority
 :hasPriority rdf:type owl:DatatypeProperty ;
              rdfs:subPropertyOf :hasInspectionDataProperty ;
-             rdfs:range xsd:integer .
+             rdfs:range xsd:integer ;
+             rdfs:comment "Datatype property giving an individual its priority as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI217 and KI217."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasProcessingNote
 :hasProcessingNote rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf :hasInspectionDataProperty ;
-                   rdfs:range xsd:string .
+                   rdfs:range xsd:string ;
+                   rdfs:comment "Datatype property giving an individual its processing note as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI008 and KI008."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasProjectNumber
 :hasProjectNumber rdf:type owl:DatatypeProperty ;
                   rdfs:subPropertyOf :hasInspectionDataProperty ;
-                  rdfs:range xsd:string .
+                  rdfs:range xsd:string ;
+                  rdfs:comment "Datatype property giving an individual its project number as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI002 and KI002."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasQuantification1
 :hasQuantification1 rdf:type owl:DatatypeProperty ;
                     rdfs:subPropertyOf :hasConditionDataProperty ;
-                    rdfs:range xsd:decimal .
+                    rdfs:range xsd:decimal ;
+                    rdfs:comment "Datatype property giving an individual its quantification1 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ003 and KZ003."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasQuantification2
 :hasQuantification2 rdf:type owl:DatatypeProperty ;
                     rdfs:subPropertyOf :hasConditionDataProperty ;
-                    rdfs:range xsd:decimal .
+                    rdfs:range xsd:decimal ;
+                    rdfs:comment "Datatype property giving an individual its quantification2 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ004 and KZ004."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasRehabilitationRequirementNumber
 :hasRehabilitationRequirementNumber rdf:type owl:DatatypeProperty ;
                                     rdfs:subPropertyOf :hasInspectionDataProperty ;
-                                    rdfs:range xsd:integer .
+                                    rdfs:range xsd:integer ;
+                                    rdfs:comment "Datatype property giving an individual its rehabilitation requirement number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI215 and KI215."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasReportDate
 :hasReportDate rdf:type owl:DatatypeProperty ;
                rdfs:subPropertyOf :hasInspectionDataProperty ;
-               rdfs:range xsd:dateTime .
+               rdfs:range xsd:dateTime ;
+               rdfs:comment "Datatype property giving an individual its report date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI202, KI202, HZ202 and KZ202."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasStandardizedComment
 :hasStandardizedComment rdf:type owl:DatatypeProperty ;
                         rdfs:subPropertyOf :hasConditionDataProperty ;
-                        rdfs:range xsd:string .
+                        rdfs:range xsd:string ;
+                        rdfs:comment "Datatype property giving an individual its standardized comment as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ017 and KZ017."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasTemperature
 :hasTemperature rdf:type owl:DatatypeProperty ;
                 rdfs:subPropertyOf :hasInspectionDataProperty ;
-                rdfs:range xsd:integer .
+                rdfs:range xsd:integer ;
+                rdfs:comment "Datatype property giving an individual its temperature as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI108 and KI108."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasVideoCounterReading
 :hasVideoCounterReading rdf:type owl:DatatypeProperty ;
                         rdfs:subPropertyOf :hasConditionDataProperty ;
-                        rdfs:range xsd:string .
+                        rdfs:range xsd:string ;
+                        rdfs:comment "Datatype property giving an individual its video counter reading as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ008 and KZ008."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasWaterLevel
 :hasWaterLevel rdf:type owl:DatatypeProperty ;
                rdfs:subPropertyOf :hasInspectionDataProperty ;
-               rdfs:range xsd:integer .
+               rdfs:range xsd:integer ;
+               rdfs:comment "Datatype property giving an individual its water level as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI110 and KI110."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#hasYearOfConstruction
 :hasYearOfConstruction rdf:type owl:DatatypeProperty ;
                        rdfs:subPropertyOf :hasBasicDataProperty ;
-                       rdfs:range xsd:integer .
+                       rdfs:range xsd:integer ;
+                       rdfs:comment "Datatype property giving an individual its year of construction as a value of type xsd:integer. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG303 and KG303."@en .
 
 
 ###  https://l-jamora.github.io/m150-onto#isNodeCoverBolted
 :isNodeCoverBolted rdf:type owl:DatatypeProperty ;
                    rdfs:subPropertyOf :hasNodeBasicDataProperty ;
-                   rdfs:range xsd:boolean .
+                   rdfs:range xsd:boolean ;
+                   rdfs:comment "Datatype property giving an individual its is node cover bolted as a value of type xsd:boolean. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG315."@en .
 
 
 #################################################################
@@ -2003,6 +2208,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#AmbientAir
 :AmbientAir rdf:type owl:Class ;
             rdfs:subClassOf :Reference ;
+            rdfs:comment "Class representing an ambient air, a kind of reference. It is the range of hasNodeInspectionAmbientAir. Defined by DWA-M 150 Reference Table 212."@en ;
             rdfs:isDefinedBy "DWA-M 150 Reference Table 212" ;
             rdfs:label "Ambient air"@en ,
                        "Umgebungsluft"@de .
@@ -2011,6 +2217,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#AmbientPhoto
 :AmbientPhoto rdf:type owl:Class ;
               rdfs:subClassOf :Photo ;
+              rdfs:comment "Class representing an ambient photo, a kind of photo. It is the range of hasNodeInspectionAmbientPhoto. Defined by DWA-M 150."@en ;
               rdfs:isDefinedBy "DWA-M 150" ;
               rdfs:label "Ambient photo"@en ,
                          "Umgebungsfoto"@de .
@@ -2019,6 +2226,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#AreaCode
 :AreaCode rdf:type owl:Class ;
           rdfs:subClassOf :InformationEntity ;
+          rdfs:comment "Class representing an area code, a kind of information entity. It is the range of hasAreaCode. Defined by DWA-M 150."@en ;
           rdfs:isDefinedBy "DWA-M 150" ;
           rdfs:label "Area code"@en ,
                      "Gebietsschlüssel"@de .
@@ -2027,6 +2235,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#BackflowPrevention
 :BackflowPrevention rdf:type owl:Class ;
                     rdfs:subClassOf :Reference ;
+                    rdfs:comment "Class representing a backflow prevention, a kind of reference. It is the range of hasBackflowPrevention. Defined by DWA-M 150 Reference Table 206."@en ;
                     rdfs:isDefinedBy "DWA-M 150 Reference Table 206" ;
                     rdfs:label "Backflow prevention"@en ,
                                "Vorflutsicherung"@de .
@@ -2035,6 +2244,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#BeddingType
 :BeddingType rdf:type owl:Class ;
              rdfs:subClassOf :Reference ;
+             rdfs:comment "Class representing a bedding type, a kind of reference. It is the range of hasPipeSectionBeddingType. Defined by DWA-M 150 Reference Table 127."@en ;
              rdfs:isDefinedBy "DWA-M 150 Reference Table 127" ;
              rdfs:label "Bedding type"@en ,
                         "Lagerungsart"@de .
@@ -2051,6 +2261,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#CatchmentAreaCode
 :CatchmentAreaCode rdf:type owl:Class ;
                    rdfs:subClassOf :InformationEntity ;
+                   rdfs:comment "Class representing a catchment area code, a kind of information entity. It is the range of hasCatchmentAreaCode. Defined by DWA-M 150."@en ;
                    rdfs:isDefinedBy "DWA-M 150" ;
                    rdfs:label "Catchment area code"@en ,
                               "Einzugsgebietschlüssel"@de .
@@ -2059,6 +2270,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#CircumferentialReferencePoint
 :CircumferentialReferencePoint rdf:type owl:Class ;
                                rdfs:subClassOf :Reference ;
+                               rdfs:comment "Class representing a circumferential reference point, a kind of reference. It is the range of hasNodeInspectionCircumferentialReferencePoint. Defined by DWA-M 150 Reference Table 211."@en ;
                                rdfs:isDefinedBy "DWA-M 150 Reference Table 211" ;
                                rdfs:label "Bezugspunkt am Umfang"@de ,
                                           "Circumferential reference point"@en .
@@ -2067,6 +2279,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#Cleaning
 :Cleaning rdf:type owl:Class ;
           rdfs:subClassOf :Reference ;
+          rdfs:comment "Class representing a cleaning, a kind of reference. It is the range of hasCleaning. Defined by DWA-M 150 Reference Table 205."@en ;
           rdfs:isDefinedBy "DWA-M 150 Reference Table 205" ;
           rdfs:label "Cleaning"@en ,
                      "Reinigung"@de .
@@ -2075,6 +2288,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#ClimbingAid
 :ClimbingAid rdf:type owl:Class ;
              rdfs:subClassOf :Reference ;
+             rdfs:comment "Class representing a climbing aid, a kind of reference. It is the range of hasNodeClimbingAid. Defined by DWA-M 150 Reference Table 121."@en ;
              rdfs:isDefinedBy "DWA-M 150 Reference Table 121" ;
              rdfs:label "Climbing aid"@en ,
                         "Steighilfe"@de .
@@ -2083,6 +2297,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#ClimbingAidMaterial
 :ClimbingAidMaterial rdf:type owl:Class ;
                      rdfs:subClassOf :Reference ;
+                     rdfs:comment "Class representing a climbing aid material, a kind of reference. It is the range of hasNodeClimbingAidMaterial. Defined by DWA-M 150 Reference Table 122."@en ;
                      rdfs:isDefinedBy "DWA-M 150 Reference Table 122" ;
                      rdfs:label "Climbing aid material"@en ,
                                 "Steighilfenmaterial"@de .
@@ -2116,6 +2331,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#CoordinateSystem
 :CoordinateSystem rdf:type owl:Class ;
                   rdfs:subClassOf :Reference ;
+                  rdfs:comment "Class representing a coordinate system, a kind of reference. It is the range of hasCoordinateSystem. Defined by DWA-M 150 Reference Table 302."@en ;
                   rdfs:isDefinedBy "DWA-M 150 Reference Table 302" ;
                   rdfs:label "Coordinate system"@en ,
                              "Koordinatensystem"@de .
@@ -2124,6 +2340,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#CoverClass
 :CoverClass rdf:type owl:Class ;
             rdfs:subClassOf :Reference ;
+            rdfs:comment "Class representing a cover class, a kind of reference. It is the range of hasNodeCoverClass. Defined by DWA-M 150 Reference Table 119."@en ;
             rdfs:isDefinedBy "DWA-M 150 Reference Table 119" ;
             rdfs:label "Cover class"@en ,
                        "Deckelklasse"@de .
@@ -2132,6 +2349,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#DataStatus
 :DataStatus rdf:type owl:Class ;
             rdfs:subClassOf :Reference ;
+            rdfs:comment "Class representing a data status, a kind of reference. It is the range of hasDataStatus, hasPipeSectionStatusProfileDetail and hasStatusData. Defined by DWA-M 150 Reference Table 115."@en ;
             rdfs:isDefinedBy "DWA-M 150 Reference Table 115" ;
             rdfs:label "Data status"@en ,
                        "Status Daten"@de .
@@ -2140,6 +2358,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#DigitalPhoto
 :DigitalPhoto rdf:type owl:Class ;
               rdfs:subClassOf :Photo ;
+              rdfs:comment "Class representing a digital photo, a kind of photo. It is the range of hasNodeInspectionDigitalPhotoName. Defined by DWA-M 150."@en ;
               rdfs:isDefinedBy "DWA-M 150" ;
               rdfs:label "Digital photo"@en ,
                          "Digitales Foto"@de .
@@ -2155,6 +2374,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#District
 :District rdf:type owl:Class ;
           rdfs:subClassOf :SpatialEntity ;
+          rdfs:comment "Class representing a district, a kind of spatial entity. It is the range of hasDistrictName. Defined by DWA-M 150."@en ;
           rdfs:isDefinedBy "DWA-M 150" ;
           rdfs:label "District"@en ,
                      "Ortsteil"@de .
@@ -2163,6 +2383,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#DistrictCode
 :DistrictCode rdf:type owl:Class ;
               rdfs:subClassOf :InformationEntity ;
+              rdfs:comment "Class representing a district code, a kind of information entity. It is the range of hasDistrictCode. Defined by DWA-M 150."@en ;
               rdfs:isDefinedBy "DWA-M 150" ;
               rdfs:label "District code"@en ,
                          "Ortsteilschlüssel"@de .
@@ -2171,6 +2392,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#ElevationAccuracy
 :ElevationAccuracy rdf:type owl:Class ;
                    rdfs:subClassOf :Reference ;
+                   rdfs:comment "Class representing an elevation accuracy, a kind of reference. It is the range of hasElevationAccuracy. Defined by DWA-M 150 Reference Table 102."@en ;
                    rdfs:isDefinedBy "DWA-M 150 Reference Table 102" ;
                    rdfs:label "Elevation accuracy"@en ,
                               "Höhengenauigkeit"@de .
@@ -2179,6 +2401,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#ElevationSystem
 :ElevationSystem rdf:type owl:Class ;
                  rdfs:subClassOf :Reference ;
+                 rdfs:comment "Class representing an elevation system, a kind of reference. It is the range of hasElevationSystem. Defined by DWA-M 150 Reference Table 303."@en ;
                  rdfs:isDefinedBy "DWA-M 150 Reference Table 303" ;
                  rdfs:label "Elevation system"@en ,
                             "Höhensystem"@de .
@@ -2187,6 +2410,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#FloodArea
 :FloodArea rdf:type owl:Class ;
            rdfs:subClassOf :Reference ;
+           rdfs:comment "Class representing a flood area, a kind of reference. It is the range of hasFloodArea. Defined by DWA-M 150 Reference Table 114."@en ;
            rdfs:isDefinedBy "DWA-M 150 Reference Table 114" ;
            rdfs:label "Flood area"@en ,
                       "Überschwemmungsgebiet"@de .
@@ -2195,6 +2419,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://l-jamora.github.io/m150-onto#FloodingFrequency
 :FloodingFrequency rdf:type owl:Class ;
                    rdfs:subClassOf :Reference ;
+                   rdfs:comment "Class representing a flooding frequency, a kind of reference. It is the range of hasFloodingFrequency. Defined by DWA-M 150 Reference Table 125."@en ;
                    rdfs:isDefinedBy "DWA-M 150 Reference Table 125" ;
                    rdfs:label "Einstauhäufigkeit"@de ,
                               "Flooding frequency"@en .
@@ -2243,6 +2468,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#GeometryObjectIdentification
 :GeometryObjectIdentification rdf:type owl:Class ;
                               rdfs:subClassOf :Reference ;
+                              rdfs:comment "Class representing a geometry object identification, a kind of reference. It is the range of hasGeometryObjectIdentifier. Defined by DWA-M 150 Reference Table 300."@en ;
                               rdfs:isDefinedBy "DWA-M 150 Reference Table 300" ;
                               rdfs:label "Geometrieobjektkennung"@de ,
                                          "Geometry object identification"@en .
@@ -2251,6 +2477,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#GeometryObjectType
 :GeometryObjectType rdf:type owl:Class ;
                     rdfs:subClassOf :Reference ;
+                    rdfs:comment "Class representing a geometry object type, a kind of reference. It is the range of hasGeometryObjectType. Defined by DWA-M 150 Reference Table 301."@en ;
                     rdfs:isDefinedBy "DWA-M 150 Reference Table 301" ;
                     rdfs:label "Geometrieobjekttyp"@de ,
                                "Geometry object type"@en .
@@ -2268,6 +2495,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#Groundwater
 :Groundwater rdf:type owl:Class ;
              rdfs:subClassOf :Reference ;
+             rdfs:comment "Class representing a groundwater, a kind of reference. It is the range of hasGroundwaterLevel. Defined by DWA-M 150 Reference Table 113."@en ;
              rdfs:isDefinedBy "DWA-M 150 Reference Table 113" ;
              rdfs:label "Groundwater"@en ,
                         "Grundwasser"@de .
@@ -2283,6 +2511,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#InspectionReason
 :InspectionReason rdf:type owl:Class ;
                   rdfs:subClassOf :Reference ;
+                  rdfs:comment "Class representing an inspection reason, a kind of reference. It is the range of hasInspectionReason. Defined by DWA-M 150 Reference Table 201."@en ;
                   rdfs:isDefinedBy "DWA-M 150 Reference Table 201" ;
                   rdfs:label "Inspection reason"@en ,
                              "Inspektionsgrund"@de .
@@ -2300,6 +2529,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#InspectionType
 :InspectionType rdf:type owl:Class ;
                 rdfs:subClassOf :Reference ;
+                rdfs:comment "Class representing an inspection type, a kind of reference. It is the range of hasInspectionType. Defined by DWA-M 150 Reference Table 203."@en ;
                 rdfs:isDefinedBy "DWA-M 150 Reference Table 203" ;
                 rdfs:label "Inspection type"@en ,
                            "Inspektionsart"@de .
@@ -2308,6 +2538,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#InternalProtection
 :InternalProtection rdf:type owl:Class ;
                     rdfs:subClassOf :Reference ;
+                    rdfs:comment "Class representing an internal protection, a kind of reference. It is the range of hasNodeInternalProtection. Defined by DWA-M 150 Reference Table 120."@en ;
                     rdfs:isDefinedBy "DWA-M 150 Reference Table 120" ;
                     rdfs:label "Innenschutz"@de ,
                                "Internal protection"@en .
@@ -2316,6 +2547,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#LocalizedRepairNode
 :LocalizedRepairNode rdf:type owl:Class ;
                      rdfs:subClassOf :Reference ;
+                     rdfs:comment "Class representing a localized repair node, a kind of reference. It is the range of hasNodeConditionLocalizedRepair. Defined by DWA-M 150 Reference Table 214."@en ;
                      rdfs:isDefinedBy "DWA-M 150 Reference Table 214" ;
                      rdfs:label "Localized repair node"@en ,
                                 "Punktuelle Reparatur Knoten"@de .
@@ -2324,6 +2556,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#LocalizedRepairSewer
 :LocalizedRepairSewer rdf:type owl:Class ;
                       rdfs:subClassOf :Reference ;
+                      rdfs:comment "Class representing a localized repair sewer, a kind of reference. It is the range of hasPipeSectionConditionLocalizedRepair. Defined by DWA-M 150 Reference Table 213."@en ;
                       rdfs:isDefinedBy "DWA-M 150 Reference Table 213" ;
                       rdfs:label "Localized repair sewer"@en ,
                                  "Punktuelle Reparatur Haltung"@de .
@@ -2341,6 +2574,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#MeasurementTechnology
 :MeasurementTechnology rdf:type owl:Class ;
                        rdfs:subClassOf :Reference ;
+                       rdfs:comment "Class representing a measurement technology, a kind of reference. It is the range of hasNodeMeasurementTechnology. Defined by DWA-M 150 Reference Table 123."@en ;
                        rdfs:isDefinedBy "DWA-M 150 Reference Table 123" ;
                        rdfs:label "Measurement technology"@en ,
                                   "Messtechnik"@de .
@@ -2349,6 +2583,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#MeasurementValueType
 :MeasurementValueType rdf:type owl:Class ;
                       rdfs:subClassOf :Reference ;
+                      rdfs:comment "Class representing a measurement value type, a kind of reference. It is the range of hasMeasurementValueType. Defined by DWA-M 150 Reference Table 401."@en ;
                       rdfs:isDefinedBy "DWA-M 150 Reference Table 401" ;
                       rdfs:label "Measurement value type"@en ,
                                  "Messwerttyp"@de .
@@ -2357,6 +2592,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#MunicipalityCode
 :MunicipalityCode rdf:type owl:Class ;
                   rdfs:subClassOf :InformationEntity ;
+                  rdfs:comment "Class representing a municipality code, a kind of information entity. It is the range of hasMunicipalityCode. Defined by DWA-M 150."@en ;
                   rdfs:isDefinedBy "DWA-M 150" ;
                   rdfs:label "Gemeindeschlüssel"@de ,
                              "Municipality code"@en .
@@ -2375,6 +2611,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#NodeStructureComponent
 :NodeStructureComponent rdf:type owl:Class ;
                         rdfs:subClassOf :Reference ;
+                        rdfs:comment "Class representing a node structure component, a kind of reference. It is the range of hasNodeStructureComponent. Defined by DWA-M 150 Reference Table 124."@en ;
                         rdfs:isDefinedBy "DWA-M 150 Reference Table 124" ;
                         rdfs:label "Bauteil"@de ,
                                    "Node structure component"@en .
@@ -2383,6 +2620,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#NodeStructureType
 :NodeStructureType rdf:type owl:Class ;
                    rdfs:subClassOf :Reference ;
+                   rdfs:comment "Class representing a structure type, a kind of reference. It is the range of hasNodeStructureType. Defined by DWA-M 150 Reference Table 117."@en ;
                    rdfs:isDefinedBy "DWA-M 150 Reference Table 117" ;
                    rdfs:label "Bauwerksart"@de ,
                               "Structure type"@en .
@@ -2391,6 +2629,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#NodeType
 :NodeType rdf:type owl:Class ;
           rdfs:subClassOf :Reference ;
+          rdfs:comment "Class representing a node type, a kind of reference. It is the range of hasNodeType and hasPipeSectionEndPointType. Defined by DWA-M 150 Reference Table 116."@en ;
           rdfs:isDefinedBy "DWA-M 150 Reference Table 116" ;
           rdfs:label "Knotenart"@de ,
                      "Node type"@en .
@@ -2399,6 +2638,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#ObjectType
 :ObjectType rdf:type owl:Class ;
             rdfs:subClassOf :Reference ;
+            rdfs:comment "Class representing an object type, a kind of reference. It is the range of hasPipeSectionObjectType. Defined by DWA-M 150 Reference Table 128."@en ;
             rdfs:isDefinedBy "DWA-M 150 Reference Table 128" ;
             rdfs:label "Object type"@en ,
                        "Objekttyp"@de .
@@ -2407,6 +2647,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#OperationalStatus
 :OperationalStatus rdf:type owl:Class ;
                    rdfs:subClassOf :Reference ;
+                   rdfs:comment "Class representing an operational status, a kind of reference. It is the range of hasOperationalStatus. Defined by DWA-M 150 Reference Table 109."@en ;
                    rdfs:isDefinedBy "DWA-M 150 Reference Table 109" ;
                    rdfs:label "Funktionszustand"@de ,
                               "Operational status"@en .
@@ -2431,6 +2672,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#Ownership
 :Ownership rdf:type owl:Class ;
            rdfs:subClassOf :Reference ;
+           rdfs:comment "Class representing an ownership, a kind of reference. It is the range of hasOwner. Defined by DWA-M 150 Reference Table 110."@en ;
            rdfs:isDefinedBy "DWA-M 150 Reference Table 110" ;
            rdfs:label "Eigentum"@de ,
                       "Ownership"@en .
@@ -2454,6 +2696,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#PhotoStorageMedium
 :PhotoStorageMedium rdf:type owl:Class ;
                     rdfs:subClassOf :Reference ;
+                    rdfs:comment "Class representing a photo storage medium, a kind of reference. It is the range of hasPhotoStorageMedium. Defined by DWA-M 150 Reference Table 208."@en ;
                     rdfs:isDefinedBy "DWA-M 150 Reference Table 208" ;
                     rdfs:label "Fotospeichermedium"@de ,
                                "Photo storage medium"@en .
@@ -2471,6 +2714,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#PipeSectionInspectionReferencePoint
 :PipeSectionInspectionReferencePoint rdf:type owl:Class ;
                                      rdfs:subClassOf :SpatialEntity ;
+                                     rdfs:comment "Class representing a pipe section inspection reference point, a kind of spatial entity. Its subclasses are pipe section inspection start reference point. Defined by DWA-M 150."@en ;
                                      rdfs:isDefinedBy "DWA-M 150" ;
                                      rdfs:label "Bezugspunkt der Haltungsinspektion"@de ,
                                                 "Pipe section inspection reference point"@en .
@@ -2479,6 +2723,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#PipeSectionInspectionReferencePointStart
 :PipeSectionInspectionReferencePointStart rdf:type owl:Class ;
                                           rdfs:subClassOf :PipeSectionInspectionReferencePoint ;
+                                          rdfs:comment "Class representing a pipe section inspection start reference point, a kind of pipe section inspection reference point. It is the range of hasPipeSectionInspectionReferencePointStart. Defined by DWA-M 150."@en ;
                                           rdfs:isDefinedBy "DWA-M 150" ;
                                           rdfs:label "Bezugspunkt Start"@de ,
                                                      "Pipe section inspection start reference point"@en .
@@ -2487,6 +2732,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#PipeSectionType
 :PipeSectionType rdf:type owl:Class ;
                  rdfs:subClassOf :Reference ;
+                 rdfs:comment "Class representing a pipe section type, a kind of reference. It is the range of hasPipeSectionType. Defined by DWA-M 150 Reference Table 108."@en ;
                  rdfs:isDefinedBy "DWA-M 150 Reference Table 108" ;
                  rdfs:label "Haltungsart"@de ,
                             "Pipe section type"@en .
@@ -2495,6 +2741,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#PointTypeInCircularArc
 :PointTypeInCircularArc rdf:type owl:Class ;
                         rdfs:subClassOf :Reference ;
+                        rdfs:comment "Class representing a point type in circular arc, a kind of reference. It is the range of hasPointType. Defined by DWA-M 150 Reference Table 304."@en ;
                         rdfs:isDefinedBy "DWA-M 150 Reference Table 304" ;
                         rdfs:label "Point type in circular arc"@en ,
                                    "Punkttyp bei Kreisbogen"@de .
@@ -2503,6 +2750,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#PositionAccuracy
 :PositionAccuracy rdf:type owl:Class ;
                   rdfs:subClassOf :Reference ;
+                  rdfs:comment "Class representing a position accuracy, a kind of reference. It is the range of hasPositionalAccuracy. Defined by DWA-M 150 Reference Table 101."@en ;
                   rdfs:isDefinedBy "DWA-M 150 Reference Table 101" ;
                   rdfs:label "Lagegenauigkeit"@de ,
                              "Position accuracy"@en .
@@ -2511,6 +2759,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#ProcessingStatus
 :ProcessingStatus rdf:type owl:Class ;
                   rdfs:subClassOf :Reference ;
+                  rdfs:comment "Class representing a processing status, a kind of reference. It is the range of hasProcessingStatus. Defined by DWA-M 150 Reference Table 215."@en ;
                   rdfs:isDefinedBy "DWA-M 150 Reference Table 215" ;
                   rdfs:label "Bearbeitungsstatus"@de ,
                              "Processing status"@en .
@@ -2519,6 +2768,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#ProfileLining
 :ProfileLining rdf:type owl:Class ;
                rdfs:subClassOf :Reference ;
+               rdfs:comment "Class representing a profile lining, a kind of reference. It is the range of hasPipeSectionProfileLining. Defined by DWA-M 150 Reference Table 107."@en ;
                rdfs:isDefinedBy "DWA-M 150 Reference Table 107" ;
                rdfs:label "Profilauskleidung"@de ,
                           "Profile lining"@en .
@@ -2527,6 +2777,7 @@ Individuals for geometric points are labelled with the template:
 ###  https://l-jamora.github.io/m150-onto#ProfileType
 :ProfileType rdf:type owl:Class ;
              rdfs:subClassOf :Reference ;
+             rdfs:comment "Class representing a profile type, a kind of reference. It is the range of hasPipeSectionProfileType. Defined by DWA-M 150 Reference Table 106."@en ;
              rdfs:isDefinedBy "DWA-M 150 Reference Table 106" ;
              rdfs:label "Profilart"@de ,
                         "Profile type"@en .
@@ -2548,6 +2799,7 @@ Each subclass refers to one reference table. The entries of a table are individu
 ###  https://l-jamora.github.io/m150-onto#ReferenceReport
 :ReferenceReport rdf:type owl:Class ;
                  rdfs:subClassOf :Reference ;
+                 rdfs:comment "Class representing a reference report, a kind of reference. It is the range of hasReport. Defined by DWA-M 150 Reference Table 209."@en ;
                  rdfs:isDefinedBy "DWA-M 150 Reference Table 209" ;
                  rdfs:label "Meldung"@de ,
                             "Reference report"@en .
@@ -2597,6 +2849,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#SewerUsage
 :SewerUsage rdf:type owl:Class ;
             rdfs:subClassOf :Reference ;
+            rdfs:comment "Class representing a sewer usage, a kind of reference. It is the range of hasSewerUsage. Defined by DWA-M 150 Reference Table 104."@en ;
             rdfs:isDefinedBy "DWA-M 150 Reference Table 104" ;
             rdfs:label "Kanalnutzung"@de ,
                        "Sewer usage"@en .
@@ -2605,6 +2858,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#Shape
 :Shape rdf:type owl:Class ;
        rdfs:subClassOf :Reference ;
+       rdfs:comment "Class representing a shape, a kind of reference. It is the range of hasNodeChannelShape, hasNodeCoverShape, hasNodeManholeShape and hasNodeStructureShape. Defined by DWA-M 150 Reference Table 118."@en ;
        rdfs:isDefinedBy "DWA-M 150 Reference Table 118" ;
        rdfs:label "Form"@de ,
                   "Shape"@en .
@@ -2613,6 +2867,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#SoilGroup
 :SoilGroup rdf:type owl:Class ;
            rdfs:subClassOf :Reference ;
+           rdfs:comment "Class representing a soil group, a kind of reference. It is the range of hasSoilGroup. Defined by DWA-M 150 Reference Table 126."@en ;
            rdfs:isDefinedBy "DWA-M 150 Reference Table 126" ;
            rdfs:label "Bodengruppe"@de ,
                       "Soil group"@en .
@@ -2628,6 +2883,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#Street
 :Street rdf:type owl:Class ;
         rdfs:subClassOf :SpatialEntity ;
+        rdfs:comment "Class representing a street, a kind of spatial entity. It is the range of hasStreetName. Defined by DWA-M 150."@en ;
         rdfs:isDefinedBy "DWA-M 150" ;
         rdfs:label "Straße"@de ,
                    "Street"@en .
@@ -2636,6 +2892,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#StreetCode
 :StreetCode rdf:type owl:Class ;
             rdfs:subClassOf :InformationEntity ;
+            rdfs:comment "Class representing a street code, a kind of information entity. It is the range of hasStreetCode. Defined by DWA-M 150."@en ;
             rdfs:isDefinedBy "DWA-M 150" ;
             rdfs:label "Straßenschlüssel"@de ,
                        "Street code"@en .
@@ -2644,6 +2901,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#TrafficAreaLocation
 :TrafficAreaLocation rdf:type owl:Class ;
                      rdfs:subClassOf :Reference ;
+                     rdfs:comment "Class representing a location in traffic area, a kind of reference. It is the range of hasTrafficArea. Defined by DWA-M 150 Reference Table 112."@en ;
                      rdfs:isDefinedBy "DWA-M 150 Reference Table 112" ;
                      rdfs:label "Lage im Verkehrsraum"@de ,
                                 "Location in traffic area"@en .
@@ -2652,6 +2910,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#TreatmentPlant
 :TreatmentPlant rdf:type owl:Class ;
                 rdfs:subClassOf :SpatialEntity ;
+                rdfs:comment "Class representing a treatment plant, a kind of spatial entity. It is the range of hasTreatmentPlantNumber. Defined by DWA-M 150."@en ;
                 rdfs:isDefinedBy "DWA-M 150" ;
                 rdfs:label "Kläranlage"@de ,
                            "Treatment plant"@en .
@@ -2660,6 +2919,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#VerticalReferencePoint
 :VerticalReferencePoint rdf:type owl:Class ;
                         rdfs:subClassOf :Reference ;
+                        rdfs:comment "Class representing a vertical reference point, a kind of reference. It is the range of hasNodeInspectionVerticalReferencePoint. Defined by DWA-M 150 Reference Table 210."@en ;
                         rdfs:isDefinedBy "DWA-M 150 Reference Table 210" ;
                         rdfs:label "Bezugspunkt vertikal"@de ,
                                    "Vertical reference point"@en .
@@ -2676,6 +2936,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#VideoStorageMedium
 :VideoStorageMedium rdf:type owl:Class ;
                     rdfs:subClassOf :Reference ;
+                    rdfs:comment "Class representing a video storage medium, a kind of reference. It is the range of hasVideoStorageMedium and hasVideoStorageMediumName. Defined by DWA-M 150 Reference Table 207."@en ;
                     rdfs:isDefinedBy "DWA-M 150 Reference Table 207" ;
                     rdfs:label "Video storage medium"@en ,
                                "Videospeichermedium"@de .
@@ -2684,6 +2945,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#WaterProtectionZone
 :WaterProtectionZone rdf:type owl:Class ;
                      rdfs:subClassOf :Reference ;
+                     rdfs:comment "Class representing a water protection zone, a kind of reference. It is the range of hasWaterProtectionZone. Defined by DWA-M 150 Reference Table 111."@en ;
                      rdfs:isDefinedBy "DWA-M 150 Reference Table 111" ;
                      rdfs:label "Wasserschutzzone"@de ,
                                 "Water protection zone"@en .
@@ -2692,6 +2954,7 @@ According to the DWA-M 150, the coding systems that can be applied here are:
 ###  https://l-jamora.github.io/m150-onto#Weather
 :Weather rdf:type owl:Class ;
          rdfs:subClassOf :Reference ;
+         rdfs:comment "Class representing a weather, a kind of reference. It is the range of hasWeather. Defined by DWA-M 150 Reference Table 204."@en ;
          rdfs:isDefinedBy "DWA-M 150 Reference Table 204" ;
          rdfs:label "Weather"@en ,
                     "Wetter"@de .
