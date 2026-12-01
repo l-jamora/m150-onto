@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use M150-Onto, please cite it using the metadata below."
+title: "M150-Onto"
+abstract: "An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B), with the OntoParser that converts DWA-M 150 XML files into OWL individuals."
+type: software
+authors:
+  - family-names: Jamora
+    given-names: Luis
+    affiliation: RWTH Aachen University
+    orcid: "https://orcid.org/0009-0007-7722-7798"
+version: 0.6.0
+date-released: 2026-12-01
+license: CC-BY-4.0
+repository-code: "https://github.com/l-jamora/m150-onto"
+url: "https://l-jamora.github.io/m150-onto"
+keywords:
+  - ontology
+  - OWL
+  - sewer inspection
+  - DWA-M 150
