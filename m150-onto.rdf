@@ -8,26 +8,31 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:term="http://purl.org/dc/terms/"
+     xmlns:bibo="http://purl.org/ontology/bibo/"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:vann="http://purl.org/vocab/vann/">
     <owl:Ontology rdf:about="https://l-jamora.github.io/m150-onto">
         <term:abstract>Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.
 
 To address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures.</term:abstract>
         <term:contributor>https://orcid.org/0009-0009-1744-1658</term:contributor>
-        <term:creator>https://orcid.org/0009-0007-7722-7798</term:creator>
-        <term:description xml:lang="en">This ontology covers the assets and condition assesment of a sewage system, mirroring the elements as defined per the national advisory leaflet DWA-M 150 of German sewage systems.
-
-https://shop.dwa.de/DWA-M-150-Datenaustauschformat-fuer-die-Zustandserfassung-von-Entwaesserungssystemen-April-2010-Stand-korrigierte-Fassung-November-2018/M-150-10
-
-This ontology was created as part of a Bachelors Thesis into an investigation of existing ontologies for underground infrastructure.</term:description>
+        <term:creator>Luis Jamora (https://orcid.org/0009-0007-7722-7798)</term:creator>
+        <term:description xml:lang="en">An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology.</term:description>
+        <term:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</term:created>
+        <term:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-08-08</term:issued>
+        <term:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</term:modified>
+        <term:publisher xml:lang="en">Institute of Construction Management, Digital Engineering and Robotics in Construction (ICoM), RWTH Aachen University</term:publisher>
+        <term:source>DWA-M 150 (April 2010, corrected version November 2018): Datenaustauschformat für die Zustandserfassung von Entwässerungssystemen. DWA Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall e. V.</term:source>
+        <term:bibliographicCitation>Jamora, L. (2026). M150-Onto, version 0.6.0. ICoM, RWTH Aachen University. https://github.com/l-jamora/m150-onto</term:bibliographicCitation>
+        <bibo:status>stable</bibo:status>
         <term:license>https://creativecommons.org/licenses/by/4.0/</term:license>
         <term:title>M150-Onto</term:title>
         <vann:preferredNamespacePrefix>m150-onto</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://l-jamora.github.io/m150-onto#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="en">M150-Onto</rdfs:label>
-        <owl:versionInfo>0.5.0</owl:versionInfo>
-        <owl:versionIRI rdf:resource="https://l-jamora.github.io/m150-onto/0.5.0"/>
-        <owl:priorVersion rdf:resource="https://l-jamora.github.io/m150-onto/0.4.0"/>
+        <owl:versionInfo>0.6.0</owl:versionInfo>
+        <owl:versionIRI rdf:resource="https://l-jamora.github.io/m150-onto/0.6.0"/>
+        <owl:priorVersion rdf:resource="https://l-jamora.github.io/m150-onto/0.5.0"/>
     </owl:Ontology>
     
 
@@ -130,6 +135,12 @@ This ontology was created as part of a Bachelors Thesis into an investigation of
     <!-- http://purl.org/dc/elements/1.1/type -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/type"/>
+    
+
+
+    <!-- http://purl.org/ontology/bibo/status -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/ontology/bibo/status"/>
     
 
 
