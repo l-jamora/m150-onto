@@ -11,3 +11,4 @@ m150-onto-parsed*.rdf
 .venv/
 __pycache__/
 .claude/
+M150-Onto_Metamodel_Rework.xlsx
