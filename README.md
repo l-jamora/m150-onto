@@ -1,6 +1,8 @@
 # M150-Onto
 
-**Version 0.6.0**
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711762.svg)](https://doi.org/10.5281/zenodo.24711762)
+
+**Version 0.6.1**
 
 An OWL ontology modelling the DWA M 150 standard for sewer infrastructure. It represents sewer network assets (pipe sections, nodes), their inspection reports, and condition findings as OWL individuals, enabling structured querying and OWL reasoning over sewer data.
 
@@ -17,7 +19,7 @@ CHANGELOG.md           # Release history
 xml/                   # Example DWA M 150 Type B XML input files (local only)
 xsd/                   # XML schema definitions (local only)
 dwa/                   # DWA M 150 standard PDF documentation (local only)
-docs/                  # Additional documentation
+docs/                  # GitHub Pages site (WIDOCO documentation, serializations, logo) and design notes
 ```
 
 The `xml/`, `xsd/` and `dwa/` folders are not distributed in the repository (DWA M 150 material is copyrighted and some XML files are partner data); place your own copies there locally.
@@ -61,7 +63,7 @@ The [`chatbot/`](chatbot/) package is a local natural-language chatbot over the 
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). A DOI badge will be added once the first release is archived on Zenodo.
+Archived on Zenodo. Cite all versions with the concept DOI [10.5281/zenodo.24711762](https://doi.org/10.5281/zenodo.24711762), or a specific release with its version DOI, listed on the Zenodo record. Citation metadata: [CITATION.cff](CITATION.cff).
 
 ## Changelog
 

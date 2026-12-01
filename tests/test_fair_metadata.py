@@ -23,7 +23,8 @@ def test_ontology_has_fair_metadata():
         assert (ONTOLOGY, DCTERMS[p], None) in g, f"owl:Ontology lacks dcterms:{p}"
     assert (ONTOLOGY, URIRef(BIBO + "status"), None) in g
     assert (ONTOLOGY, VANN.preferredNamespacePrefix, Literal("m150onto")) in g
-    # bibo:doi gets asserted once the Zenodo DOI exists (first archived release).
+    assert str(g.value(ONTOLOGY, URIRef(BIBO + "doi"))).startswith("10.5281/zenodo.")
+    assert (ONTOLOGY, URIRef("http://xmlns.com/foaf/0.1/logo"), None) in g
 
 
 def test_version_matches_citation_cff():
@@ -42,3 +43,13 @@ def test_every_term_has_a_description():
         if str(s).startswith(NS) and not (g.value(s, RDFS.comment) or g.value(s, SKOS.definition))
     )
     assert not missing, f"terms without rdfs:comment or skos:definition: {missing[:10]}"
+
+
+def test_every_class_and_property_has_an_english_label():
+    g = _graph()
+    types = (OWL.Class, OWL.ObjectProperty, OWL.DatatypeProperty)
+    missing = sorted(
+        str(s) for t in types for s in g.subjects(RDF.type, t)
+        if str(s).startswith(NS) and not any(o.language == "en" for o in g.objects(s, RDFS.label))
+    )
+    assert not missing, f"terms without English rdfs:label: {missing[:10]}"

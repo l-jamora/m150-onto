@@ -8,8 +8,9 @@ authors:
     given-names: Luis
     affiliation: RWTH Aachen University
     orcid: "https://orcid.org/0009-0007-7722-7798"
-version: 0.6.0
+version: 0.6.1
 date-released: 2026-12-01
+doi: 10.5281/zenodo.24711762
 license: CC-BY-4.0
 repository-code: "https://github.com/l-jamora/m150-onto"
 url: "https://l-jamora.github.io/m150-onto"
@@ -18,3 +19,10 @@ keywords:
   - OWL
   - sewer inspection
   - DWA-M 150
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24711762
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.24711763
+    description: Version 0.6.0
