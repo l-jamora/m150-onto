@@ -465,7 +465,7 @@
     "@value" : "Jamora, L. (2026). M150-Onto, version 0.6.0. ICoM, RWTH Aachen University. https://github.com/l-jamora/m150-onto"
   } ],
   "http://purl.org/dc/terms/contributor" : [ {
-    "@value" : "https://orcid.org/0009-0009-1744-1658"
+    "@value" : "Raquel Valles (https://orcid.org/0009-0009-1744-1658)"
   } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -503,7 +503,7 @@
     "@value" : "stable"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
-    "@value" : "m150-onto"
+    "@value" : "m150onto"
   } ],
   "http://purl.org/vocab/vann/preferredNamespaceUri" : [ {
     "@type" : "http://www.w3.org/2000/01/rdf-schema#Literal",

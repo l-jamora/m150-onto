@@ -22,7 +22,7 @@ def test_ontology_has_fair_metadata():
               "modified", "issued", "publisher", "source", "bibliographicCitation"):
         assert (ONTOLOGY, DCTERMS[p], None) in g, f"owl:Ontology lacks dcterms:{p}"
     assert (ONTOLOGY, URIRef(BIBO + "status"), None) in g
-    assert (ONTOLOGY, VANN.preferredNamespacePrefix, Literal("m150-onto")) in g
+    assert (ONTOLOGY, VANN.preferredNamespacePrefix, Literal("m150onto")) in g
     # bibo:doi gets asserted once the Zenodo DOI exists (first archived release).
 
 

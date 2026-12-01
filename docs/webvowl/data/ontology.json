@@ -80,13 +80,13 @@
       "contributor" : [ {
         "identifier" : "contributor",
         "language" : "undefined",
-        "value" : "https://orcid.org/0009-0009-1744-1658",
+        "value" : "Raquel Valles (https://orcid.org/0009-0009-1744-1658)",
         "type" : "label"
       } ],
       "preferredNamespacePrefix" : [ {
         "identifier" : "preferredNamespacePrefix",
         "language" : "undefined",
-        "value" : "m150-onto",
+        "value" : "m150onto",
         "type" : "label"
       } ],
       "publisher" : [ {
@@ -384,7 +384,7 @@
     "id" : "300",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "279",
+    "id" : "281",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "305",
@@ -396,7 +396,7 @@
     "id" : "306",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "281",
+    "id" : "279",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "314",
@@ -453,7 +453,7 @@
     "id" : "331",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "59",
+    "id" : "64",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "332",
@@ -468,16 +468,16 @@
     "id" : "181",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "79",
-    "type" : "owl:Class"
-  }, {
     "id" : "1",
     "type" : "owl:Class"
   }, {
     "id" : "68",
     "type" : "owl:Class"
   }, {
-    "id" : "178",
+    "id" : "79",
+    "type" : "owl:Class"
+  }, {
+    "id" : "179",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "163",
@@ -525,7 +525,7 @@
     "id" : "347",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "261",
+    "id" : "262",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "349",
@@ -573,7 +573,7 @@
     "id" : "258",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "309",
+    "id" : "308",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "364",
@@ -606,19 +606,19 @@
     "id" : "382",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "41",
+    "id" : "383",
     "type" : "owl:Thing"
   }, {
-    "id" : "53",
+    "id" : "49",
     "type" : "owl:Thing"
   }, {
-    "id" : "384",
+    "id" : "385",
     "type" : "owl:Class"
   }, {
     "id" : "45",
     "type" : "owl:Thing"
   }, {
-    "id" : "385",
+    "id" : "41",
     "type" : "owl:Thing"
   }, {
     "id" : "386",
@@ -630,10 +630,10 @@
     "id" : "26",
     "type" : "owl:Thing"
   }, {
-    "id" : "146",
+    "id" : "27",
     "type" : "owl:Class"
   }, {
-    "id" : "27",
+    "id" : "146",
     "type" : "owl:Class"
   }, {
     "id" : "106",
@@ -714,13 +714,13 @@
     "id" : "88",
     "type" : "owl:Class"
   }, {
-    "id" : "50",
+    "id" : "54",
     "type" : "owl:Class"
   }, {
     "id" : "428",
     "type" : "owl:Thing"
   }, {
-    "id" : "49",
+    "id" : "53",
     "type" : "owl:Thing"
   }, {
     "id" : "430",
@@ -765,7 +765,7 @@
     "id" : "131",
     "type" : "owl:Class"
   }, {
-    "id" : "78",
+    "id" : "82",
     "type" : "owl:Class"
   }, {
     "id" : "228",
@@ -810,10 +810,10 @@
     "id" : "395",
     "type" : "rdfs:Literal"
   }, {
-    "id" : "400",
+    "id" : "399",
     "type" : "owl:Thing"
   }, {
-    "id" : "82",
+    "id" : "115",
     "type" : "owl:Class"
   }, {
     "id" : "510",
@@ -852,7 +852,7 @@
     "id" : "138",
     "type" : "owl:Class"
   }, {
-    "id" : "115",
+    "id" : "78",
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
@@ -1332,22 +1332,6 @@
         "en" : "In-Situ Concrete"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_BS",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 105",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Betonsegmente",
-        "IRI-based" : "M150_RT105_BS",
-        "en" : "Concrete Segments"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_UPSF",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -1364,7 +1348,7 @@
         "en" : "Unsaturated Polyester Resin with Synthetic Fiber"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_GGG",
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_BS",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
         "isDefinedBy" : [ {
@@ -1375,9 +1359,25 @@
         } ]
       },
       "labels" : {
-        "de" : "Duktiles Gusseisen",
-        "IRI-based" : "M150_RT105_GGG",
-        "en" : "Ductile Cast Iron"
+        "de" : "Betonsegmente",
+        "IRI-based" : "M150_RT105_BS",
+        "en" : "Concrete Segments"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_VBS",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 105",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Verbundrohr Beton-/StahlbetonSteinzeug",
+        "IRI-based" : "M150_RT105_VBS",
+        "en" : "Composite Pipe Concrete/Reinforced Concrete-Stoneware"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_SZBK",
@@ -1396,7 +1396,7 @@
         "en" : "Plastic-Modified Shotcrete"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_VBS",
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_GGG",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
         "isDefinedBy" : [ {
@@ -1407,9 +1407,9 @@
         } ]
       },
       "labels" : {
-        "de" : "Verbundrohr Beton-/StahlbetonSteinzeug",
-        "IRI-based" : "M150_RT105_VBS",
-        "en" : "Composite Pipe Concrete/Reinforced Concrete-Stoneware"
+        "de" : "Duktiles Gusseisen",
+        "IRI-based" : "M150_RT105_GGG",
+        "en" : "Ductile Cast Iron"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_SB",
@@ -1444,22 +1444,6 @@
         "en" : "Polymer-Modified Cement Concrete"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_PVCU",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 105",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Polyvinylchlorid hart",
-        "IRI-based" : "M150_RT105_PVCU",
-        "en" : "Rigid Polyvinyl Chloride"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_UPGF",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -1474,6 +1458,22 @@
         "de" : "Ungesattigtes Polyesterharz mit Glasfaser",
         "IRI-based" : "M150_RT105_UPGF",
         "en" : "Unsaturated Polyester Resin with Glass Fiber"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_PVCU",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 105",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Polyvinylchlorid hart",
+        "IRI-based" : "M150_RT105_PVCU",
+        "en" : "Rigid Polyvinyl Chloride"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_PUR",
@@ -1588,22 +1588,6 @@
         "en" : "Steel"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_Z",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 105",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Sonstiger Werkstoff",
-        "IRI-based" : "M150_RT105_Z",
-        "en" : "Other Material"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_ZG",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -1618,6 +1602,22 @@
         "de" : "Ziegelwerk",
         "IRI-based" : "M150_RT105_ZG",
         "en" : "Brickwork"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_Z",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 105",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Sonstiger Werkstoff",
+        "IRI-based" : "M150_RT105_Z",
+        "en" : "Other Material"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_CN",
@@ -1716,22 +1716,6 @@
         "en" : "Tar Fiber"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_PHB",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 105",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Polyesterharzbeton",
-        "IRI-based" : "M150_RT105_PHB",
-        "en" : "Polyester Resin Concrete"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_ZM",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -1762,6 +1746,22 @@
         "de" : "Polymerbeton",
         "IRI-based" : "M150_RT105_PC",
         "en" : "Polymer Concrete"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_PHB",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 105",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Polyesterharzbeton",
+        "IRI-based" : "M150_RT105_PHB",
+        "en" : "Polyester Resin Concrete"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT105_SPB",
@@ -2047,22 +2047,6 @@
       "en" : "Processing status"
     },
     "individuals" : [ {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT215_E",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 215",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Erledigt",
-        "IRI-based" : "M150_RT215_E",
-        "en" : "Completed"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT215_NB",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -2077,6 +2061,22 @@
         "de" : "Nicht beauftragt",
         "IRI-based" : "M150_RT215_NB",
         "en" : "Not Commissioned"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT215_E",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 215",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Erledigt",
+        "IRI-based" : "M150_RT215_E",
+        "en" : "Completed"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT215_B",
@@ -2549,7 +2549,7 @@
       "IRI-based" : "Reference",
       "en" : "Reference"
     },
-    "subClasses" : [ "222", "223", "74", "224", "56", "225", "226", "165", "227", "228", "182", "229", "230", "231", "232", "197", "233", "104", "36", "50", "234", "235", "236", "135", "237", "238", "239", "240", "144", "146", "27", "106", "153", "155", "157", "141", "138", "163", "100", "117", "46", "42", "121", "123", "127", "129", "131", "133", "113" ],
+    "subClasses" : [ "222", "223", "74", "224", "56", "225", "226", "165", "227", "228", "182", "229", "230", "231", "232", "197", "233", "104", "36", "54", "234", "235", "236", "135", "237", "238", "239", "240", "144", "146", "27", "106", "153", "155", "157", "141", "138", "163", "100", "117", "46", "42", "121", "123", "127", "129", "131", "133", "113" ],
     "comment" : {
       "en" : "A code list (reference table) of DWA-M 150. Each subclass corresponds to one reference table; the codes of that table are individuals of the subclass, named M150_RT[table]_[code] (e.g. M150_RT105_B, concrete)."
     },
@@ -2659,22 +2659,6 @@
         "en" : "Railway Track"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_RW",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 112",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Radweg",
-        "IRI-based" : "M150_RT112_RW",
-        "en" : "Bike Path"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_0",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -2691,7 +2675,7 @@
         "en" : "Unknown"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_P",
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_RW",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
         "isDefinedBy" : [ {
@@ -2702,9 +2686,9 @@
         } ]
       },
       "labels" : {
-        "de" : "Parkplatz",
-        "IRI-based" : "M150_RT112_P",
-        "en" : "Parking Lot"
+        "de" : "Radweg",
+        "IRI-based" : "M150_RT112_RW",
+        "en" : "Bike Path"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_BG",
@@ -2721,6 +2705,22 @@
         "de" : "Bebautes Grundstück",
         "IRI-based" : "M150_RT112_BG",
         "en" : "Built-Up Plot"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_P",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 112",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Parkplatz",
+        "IRI-based" : "M150_RT112_P",
+        "en" : "Parking Lot"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_PS",
@@ -2803,22 +2803,6 @@
         "en" : "Green Strip"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_Wb",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 112",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Wirtschaftsweg befestigt",
-        "IRI-based" : "M150_RT112_Wb",
-        "en" : "Paved Access Road"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_Z",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -2833,6 +2817,22 @@
         "de" : "Sonstige Lage im Verkehrsraum",
         "IRI-based" : "M150_RT112_Z",
         "en" : "Other Traffic Area Location"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_Wb",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 112",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Wirtschaftsweg befestigt",
+        "IRI-based" : "M150_RT112_Wb",
+        "en" : "Paved Access Road"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT112_GW",
@@ -3487,7 +3487,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "279",
+    "id" : "281",
     "label" : {
       "IRI-based" : "decimal"
     }
@@ -3515,7 +3515,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "281",
+    "id" : "279",
     "label" : {
       "IRI-based" : "string"
     }
@@ -4047,7 +4047,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "59",
+    "id" : "64",
     "label" : {
       "IRI-based" : "boolean"
     }
@@ -4080,20 +4080,6 @@
       "IRI-based" : "decimal"
     }
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#Component",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "instances" : 0,
-    "label" : {
-      "de" : "Komponente",
-      "IRI-based" : "Component",
-      "en" : "Component"
-    },
-    "subClasses" : [ "115", "78" ],
-    "comment" : {
-      "en" : "A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects."
-    },
-    "id" : "79"
-  }, {
     "iri" : "https://l-jamora.github.io/m150-onto#InspectionReport",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "instances" : 0,
@@ -4110,7 +4096,7 @@
       "IRI-based" : "InspectionReport",
       "en" : "Inspection report"
     },
-    "subClasses" : [ "82" ],
+    "subClasses" : [ "115" ],
     "comment" : {
       "en" : "The record of one inspection of a pipe section (HI) or a node (KI), identified by the component and the inspection date and time."
     },
@@ -4139,9 +4125,23 @@
     "id" : "68",
     "superClasses" : [ "10" ]
   }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#Component",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "instances" : 0,
+    "label" : {
+      "de" : "Komponente",
+      "IRI-based" : "Component",
+      "en" : "Component"
+    },
+    "subClasses" : [ "78", "82" ],
+    "comment" : {
+      "en" : "A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects."
+    },
+    "id" : "79"
+  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "178",
+    "id" : "179",
     "label" : {
       "IRI-based" : "string"
     }
@@ -4663,7 +4663,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "261",
+    "id" : "262",
     "label" : {
       "IRI-based" : "integer"
     }
@@ -5079,7 +5079,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "309",
+    "id" : "308",
     "label" : {
       "IRI-based" : "integer"
     }
@@ -5156,14 +5156,14 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "41",
+    "id" : "383",
     "label" : {
       "undefined" : "Thing"
     }
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "53",
+    "id" : "49",
     "label" : {
       "undefined" : "Thing"
     }
@@ -5187,7 +5187,7 @@
     "comment" : {
       "en" : "The camera system used for an inspection (HI006/KI006)."
     },
-    "id" : "384"
+    "id" : "385"
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
@@ -5198,7 +5198,7 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "385",
+    "id" : "41",
     "label" : {
       "undefined" : "Thing"
     }
@@ -5223,6 +5223,157 @@
     "label" : {
       "undefined" : "Thing"
     }
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#ClimbingAidMaterial",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "DWA-M 150 Reference Table 122",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "de" : "Steighilfenmaterial",
+      "IRI-based" : "ClimbingAidMaterial",
+      "en" : "Climbing aid material"
+    },
+    "individuals" : [ {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_KM",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Kunststoffummanteltes Metall",
+        "IRI-based" : "M150_RT122_KM",
+        "en" : "Plastic-Coated Metal"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_ST",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Stahl",
+        "IRI-based" : "M150_RT122_ST",
+        "en" : "Steel"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_Z",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Sonstige Steighilfenmaterial",
+        "IRI-based" : "M150_RT122_Z",
+        "en" : "Other Climbing Aid Material"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_GEIS",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Galvanisiertes Eisen",
+        "IRI-based" : "M150_RT122_GEIS",
+        "en" : "Galvanized Iron"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_EIS",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Eisen",
+        "IRI-based" : "M150_RT122_EIS",
+        "en" : "Iron"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_CN",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Edelstahl",
+        "IRI-based" : "M150_RT122_CN",
+        "en" : "Stainless Steel"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_AL",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Aluminium",
+        "IRI-based" : "M150_RT122_AL",
+        "en" : "Aluminum"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_KST",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 122",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Kunststoff",
+        "IRI-based" : "M150_RT122_KST",
+        "en" : "Plastic"
+      }
+    } ],
+    "comment" : {
+      "en" : "Class representing a climbing aid material, a kind of reference. It is the range of hasNodeClimbingAidMaterial. Defined by DWA-M 150 Reference Table 122."
+    },
+    "id" : "27",
+    "superClasses" : [ "57" ]
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#ClimbingAid",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -5325,157 +5476,6 @@
       "en" : "Class representing a climbing aid, a kind of reference. It is the range of hasNodeClimbingAid. Defined by DWA-M 150 Reference Table 121."
     },
     "id" : "146",
-    "superClasses" : [ "57" ]
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#ClimbingAidMaterial",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "instances" : 0,
-    "annotations" : {
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "DWA-M 150 Reference Table 122",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "de" : "Steighilfenmaterial",
-      "IRI-based" : "ClimbingAidMaterial",
-      "en" : "Climbing aid material"
-    },
-    "individuals" : [ {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_KM",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Kunststoffummanteltes Metall",
-        "IRI-based" : "M150_RT122_KM",
-        "en" : "Plastic-Coated Metal"
-      }
-    }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_ST",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Stahl",
-        "IRI-based" : "M150_RT122_ST",
-        "en" : "Steel"
-      }
-    }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_Z",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Sonstige Steighilfenmaterial",
-        "IRI-based" : "M150_RT122_Z",
-        "en" : "Other Climbing Aid Material"
-      }
-    }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_EIS",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Eisen",
-        "IRI-based" : "M150_RT122_EIS",
-        "en" : "Iron"
-      }
-    }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_GEIS",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Galvanisiertes Eisen",
-        "IRI-based" : "M150_RT122_GEIS",
-        "en" : "Galvanized Iron"
-      }
-    }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_AL",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Aluminium",
-        "IRI-based" : "M150_RT122_AL",
-        "en" : "Aluminum"
-      }
-    }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_CN",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Edelstahl",
-        "IRI-based" : "M150_RT122_CN",
-        "en" : "Stainless Steel"
-      }
-    }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT122_KST",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 122",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Kunststoff",
-        "IRI-based" : "M150_RT122_KST",
-        "en" : "Plastic"
-      }
-    } ],
-    "comment" : {
-      "en" : "Class representing a climbing aid material, a kind of reference. It is the range of hasNodeClimbingAidMaterial. Defined by DWA-M 150 Reference Table 122."
-    },
-    "id" : "27",
     "superClasses" : [ "57" ]
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#ElevationSystem",
@@ -6024,22 +6024,6 @@
       "en" : "Structure type"
     },
     "individuals" : [ {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZDUE",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 117",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Düker",
-        "IRI-based" : "M150_RT117_ZDUE",
-        "en" : "Siphon"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZABU",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -6054,6 +6038,22 @@
         "de" : "Absturzbauwerk mit Untersturz",
         "IRI-based" : "M150_RT117_ZABU",
         "en" : "Drop Structure with Undershot"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZDUE",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 117",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Düker",
+        "IRI-based" : "M150_RT117_ZDUE",
+        "en" : "Siphon"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZABS",
@@ -6104,22 +6104,6 @@
         "en" : "Distribution Structure"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZABI",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 117",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Absturzbauwerk mit innenliegendem Untersturz",
-        "IRI-based" : "M150_RT117_ZABI",
-        "en" : "Drop Structure with Internal Undershot"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZEL",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -6134,6 +6118,22 @@
         "de" : "Einlaufbauwerk",
         "IRI-based" : "M150_RT117_ZEL",
         "en" : "Inlet Structure"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZABI",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 117",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Absturzbauwerk mit innenliegendem Untersturz",
+        "IRI-based" : "M150_RT117_ZABI",
+        "en" : "Drop Structure with Internal Undershot"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT117_ZMS",
@@ -6670,7 +6670,7 @@
     "comment" : {
       "en" : "Class representing a localized repair node, a kind of reference. It is the range of hasNodeConditionLocalizedRepair. Defined by DWA-M 150 Reference Table 214."
     },
-    "id" : "50",
+    "id" : "54",
     "superClasses" : [ "57" ]
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
@@ -6682,7 +6682,7 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "49",
+    "id" : "53",
     "label" : {
       "undefined" : "Thing"
     }
@@ -7356,22 +7356,6 @@
         "en" : "Outlet"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_R",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 116",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Reinigungsoffnung",
-        "IRI-based" : "M150_RT116_R",
-        "en" : "Cleaning Opening"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_B",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -7386,6 +7370,22 @@
         "de" : "Bauwerk",
         "IRI-based" : "M150_RT116_B",
         "en" : "Structure"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_R",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 116",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Reinigungsoffnung",
+        "IRI-based" : "M150_RT116_R",
+        "en" : "Cleaning Opening"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_S",
@@ -7436,22 +7436,6 @@
         "en" : "Fictitious Manhole"
       }
     }, {
-      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_G",
-      "baseIri" : "https://l-jamora.github.io/m150-onto",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "DWA-M 150 Reference Table 116",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "de" : "Gebaudeanschluss",
-        "IRI-based" : "M150_RT116_G",
-        "en" : "Building Connection"
-      }
-    }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_W",
       "baseIri" : "https://l-jamora.github.io/m150-onto",
       "annotations" : {
@@ -7466,6 +7450,22 @@
         "de" : "Sanitargegenstand (z. B. Waschbecken)",
         "IRI-based" : "M150_RT116_W",
         "en" : "Sanitary Fixture (e.g., Sink)"
+      }
+    }, {
+      "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_G",
+      "baseIri" : "https://l-jamora.github.io/m150-onto",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "DWA-M 150 Reference Table 116",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Gebaudeanschluss",
+        "IRI-based" : "M150_RT116_G",
+        "en" : "Building Connection"
       }
     }, {
       "iri" : "https://l-jamora.github.io/m150-onto#M150_RT116_I",
@@ -7538,7 +7538,7 @@
     "comment" : {
       "en" : "A pipe section (German: Haltung) is the stretch of sewer between two nodes, described by the DWA-M 150 pipe section basic data (HG). Its designation is HG001."
     },
-    "id" : "78",
+    "id" : "82",
     "superClasses" : [ "79" ]
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#ProfileLining",
@@ -8207,7 +8207,7 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "400",
+    "id" : "399",
     "label" : {
       "undefined" : "Thing"
     }
@@ -8231,7 +8231,7 @@
     "comment" : {
       "en" : "A single condition observation made during an inspection of a pipe section (HZ) or a node (KZ), recorded at a stationing with a code of the coding system in use (e.g. DIN EN 13508-2)."
     },
-    "id" : "82",
+    "id" : "115",
     "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
@@ -8996,7 +8996,7 @@
     "comment" : {
       "en" : "A node (German: Knoten) is a point structure of the sewer network, such as a manhole, a street drain or an outlet, described by the DWA-M 150 node basic data (KG). Its designation is KG001."
     },
-    "id" : "115",
+    "id" : "78",
     "superClasses" : [ "79" ]
   } ],
   "property" : [ {
@@ -9040,10 +9040,10 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "58",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "60",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "65",
     "type" : "rdfs:SubClassOf"
@@ -9189,7 +9189,7 @@
     "id" : "164",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "55",
+    "id" : "51",
     "type" : "owl:objectProperty"
   }, {
     "id" : "166",
@@ -9198,7 +9198,7 @@
     "id" : "167",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "64",
+    "id" : "62",
     "type" : "owl:objectProperty"
   }, {
     "id" : "173",
@@ -9208,10 +9208,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "177",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "179",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "178",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "180",
     "type" : "owl:datatypeProperty"
@@ -9256,10 +9256,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "260",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "262",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "261",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "264",
     "type" : "owl:objectProperty"
@@ -9273,7 +9273,7 @@
     "id" : "271",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "61",
+    "id" : "59",
     "type" : "owl:objectProperty"
   }, {
     "id" : "275",
@@ -9309,17 +9309,17 @@
     "id" : "307",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "308",
+    "id" : "309",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "310",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "312",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "313",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "318",
     "type" : "owl:disjointWith"
@@ -9327,10 +9327,10 @@
     "id" : "319",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "291",
+    "id" : "55",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "51",
+    "id" : "291",
     "type" : "owl:objectProperty"
   }, {
     "id" : "323",
@@ -9339,11 +9339,11 @@
     "id" : "326",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "327",
-    "type" : "owl:datatypeProperty"
-  }, {
     "id" : "205",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "327",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "329",
     "type" : "owl:objectProperty"
@@ -9363,10 +9363,10 @@
     "id" : "338",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "294",
+    "id" : "288",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "288",
+    "id" : "294",
     "type" : "owl:objectProperty"
   }, {
     "id" : "341",
@@ -9384,11 +9384,11 @@
     "id" : "355",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "356",
-    "type" : "owl:datatypeProperty"
-  }, {
     "id" : "292",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "356",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "357",
     "type" : "owl:objectProperty"
@@ -9414,19 +9414,19 @@
     "id" : "370",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "371",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "283",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "374",
     "type" : "owl:objectProperty"
   }, {
     "id" : "372",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "383",
+    "id" : "374",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "373",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "384",
     "type" : "owl:objectProperty"
   }, {
     "id" : "387",
@@ -9442,10 +9442,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "398",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "399",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "400",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "200",
     "type" : "owl:objectProperty"
@@ -9492,14 +9492,14 @@
     "id" : "432",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "433",
-    "type" : "owl:datatypeProperty"
+    "id" : "43",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "407",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "43",
-    "type" : "owl:objectProperty"
+    "id" : "438",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "201",
     "type" : "owl:objectProperty"
@@ -9525,7 +9525,7 @@
     "id" : "37",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "435",
+    "id" : "434",
     "type" : "owl:objectProperty"
   }, {
     "id" : "274",
@@ -9549,7 +9549,7 @@
     "id" : "449",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "436",
+    "id" : "435",
     "type" : "owl:objectProperty"
   }, {
     "id" : "450",
@@ -9573,7 +9573,7 @@
     "id" : "455",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "63",
+    "id" : "61",
     "type" : "owl:objectProperty"
   }, {
     "id" : "414",
@@ -9624,7 +9624,7 @@
     "id" : "466",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "373",
+    "id" : "371",
     "type" : "owl:objectProperty"
   }, {
     "id" : "424",
@@ -9663,7 +9663,7 @@
     "id" : "477",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "434",
+    "id" : "433",
     "type" : "owl:objectProperty"
   }, {
     "id" : "478",
@@ -9672,14 +9672,14 @@
     "id" : "479",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "437",
+    "id" : "436",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "295",
     "type" : "owl:objectProperty"
   }, {
     "id" : "481",
     "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "295",
-    "type" : "owl:objectProperty"
   }, {
     "id" : "482",
     "type" : "rdfs:SubClassOf"
@@ -9750,7 +9750,7 @@
     "id" : "503",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "62",
+    "id" : "60",
     "type" : "owl:objectProperty"
   }, {
     "id" : "506",
@@ -9783,7 +9783,7 @@
     "id" : "413",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "438",
+    "id" : "437",
     "type" : "owl:objectProperty"
   }, {
     "id" : "514",
@@ -9843,7 +9843,7 @@
     "id" : "415",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "54",
+    "id" : "50",
     "type" : "owl:objectProperty"
   }, {
     "id" : "530",
@@ -9858,11 +9858,11 @@
     "id" : "411",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "531",
-    "type" : "owl:datatypeProperty"
-  }, {
     "id" : "204",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "531",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "287",
     "type" : "owl:objectProperty"
@@ -9962,58 +9962,58 @@
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "44"
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeConditionLocalizedRepair",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "50",
-    "label" : {
-      "IRI-based" : "hasNodeConditionLocalizedRepair"
-    },
-    "superproperty" : [ "51" ],
-    "domain" : "49",
-    "comment" : {
-      "en" : "Object property relating an individual to a localized repair node. Subproperty of hasNodeConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KZ016."
-    },
-    "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "48"
-  }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionConditionData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasPipeSectionConditionData"
     },
-    "superproperty" : [ "54" ],
-    "domain" : "53",
-    "subproperty" : [ "55" ],
+    "superproperty" : [ "50" ],
+    "domain" : "49",
+    "subproperty" : [ "51" ],
     "comment" : {
       "en" : "Object property relating an individual to its pipe section condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric" ],
+    "id" : "48"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeConditionLocalizedRepair",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "54",
+    "label" : {
+      "IRI-based" : "hasNodeConditionLocalizedRepair"
+    },
+    "superproperty" : [ "55" ],
+    "domain" : "53",
+    "comment" : {
+      "en" : "Object property relating an individual to a localized repair node. Subproperty of hasNodeConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KZ016."
+    },
+    "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "52"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "topObjectProperty"
+    },
+    "domain" : "49",
+    "subproperty" : [ "59", "60", "61", "37", "47", "62" ],
+    "attributes" : [ "external", "object" ],
+    "id" : "58"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#isNodeCoverBolted",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "59",
+    "range" : "64",
     "label" : {
       "IRI-based" : "isNodeCoverBolted"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its is node cover bolted as a value of type xsd:boolean. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG315."
     },
     "attributes" : [ "datatype" ],
-    "id" : "58"
-  }, {
-    "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
-    "baseIri" : "http://www.w3.org/2002/07/owl",
-    "range" : "53",
-    "label" : {
-      "IRI-based" : "topObjectProperty"
-    },
-    "domain" : "53",
-    "subproperty" : [ "61", "62", "63", "37", "47", "64" ],
-    "attributes" : [ "external", "object" ],
-    "id" : "60"
+    "id" : "63"
   }, {
     "range" : "10",
     "domain" : "9",
@@ -10049,7 +10049,7 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "77"
   }, {
-    "range" : "1",
+    "range" : "79",
     "domain" : "82",
     "attributes" : [ "object", "anonymous" ],
     "id" : "81"
@@ -10104,7 +10104,7 @@
     "label" : {
       "IRI-based" : "hasConditionPointsStructuralStability"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its condition points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI210 and KI210."
     },
@@ -10117,7 +10117,7 @@
     "label" : {
       "IRI-based" : "hasElevationSystem"
     },
-    "superproperty" : [ "63" ],
+    "superproperty" : [ "61" ],
     "domain" : "83",
     "comment" : {
       "en" : "Object property relating an individual to an elevation system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP010."
@@ -10159,7 +10159,7 @@
     "label" : {
       "IRI-based" : "hasNorthCoordinate"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its north coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP006."
     },
@@ -10171,7 +10171,7 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "112"
   }, {
-    "range" : "79",
+    "range" : "1",
     "domain" : "115",
     "attributes" : [ "object", "anonymous" ],
     "id" : "114"
@@ -10207,7 +10207,7 @@
     "label" : {
       "IRI-based" : "hasClassificationDate"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its classification date as a value of type xsd:dateTime. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ204 and KZ204."
     },
@@ -10254,7 +10254,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionBasicDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section basic data property as a value as a literal. Subproperty of hasBasicDataProperty."
     },
@@ -10281,7 +10281,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionPipelineDesignation"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section pipeline designation as a value of type xsd:string. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG011."
     },
@@ -10306,12 +10306,12 @@
     "iri" : "https://l-jamora.github.io/m150-onto#flowsTo",
     "equivalent" : [ "149" ],
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "flowsTo"
     },
     "superproperty" : [ "148" ],
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "TopNodeDesignation flowsTo BottomNodeDesignation"
     },
@@ -10350,12 +10350,12 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasMeasurementData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasMeasurementData"
     },
     "superproperty" : [ "47" ],
-    "domain" : "53",
+    "domain" : "49",
     "subproperty" : [ "160" ],
     "comment" : {
       "en" : "Object property relating an individual to its measurement data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
@@ -10379,7 +10379,7 @@
     "label" : {
       "IRI-based" : "hasClassifier"
     },
-    "superproperty" : [ "54" ],
+    "superproperty" : [ "50" ],
     "domain" : "86",
     "comment" : {
       "en" : "Object property relating an individual to a person. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ205 and KZ205."
@@ -10393,13 +10393,13 @@
     "label" : {
       "IRI-based" : "hasPipeSectionConditionLocalizedRepair"
     },
-    "superproperty" : [ "52" ],
+    "superproperty" : [ "48" ],
     "domain" : "101",
     "comment" : {
       "en" : "Object property relating an individual to a localized repair sewer. Subproperty of hasPipeSectionConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HZ016."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "55"
+    "id" : "51"
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#topDataProperty",
     "baseIri" : "http://www.w3.org/2002/07/owl",
@@ -10407,7 +10407,7 @@
     "label" : {
       "IRI-based" : "topDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "attributes" : [ "external", "datatype" ],
     "id" : "166"
   }, {
@@ -10431,13 +10431,13 @@
     "label" : {
       "IRI-based" : "inspects"
     },
-    "superproperty" : [ "60" ],
+    "superproperty" : [ "58" ],
     "domain" : "0",
     "comment" : {
       "en" : "Inverse of inspectedIn"
     },
     "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "64"
+    "id" : "62"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasEastCoordinate",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10445,7 +10445,7 @@
     "label" : {
       "IRI-based" : "hasEastCoordinate"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its east coordinate as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP005."
     },
@@ -10458,25 +10458,12 @@
     "label" : {
       "IRI-based" : "hasPipeSectionConditionStation"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section condition station as a value of type xsd:decimal. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ001."
     },
     "attributes" : [ "datatype" ],
     "id" : "175"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasProcessingNote",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "178",
-    "label" : {
-      "IRI-based" : "hasProcessingNote"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its processing note as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI008 and KI008."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "177"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasReport",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10490,7 +10477,20 @@
       "en" : "Object property relating an individual to a reference report. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI201, KI201, HZ201 and KZ201."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "179"
+    "id" : "177"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasProcessingNote",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "179",
+    "label" : {
+      "IRI-based" : "hasProcessingNote"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its processing note as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI008 and KI008."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "178"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeStructureLength",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10498,7 +10498,7 @@
     "label" : {
       "IRI-based" : "hasNodeStructureLength"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node structure length as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA006."
     },
@@ -10525,7 +10525,7 @@
     "label" : {
       "IRI-based" : "hasNodeInspectionOperationalSafety"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node inspection operational safety as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI119."
     },
@@ -10534,11 +10534,11 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasGeometryObjectData"
     },
-    "domain" : "53",
+    "domain" : "49",
     "subproperty" : [ "72", "198" ],
     "comment" : {
       "en" : "Object property relating an individual to its geometry object data. Characteristics: asymmetric and irreflexive."
@@ -10552,7 +10552,7 @@
     "label" : {
       "IRI-based" : "hasElevationAccuracy"
     },
-    "superproperty" : [ "63" ],
+    "superproperty" : [ "61" ],
     "domain" : "22",
     "comment" : {
       "en" : "Object property relating an individual to an elevation accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP009."
@@ -10562,12 +10562,12 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeBasicData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasNodeBasicData"
     },
     "superproperty" : [ "43" ],
-    "domain" : "53",
+    "domain" : "49",
     "subproperty" : [ "200", "25", "99", "134", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210" ],
     "comment" : {
       "en" : "Object property relating an individual to its node basic data. Subproperty of hasBasicData. Characteristics: asymmetric and irreflexive."
@@ -10581,7 +10581,7 @@
     "label" : {
       "IRI-based" : "hasGeometryObjectDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its geometry object data property as a value as a literal."
     },
@@ -10608,7 +10608,7 @@
     "label" : {
       "IRI-based" : "hasPositionTo"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its position to as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ007 and KZ007."
     },
@@ -10677,25 +10677,12 @@
     "label" : {
       "IRI-based" : "hasPipeSectionLength"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG310."
     },
     "attributes" : [ "datatype" ],
     "id" : "257"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasEvaluationPointsTightness",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "261",
-    "label" : {
-      "IRI-based" : "hasEvaluationPointsTightness"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its evaluation points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI212 and KI212."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "260"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasDistrictName",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10709,7 +10696,20 @@
       "en" : "Object property relating an individual to a district. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG104 and KG104."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "262"
+    "id" : "260"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasEvaluationPointsTightness",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "262",
+    "label" : {
+      "IRI-based" : "hasEvaluationPointsTightness"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its evaluation points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI212 and KI212."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "261"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionEndPointType",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10745,7 +10745,7 @@
     "label" : {
       "IRI-based" : "hasNodeInspectionCorrectCone"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node inspection correct cone as a value of type xsd:boolean. Subproperty of hasNodeInspectionDataProperty. It corresponds to DWA-M 150 field KI120."
     },
@@ -10758,7 +10758,7 @@
     "label" : {
       "IRI-based" : "hasBasicDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its basic data property as a value as a literal."
     },
@@ -10772,13 +10772,13 @@
     "label" : {
       "IRI-based" : "hasRole"
     },
-    "superproperty" : [ "60" ],
+    "superproperty" : [ "58" ],
     "domain" : "66",
     "comment" : {
       "en" : "Object property relating an individual to a role. Inverse of isRoleOf."
     },
     "attributes" : [ "object" ],
-    "id" : "61"
+    "id" : "59"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasOperationalStatus",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10814,47 +10814,47 @@
     "label" : {
       "IRI-based" : "hasGeometryPointDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its geometry point data property as a value as a literal."
     },
     "attributes" : [ "datatype" ],
     "id" : "277"
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionGradient",
+    "iri" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectDesignation",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "279",
     "label" : {
-      "IRI-based" : "hasPipeSectionGradient"
+      "IRI-based" : "hasGeometryObjectDesignation"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
-      "en" : "Datatype property giving an individual its pipe section gradient as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG311."
+      "en" : "Datatype property giving an individual its geometry object designation as a value of type xsd:string. Subproperty of hasGeometryObjectDataProperty. It corresponds to DWA-M 150 field GO001."
     },
     "attributes" : [ "datatype" ],
     "id" : "278"
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasGeometryObjectDesignation",
+    "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionGradient",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "281",
     "label" : {
-      "IRI-based" : "hasGeometryObjectDesignation"
+      "IRI-based" : "hasPipeSectionGradient"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
-      "en" : "Datatype property giving an individual its geometry object designation as a value of type xsd:string. Subproperty of hasGeometryObjectDataProperty. It corresponds to DWA-M 150 field GO001."
+      "en" : "Datatype property giving an individual its pipe section gradient as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG311."
     },
     "attributes" : [ "datatype" ],
     "id" : "280"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionBasicData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasPipeSectionBasicData"
     },
     "superproperty" : [ "43" ],
-    "domain" : "53",
+    "domain" : "49",
     "subproperty" : [ "283", "284", "285", "286", "287", "149", "288", "289", "264", "290", "276", "291" ],
     "comment" : {
       "en" : "Object property relating an individual to its pipe section basic data. Subproperty of hasBasicData. Characteristics: irreflexive."
@@ -10864,12 +10864,12 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasNodeInspectionData"
     },
     "superproperty" : [ "47" ],
-    "domain" : "53",
+    "domain" : "49",
     "subproperty" : [ "292", "293", "294", "295", "167" ],
     "comment" : {
       "en" : "Object property relating an individual to its node inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
@@ -10883,7 +10883,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionWallThickness"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section wall thickness as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG410."
     },
@@ -10896,7 +10896,7 @@
     "label" : {
       "IRI-based" : "hasEvaluationPointsOperationalSafety"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its evaluation points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI214 and KI214."
     },
@@ -10909,12 +10909,25 @@
     "label" : {
       "IRI-based" : "hasConditionClassTightness"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its condition class tightness as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ206 and KZ206."
     },
     "attributes" : [ "datatype" ],
     "id" : "303"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasConditionClassOperationalSafety",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "308",
+    "label" : {
+      "IRI-based" : "hasConditionClassOperationalSafety"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its condition class operational safety as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ208 and KZ208."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "307"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasInspectionNumber",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10922,25 +10935,12 @@
     "label" : {
       "IRI-based" : "hasInspectionNumber"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its inspection number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI003 and KI003."
     },
     "attributes" : [ "datatype" ],
-    "id" : "307"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasConditionClassOperationalSafety",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "309",
-    "label" : {
-      "IRI-based" : "hasConditionClassOperationalSafety"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its condition class operational safety as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ208 and KZ208."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "308"
+    "id" : "309"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasProjectNumber",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10948,25 +10948,12 @@
     "label" : {
       "IRI-based" : "hasProjectNumber"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its project number as a value of type xsd:string. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI002 and KI002."
     },
     "attributes" : [ "datatype" ],
     "id" : "310"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasEvaluationPointsStructuralStability",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "272",
-    "label" : {
-      "IRI-based" : "hasEvaluationPointsStructuralStability"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its evaluation points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI213 and KI213."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "312"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasVideoStorageMedium",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -10980,10 +10967,23 @@
       "en" : "Object property relating an individual to a video storage medium. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI114 and KI114."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
+    "id" : "312"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasEvaluationPointsStructuralStability",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "272",
+    "label" : {
+      "IRI-based" : "hasEvaluationPointsStructuralStability"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its evaluation points structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI213 and KI213."
+    },
+    "attributes" : [ "datatype" ],
     "id" : "313"
   }, {
-    "range" : "78",
-    "domain" : "115",
+    "range" : "82",
+    "domain" : "78",
     "attributes" : [ "object", "anonymous" ],
     "id" : "318"
   }, {
@@ -10993,12 +10993,27 @@
     "label" : {
       "IRI-based" : "hasNorthing"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its northing as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP004."
     },
     "attributes" : [ "datatype" ],
     "id" : "319"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeConditionData",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "hasNodeConditionData"
+    },
+    "superproperty" : [ "50" ],
+    "domain" : "49",
+    "subproperty" : [ "52" ],
+    "comment" : {
+      "en" : "Object property relating an individual to its node condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive."
+    },
+    "attributes" : [ "irreflexive", "object", "asymmetric" ],
+    "id" : "55"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionType",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11013,21 +11028,6 @@
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "291"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeConditionData",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
-    "label" : {
-      "IRI-based" : "hasNodeConditionData"
-    },
-    "superproperty" : [ "54" ],
-    "domain" : "53",
-    "subproperty" : [ "48" ],
-    "comment" : {
-      "en" : "Object property relating an individual to its node condition data. Subproperty of hasConditionData. Characteristics: asymmetric and irreflexive."
-    },
-    "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "51"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasSiteManagement",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11049,26 +11049,13 @@
     "label" : {
       "IRI-based" : "hasPointType"
     },
-    "superproperty" : [ "63" ],
+    "superproperty" : [ "61" ],
     "domain" : "220",
     "comment" : {
       "en" : "Object property relating an individual to a point type in circular arc. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP101."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "326"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileHeight",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "328",
-    "label" : {
-      "IRI-based" : "hasPipeSectionProfileHeight"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its pipe section profile height as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG307."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "327"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeInternalProtection",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11083,6 +11070,19 @@
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "205"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileHeight",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "328",
+    "label" : {
+      "IRI-based" : "hasPipeSectionProfileHeight"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its pipe section profile height as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG307."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "327"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasAreaCode",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11100,12 +11100,12 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionEndPointDesignation",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasPipeSectionEndPointDesignation"
     },
     "superproperty" : [ "265" ],
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Object property relating an individual to its pipe section end point designation. Subproperty of hasPipeSectionBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field HG005."
     },
@@ -11118,7 +11118,7 @@
     "label" : {
       "IRI-based" : "hasConditionDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its condition data property as a value as a literal. Subproperty of hasInspectionDataProperty."
     },
@@ -11145,7 +11145,7 @@
     "label" : {
       "IRI-based" : "hasConditionPointsOperationalSafety"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its condition points operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI211 and KI211."
     },
@@ -11158,26 +11158,12 @@
     "label" : {
       "IRI-based" : "hasAssessmentClass"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its assessment class as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI216 and KI216."
     },
     "attributes" : [ "datatype" ],
     "id" : "338"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionDigitalPhotoName",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "68",
-    "label" : {
-      "IRI-based" : "hasNodeInspectionDigitalPhotoName"
-    },
-    "superproperty" : [ "168" ],
-    "domain" : "189",
-    "comment" : {
-      "en" : "Object property relating an individual to a digital photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI118."
-    },
-    "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "294"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionStatusProfileDetail",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11193,13 +11179,27 @@
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "288"
   }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionDigitalPhotoName",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "hasNodeInspectionDigitalPhotoName"
+    },
+    "superproperty" : [ "168" ],
+    "domain" : "189",
+    "comment" : {
+      "en" : "Object property relating an individual to a digital photo. Subproperty of hasNodeInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field KI118."
+    },
+    "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
+    "id" : "294"
+  }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasMaximumConditionClassOperationalSafety",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "342",
     "label" : {
       "IRI-based" : "hasMaximumConditionClassOperationalSafety"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its maximum condition class operational safety as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI208 and KI208."
     },
@@ -11226,7 +11226,7 @@
     "label" : {
       "IRI-based" : "hasImageName"
     },
-    "superproperty" : [ "54" ],
+    "superproperty" : [ "50" ],
     "domain" : "192",
     "comment" : {
       "en" : "Object property relating an individual to a photo. Subproperty of hasConditionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HZ009 and KZ009."
@@ -11240,7 +11240,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionConditionLining"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section condition lining as a value of type xsd:boolean. Subproperty of hasPipeSectionConditionDataProperty. It corresponds to DWA-M 150 field HZ012."
     },
@@ -11254,25 +11254,12 @@
       "IRI-based" : "hasSewerUsage"
     },
     "superproperty" : [ "43" ],
-    "domain" : "183",
+    "domain" : "194",
     "comment" : {
       "en" : "Object property relating an individual to a sewer usage. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG302 and KG302."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "355"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeStructureWidth",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "315",
-    "label" : {
-      "IRI-based" : "hasNodeStructureWidth"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its node structure width as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA005."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "356"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionVerticalReferencePoint",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11287,6 +11274,19 @@
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "292"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeStructureWidth",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "315",
+    "label" : {
+      "IRI-based" : "hasNodeStructureWidth"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its node structure width as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA005."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "356"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasSewerType",
     "inverse" : "358",
@@ -11337,7 +11337,7 @@
     "label" : {
       "IRI-based" : "hasNodeInspectionDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node inspection data property as a value as a literal. Subproperty of hasInspectionDataProperty."
     },
@@ -11350,7 +11350,7 @@
     "label" : {
       "IRI-based" : "hasConnection"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "undefined" : "Issue: for some reason, DWA-M 150 classifies this as an alphanumerical string instead of a boolean. A boolean would be the better choice: Yes: an einer Verbindung aufgetreten; No: nicht an einer Verbindung aufgetreten. Instead: M150 says if empty then no, if A then yes.This will have to be reflected in the OntoParser somehow."
     },
@@ -11363,7 +11363,7 @@
     "label" : {
       "IRI-based" : "hasMeasurementDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its measurement data property as a value as a literal. Subproperty of hasInspectionDataProperty."
     },
@@ -11376,7 +11376,7 @@
     "label" : {
       "IRI-based" : "hasHeight"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its height as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP007."
     },
@@ -11389,15 +11389,30 @@
     "label" : {
       "IRI-based" : "hasNodeBasicDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node basic data property as a value as a literal. Subproperty of hasBasicDataProperty."
     },
     "attributes" : [ "datatype" ],
     "id" : "370"
   }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionTopNodeDesignation",
+    "equivalent" : [ "371" ],
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "hasPipeSectionTopNodeDesignation"
+    },
+    "superproperty" : [ "265" ],
+    "domain" : "49",
+    "comment" : {
+      "en" : "Object property relating an individual to its pipe section top node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionBottomNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG003."
+    },
+    "attributes" : [ "irreflexive", "object", "asymmetric" ],
+    "id" : "283"
+  }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasStreetName",
-    "inverse" : "372",
+    "inverse" : "373",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "13",
     "label" : {
@@ -11409,22 +11424,7 @@
       "en" : "Object property relating an individual to a street. Subproperty of hasBasicData. Inverse of isStreetOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG102 and KG102."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "371"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionTopNodeDesignation",
-    "equivalent" : [ "373" ],
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
-    "label" : {
-      "IRI-based" : "hasPipeSectionTopNodeDesignation"
-    },
-    "superproperty" : [ "265" ],
-    "domain" : "53",
-    "comment" : {
-      "en" : "Object property relating an individual to its pipe section top node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionBottomNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG003."
-    },
-    "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "283"
+    "id" : "372"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionDirection",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11451,7 +11451,7 @@
       "en" : "Object property relating a street to a component. Inverse of hasStreetName. Characteristics: asymmetric and irreflexive."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "372"
+    "id" : "373"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasWaterProtectionZone",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11465,7 +11465,7 @@
       "en" : "Object property relating an individual to a water protection zone. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG403 and KG403."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "383"
+    "id" : "384"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasStandardizedComment",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11473,7 +11473,7 @@
     "label" : {
       "IRI-based" : "hasStandardizedComment"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its standardized comment as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ017 and KZ017."
     },
@@ -11486,7 +11486,7 @@
     "label" : {
       "IRI-based" : "hasYearOfConstruction"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its year of construction as a value of type xsd:integer. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG303 and KG303."
     },
@@ -11497,12 +11497,12 @@
     "inverse" : "283",
     "equivalent" : [ "147" ],
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasPipeSectionBottomNodeDesignation"
     },
     "superproperty" : [ "265" ],
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Object property relating an individual to its pipe section bottom node designation. Subproperty of hasPipeSectionBasicData. Inverse of hasPipeSectionTopNodeDesignation. Characteristics: asymmetric and irreflexive. It corresponds to DWA-M 150 field HG004."
     },
@@ -11515,25 +11515,12 @@
     "label" : {
       "IRI-based" : "hasNodeConditionDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node condition data property as a value as a literal. Subproperty of hasConditionDataProperty."
     },
     "attributes" : [ "datatype" ],
     "id" : "394"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasPriority",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "353",
-    "label" : {
-      "IRI-based" : "hasPriority"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its priority as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI217 and KI217."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "398"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasCleaning",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11542,12 +11529,25 @@
       "IRI-based" : "hasCleaning"
     },
     "superproperty" : [ "47" ],
-    "domain" : "400",
+    "domain" : "399",
     "comment" : {
       "en" : "Object property relating an individual to a cleaning. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI107 and KI107."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "399"
+    "id" : "398"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasPriority",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "353",
+    "label" : {
+      "IRI-based" : "hasPriority"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its priority as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI217 and KI217."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "400"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeChannelShape",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11583,7 +11583,7 @@
     "label" : {
       "IRI-based" : "hasCoordinateSystem"
     },
-    "superproperty" : [ "63" ],
+    "superproperty" : [ "61" ],
     "domain" : "406",
     "comment" : {
       "en" : "Object property relating an individual to a coordinate system. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP002."
@@ -11593,13 +11593,13 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasInspectionData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasInspectionData"
     },
-    "superproperty" : [ "60" ],
-    "domain" : "53",
-    "subproperty" : [ "323", "399", "191", "375", "159", "44", "407", "408", "409", "336", "410", "411", "313", "179", "412", "413", "168", "414", "415", "107", "54", "360", "416" ],
+    "superproperty" : [ "58" ],
+    "domain" : "49",
+    "subproperty" : [ "323", "398", "191", "375", "159", "44", "407", "408", "409", "336", "410", "411", "312", "177", "412", "413", "168", "414", "415", "107", "50", "360", "416" ],
     "comment" : {
       "en" : "Object property relating an individual to its inspection data. Characteristics: asymmetric and irreflexive."
     },
@@ -11626,7 +11626,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionConditionDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section condition data property as a value as a literal. Subproperty of hasConditionDataProperty."
     },
@@ -11650,11 +11650,11 @@
     "iri" : "https://l-jamora.github.io/m150-onto#isChildOf",
     "inverse" : "424",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "isChildOf"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Used for HG012 (Kind von/Child Of [Pipe])"
     },
@@ -11667,7 +11667,7 @@
     "label" : {
       "IRI-based" : "hasMeasurementStation"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its measurement station as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM001."
     },
@@ -11680,8 +11680,8 @@
     "label" : {
       "IRI-based" : "hasPositionalAccuracy"
     },
-    "superproperty" : [ "63" ],
-    "domain" : "385",
+    "superproperty" : [ "61" ],
+    "domain" : "383",
     "comment" : {
       "en" : "Object property relating an individual to a position accuracy. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP008."
     },
@@ -11735,7 +11735,7 @@
     "label" : {
       "IRI-based" : "hasConditionCode"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its condition code as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ002 and KZ002."
     },
@@ -11748,25 +11748,26 @@
     "label" : {
       "IRI-based" : "hasPipeSectionSelfSupportingLining"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section self supporting lining as a value of type xsd:boolean. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG316."
     },
     "attributes" : [ "datatype" ],
     "id" : "432"
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeStructureQuantity",
+    "iri" : "https://l-jamora.github.io/m150-onto#hasBasicData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "365",
+    "range" : "49",
     "label" : {
-      "IRI-based" : "hasNodeStructureQuantity"
+      "IRI-based" : "hasBasicData"
     },
-    "domain" : "53",
+    "domain" : "49",
+    "subproperty" : [ "433", "255", "384", "434", "260", "275", "242", "435", "436", "40", "355", "372", "329", "28", "265", "357", "137", "266", "246", "437", "109", "429", "348" ],
     "comment" : {
-      "en" : "Datatype property giving an individual its node structure quantity as a value of type xsd:integer. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA003."
+      "en" : "Object property relating an individual to its basic data. Characteristics: irreflexive."
     },
-    "attributes" : [ "datatype" ],
-    "id" : "433"
+    "attributes" : [ "irreflexive", "object" ],
+    "id" : "43"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasBackflowPrevention",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11782,19 +11783,18 @@
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "407"
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasBasicData",
+    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeStructureQuantity",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "365",
     "label" : {
-      "IRI-based" : "hasBasicData"
+      "IRI-based" : "hasNodeStructureQuantity"
     },
-    "domain" : "53",
-    "subproperty" : [ "434", "255", "383", "435", "262", "275", "242", "436", "437", "40", "355", "371", "329", "28", "265", "357", "137", "266", "246", "438", "109", "429", "348" ],
+    "domain" : "49",
     "comment" : {
-      "en" : "Object property relating an individual to its basic data. Characteristics: irreflexive."
+      "en" : "Datatype property giving an individual its node structure quantity as a value of type xsd:integer. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA003."
     },
-    "attributes" : [ "irreflexive", "object" ],
-    "id" : "43"
+    "attributes" : [ "datatype" ],
+    "id" : "438"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeCoverMaterial",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11816,7 +11816,7 @@
     "label" : {
       "IRI-based" : "hasNodeChannelLength"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node channel length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG319."
     },
@@ -11829,7 +11829,7 @@
     "label" : {
       "IRI-based" : "hasNodeManholeWidth"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node manhole width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG309."
     },
@@ -11842,7 +11842,7 @@
     "label" : {
       "IRI-based" : "hasWaterLevel"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its water level as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI110 and KI110."
     },
@@ -11855,7 +11855,7 @@
     "label" : {
       "IRI-based" : "hasRehabilitationRequirementNumber"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its rehabilitation requirement number as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI215 and KI215."
     },
@@ -11868,7 +11868,7 @@
     "label" : {
       "IRI-based" : "hasAlternativeDesignation"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its alternative designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG002 and KG002."
     },
@@ -11881,7 +11881,7 @@
     "label" : {
       "IRI-based" : "hasTemperature"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its temperature as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI108 and KI108."
     },
@@ -11890,12 +11890,12 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeStructureData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasNodeStructureData"
     },
-    "superproperty" : [ "60" ],
-    "domain" : "53",
+    "superproperty" : [ "58" ],
+    "domain" : "49",
     "subproperty" : [ "34", "445", "403" ],
     "comment" : {
       "en" : "Object property relating an individual to its node structure data. Characteristics: asymmetric and irreflexive."
@@ -11915,7 +11915,7 @@
       "en" : "Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "435"
+    "id" : "434"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#isRoleOf",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -11964,7 +11964,7 @@
     "label" : {
       "IRI-based" : "hasNodeConditionDepth"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node condition depth as a value of type xsd:decimal. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ001."
     },
@@ -11977,7 +11977,7 @@
     "label" : {
       "IRI-based" : "hasLinearDamage"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its linear damage as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ005 and KZ005."
     },
@@ -11990,7 +11990,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionConnectingPipeStationing"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section connecting pipe stationing as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG007."
     },
@@ -12003,7 +12003,7 @@
     "label" : {
       "IRI-based" : "hasNodeStructureHeight"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node structure height as a value of type xsd:decimal. Subproperty of hasNodeStructureDataProperty. It corresponds to DWA-M 150 field KA004."
     },
@@ -12022,7 +12022,7 @@
       "en" : "Object property relating an individual to a data status. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG407 and KG407."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "436"
+    "id" : "435"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasMeasurementUnit",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -12030,7 +12030,7 @@
     "label" : {
       "IRI-based" : "hasMeasurementUnit"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its measurement unit as a value of type xsd:string. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM102."
     },
@@ -12071,7 +12071,7 @@
     "label" : {
       "IRI-based" : "hasConditionClassStructuralStability"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its condition class structural stability as a value of type xsd:integer. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ207 and KZ207."
     },
@@ -12080,12 +12080,12 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionInspectionData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasPipeSectionInspectionData"
     },
     "superproperty" : [ "47" ],
-    "domain" : "53",
+    "domain" : "49",
     "subproperty" : [ "374", "453" ],
     "comment" : {
       "en" : "Object property relating an individual to its pipe section inspection data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
@@ -12099,7 +12099,7 @@
     "label" : {
       "IRI-based" : "hasReportDate"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its report date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI202, KI202, HZ202 and KZ202."
     },
@@ -12112,7 +12112,7 @@
     "label" : {
       "IRI-based" : "hasNodeCoverWidth"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node cover width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG313."
     },
@@ -12121,18 +12121,18 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasGeometryPointData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasGeometryPointData"
     },
-    "superproperty" : [ "60" ],
-    "domain" : "53",
+    "superproperty" : [ "58" ],
+    "domain" : "49",
     "subproperty" : [ "405", "105", "326", "426", "456", "199" ],
     "comment" : {
       "en" : "Object property relating an individual to its geometry point data. Characteristics: asymmetric and irreflexive."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "63"
+    "id" : "61"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasVideoStorageMediumName",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -12148,28 +12148,28 @@
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "414"
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeConditionManholeArea",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "359",
-    "label" : {
-      "IRI-based" : "hasNodeConditionManholeArea"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its node condition manhole area as a value of type xsd:string. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ013."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "457"
-  }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPositionFrom",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "332",
     "label" : {
       "IRI-based" : "hasPositionFrom"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its position from as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ006 and KZ006."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "457"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasNodeConditionManholeArea",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "359",
+    "label" : {
+      "IRI-based" : "hasNodeConditionManholeArea"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its node condition manhole area as a value of type xsd:string. Subproperty of hasNodeConditionDataProperty. It corresponds to DWA-M 150 field KZ013."
     },
     "attributes" : [ "datatype" ],
     "id" : "458"
@@ -12194,7 +12194,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionPipeLength"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section pipe length as a value of type xsd:decimal. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG314."
     },
@@ -12251,15 +12251,15 @@
       "IRI-based" : "connectedWith"
     },
     "domain" : "79",
-    "subproperty" : [ "147", "373" ],
+    "subproperty" : [ "147", "371" ],
     "comment" : {
       "en" : "Superclass for TopNodes and BottomNodes classification (HG003, HG004, HG005)"
     },
-    "attributes" : [ "transitive", "symmetric", "object" ],
+    "attributes" : [ "transitive", "object", "symmetric" ],
     "id" : "148"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#inspectedIn",
-    "inverse" : "64",
+    "inverse" : "62",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "0",
     "label" : {
@@ -12292,7 +12292,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionConnectingPipePositioning"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section connecting pipe positioning as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG009."
     },
@@ -12305,7 +12305,7 @@
     "label" : {
       "IRI-based" : "hasDesignation"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its designation as a value of type xsd:string. Subproperty of hasBasicDataProperty. It corresponds to DWA-M 150 fields HG001 and KG001."
     },
@@ -12318,7 +12318,7 @@
     "label" : {
       "IRI-based" : "hasNodeCoverLength"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node cover length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG314."
     },
@@ -12331,7 +12331,7 @@
     "label" : {
       "IRI-based" : "hasQuantification1"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its quantification1 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ003 and KZ003."
     },
@@ -12344,7 +12344,7 @@
     "label" : {
       "IRI-based" : "hasQuantification2"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its quantification2 as a value of type xsd:decimal. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ004 and KZ004."
     },
@@ -12355,26 +12355,26 @@
     "inverse" : "147",
     "equivalent" : [ "283" ],
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "de" : "fließtVon",
       "IRI-based" : "flowsFrom"
     },
     "superproperty" : [ "148" ],
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "BottomNodeDesignation flowsFrom TopNodeDesignation"
     },
     "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "373"
+    "id" : "371"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#isParentOf",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "isParentOf"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Inverse of isChildOf"
     },
@@ -12387,7 +12387,7 @@
     "id" : "467"
   }, {
     "range" : "57",
-    "domain" : "50",
+    "domain" : "54",
     "attributes" : [ "object", "anonymous" ],
     "id" : "468"
   }, {
@@ -12417,7 +12417,7 @@
     "id" : "473"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#renderedBy",
-    "inverse" : "62",
+    "inverse" : "60",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "17",
     "label" : {
@@ -12457,7 +12457,7 @@
       "en" : "Object property relating an individual to a location in traffic area. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG404 and KG404."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "434"
+    "id" : "433"
   }, {
     "range" : "57",
     "domain" : "104",
@@ -12470,7 +12470,7 @@
     "label" : {
       "IRI-based" : "hasVideoCounterReading"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its video counter reading as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ008 and KZ008."
     },
@@ -12490,20 +12490,7 @@
       "en" : "Object property relating an individual to a material. Subproperty of hasBasicData. Inverse of isMaterialOf. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG304 and KG304."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "437"
-  }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasMaximumConditionClassStructuralStability",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "296",
-    "label" : {
-      "IRI-based" : "hasMaximumConditionClassStructuralStability"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its maximum condition class structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI207 and KI207."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "481"
+    "id" : "436"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeInspectionCircumferentialReferencePoint",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -12518,6 +12505,19 @@
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "295"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasMaximumConditionClassStructuralStability",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "296",
+    "label" : {
+      "IRI-based" : "hasMaximumConditionClassStructuralStability"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its maximum condition class structural stability as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI207 and KI207."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "481"
   }, {
     "range" : "57",
     "domain" : "227",
@@ -12545,7 +12545,7 @@
     "label" : {
       "IRI-based" : "hasMaximumConditionClassTightness"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its maximum condition class tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI206 and KI206."
     },
@@ -12573,7 +12573,7 @@
     "label" : {
       "IRI-based" : "hasOrientation"
     },
-    "superproperty" : [ "63" ],
+    "superproperty" : [ "61" ],
     "domain" : "218",
     "comment" : {
       "en" : "Object property relating an individual to an orientation. Subproperty of hasGeometryPointData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 field GP102."
@@ -12607,7 +12607,7 @@
     "label" : {
       "IRI-based" : "hasMeasurementValue"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its measurement value as a value of type xsd:decimal. Subproperty of hasMeasurementDataProperty. It corresponds to DWA-M 150 field HM101."
     },
@@ -12620,7 +12620,7 @@
     "label" : {
       "IRI-based" : "hasInspectionDateTime"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its inspection date time as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI104, KI104, HI105 and KI105."
     },
@@ -12633,7 +12633,7 @@
     "label" : {
       "IRI-based" : "hasNodeStructureDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node structure data property as a value as a literal."
     },
@@ -12681,13 +12681,13 @@
     "label" : {
       "IRI-based" : "renders"
     },
-    "superproperty" : [ "60" ],
+    "superproperty" : [ "58" ],
     "domain" : "17",
     "comment" : {
       "en" : "Inverse of renderedBy"
     },
     "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "62"
+    "id" : "60"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasEasting",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -12695,7 +12695,7 @@
     "label" : {
       "IRI-based" : "hasEasting"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its easting as a value of type xsd:decimal. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP003."
     },
@@ -12722,7 +12722,7 @@
     "label" : {
       "IRI-based" : "hasNodeNumberOfClimbingIrons"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node number of climbing irons as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG324."
     },
@@ -12735,7 +12735,7 @@
     "label" : {
       "IRI-based" : "hasConditionPointsTightness"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its condition points tightness as a value of type xsd:integer. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI209 and KI209."
     },
@@ -12762,7 +12762,7 @@
     "label" : {
       "IRI-based" : "hasNodeChannelWidth"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node channel width as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG318."
     },
@@ -12771,12 +12771,12 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasCameraSystemUsed",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "384",
+    "range" : "385",
     "label" : {
       "IRI-based" : "hasCameraSystemUsed"
     },
     "superproperty" : [ "47" ],
-    "domain" : "194",
+    "domain" : "183",
     "comment" : {
       "en" : "Object property relating an individual to a camera system. Subproperty of hasInspectionData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HI006 and KI006."
     },
@@ -12802,7 +12802,7 @@
     "label" : {
       "IRI-based" : "hasInspectionDataProperty"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its inspection data property as a value as a literal."
     },
@@ -12835,7 +12835,7 @@
       "en" : "Object property relating an individual to a district code. Subproperty of hasBasicData. Characteristics: functional (at most one value per subject), asymmetric and irreflexive. It corresponds to DWA-M 150 fields HG103 and KG103."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
-    "id" : "438"
+    "id" : "437"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasAssessmentDate",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -12843,7 +12843,7 @@
     "label" : {
       "IRI-based" : "hasAssessmentDate"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its assessment date as a value of type xsd:dateTime. Subproperty of hasInspectionDataProperty. It corresponds to DWA-M 150 fields HI204 and KI204."
     },
@@ -12856,7 +12856,7 @@
     "label" : {
       "IRI-based" : "hasCameraSpecificDataPlaceholder"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its camera specific data placeholder as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ997 and KZ997."
     },
@@ -12869,7 +12869,7 @@
     "label" : {
       "IRI-based" : "hasPipeSectionProfileWidth"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its pipe section profile width as a value of type xsd:integer. Subproperty of hasPipeSectionBasicDataProperty. It corresponds to DWA-M 150 field HG306."
     },
@@ -12892,7 +12892,7 @@
     "label" : {
       "IRI-based" : "hasCharacterization1"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its characterization1 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ014 and KZ014."
     },
@@ -12934,7 +12934,7 @@
     "label" : {
       "IRI-based" : "hasCharacterization2"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its characterization2 as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ015 and KZ015."
     },
@@ -12976,7 +12976,7 @@
     "label" : {
       "IRI-based" : "hasNodeManholeLength"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its node manhole length as a value of type xsd:integer. Subproperty of hasNodeBasicDataProperty. It corresponds to DWA-M 150 field KG308."
     },
@@ -13009,18 +13009,18 @@
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasConditionData",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "53",
+    "range" : "49",
     "label" : {
       "IRI-based" : "hasConditionData"
     },
     "superproperty" : [ "47" ],
-    "domain" : "53",
-    "subproperty" : [ "351", "52", "164", "51" ],
+    "domain" : "49",
+    "subproperty" : [ "351", "48", "164", "55" ],
     "comment" : {
       "en" : "Object property relating an individual to its condition data. Subproperty of hasInspectionData. Characteristics: asymmetric and irreflexive."
     },
     "attributes" : [ "irreflexive", "object", "asymmetric" ],
-    "id" : "54"
+    "id" : "50"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasGeometryPointDesignation",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
@@ -13028,7 +13028,7 @@
     "label" : {
       "IRI-based" : "hasGeometryPointDesignation"
     },
-    "domain" : "53",
+    "domain" : "49",
     "comment" : {
       "en" : "Datatype property giving an individual its geometry point designation as a value of type xsd:string. Subproperty of hasGeometryPointDataProperty. It corresponds to DWA-M 150 field GP001."
     },
@@ -13077,19 +13077,6 @@
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "411"
   }, {
-    "iri" : "https://l-jamora.github.io/m150-onto#hasLongText",
-    "baseIri" : "https://l-jamora.github.io/m150-onto",
-    "range" : "346",
-    "label" : {
-      "IRI-based" : "hasLongText"
-    },
-    "domain" : "53",
-    "comment" : {
-      "en" : "Datatype property giving an individual its long text as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ010 and KZ010."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "531"
-  }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasNodeChannelMaterial",
     "baseIri" : "https://l-jamora.github.io/m150-onto",
     "range" : "36",
@@ -13103,6 +13090,19 @@
     },
     "attributes" : [ "irreflexive", "object", "asymmetric", "functional" ],
     "id" : "204"
+  }, {
+    "iri" : "https://l-jamora.github.io/m150-onto#hasLongText",
+    "baseIri" : "https://l-jamora.github.io/m150-onto",
+    "range" : "346",
+    "label" : {
+      "IRI-based" : "hasLongText"
+    },
+    "domain" : "49",
+    "comment" : {
+      "en" : "Datatype property giving an individual its long text as a value of type xsd:string. Subproperty of hasConditionDataProperty. It corresponds to DWA-M 150 fields HZ010 and KZ010."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "531"
   }, {
     "iri" : "https://l-jamora.github.io/m150-onto#hasPipeSectionProfileType",
     "baseIri" : "https://l-jamora.github.io/m150-onto",

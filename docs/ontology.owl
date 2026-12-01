@@ -17,7 +17,7 @@
 
 To address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures.</terms:abstract>
         <terms:bibliographicCitation>Jamora, L. (2026). M150-Onto, version 0.6.0. ICoM, RWTH Aachen University. https://github.com/l-jamora/m150-onto</terms:bibliographicCitation>
-        <terms:contributor>https://orcid.org/0009-0009-1744-1658</terms:contributor>
+        <terms:contributor>Raquel Valles (https://orcid.org/0009-0009-1744-1658)</terms:contributor>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-01</terms:created>
         <terms:creator>Luis Jamora (https://orcid.org/0009-0007-7722-7798)</terms:creator>
         <terms:description xml:lang="en">An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology.</terms:description>
@@ -28,7 +28,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <terms:source>DWA-M 150 (April 2010, corrected version November 2018): Datenaustauschformat für die Zustandserfassung von Entwässerungssystemen. DWA Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall e. V.</terms:source>
         <terms:title>M150-Onto</terms:title>
         <bibo:status>stable</bibo:status>
-        <vann:preferredNamespacePrefix>m150-onto</vann:preferredNamespacePrefix>
+        <vann:preferredNamespacePrefix>m150onto</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://l-jamora.github.io/m150-onto#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="en">M150-Onto</rdfs:label>
         <owl:priorVersion rdf:resource="https://l-jamora.github.io/m150-onto/0.5.0"/>

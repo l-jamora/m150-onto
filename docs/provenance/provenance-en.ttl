@@ -12,4 +12,4 @@
 	 prov:wasGeneratedAt "2026-12-01";
 .
 :agent0 a prov:Agent; foaf:name "Luis Jamora (https://orcid.org/0009-0007-7722-7798)".
-:agent1 a prov:Agent; foaf:name "https://orcid.org/0009-0009-1744-1658".
+:agent1 a prov:Agent; foaf:name "Raquel Valles (https://orcid.org/0009-0009-1744-1658)".
