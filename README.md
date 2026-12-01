@@ -1,6 +1,6 @@
 # M150-Onto
 
-**Version 0.5.0**
+**Version 0.6.0**
 
 An OWL ontology modelling the DWA M 150 standard for sewer infrastructure. It represents sewer network assets (pipe sections, nodes), their inspection reports, and condition findings as OWL individuals, enabling structured querying and OWL reasoning over sewer data.
 
@@ -45,8 +45,9 @@ The `ontoparser` package reads a DWA M 150 Type B XML file and populates the ont
 | `Scripts/2_create_reference_object_properties.py` | Created `hasX` / `isXOf` object property pairs |
 | `Scripts/3_update_reference_table_individuals.py` | Populated Reference individuals from RT naming conventions |
 | `Scripts/4_add_property_characteristics.py` | Adds Functional/Asymmetric/Irreflexive to all applicable object properties |
+| `Scripts/6_generate_definitions.py` | Adds an English `rdfs:comment` to every term that has no description |
 
-Scripts 1–3 are one-time migrations already applied to `m150-onto.rdf`. Script 4 is idempotent and can be re-run after adding new object properties.
+Scripts 1–3 are one-time migrations already applied to `m150-onto.rdf`. Scripts 4 and 6 are idempotent and can be re-run after adding new object properties.
 
 ## Chatbot
 
@@ -57,6 +58,10 @@ The [`chatbot/`](chatbot/) package is a local natural-language chatbot over the 
 - [SDCO](https://github.com/l-jamora/sdco) — Sewer Damage Classification Ontology for DIN EN 13508-2, which imports M150-Onto.
 - [Explainer page](https://l-jamora.github.io/sdco/) walking through both M150-Onto and SDCO.
 - [Ontology documentation](https://l-jamora.github.io/m150-onto/).
+
+## Citation
+
+See [CITATION.cff](CITATION.cff). A DOI badge will be added once the first release is archived on Zenodo.
 
 ## Changelog
 
