@@ -4,7 +4,7 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ---
 
-## [Unreleased]
+## [0.8.0] — 2026-12-02
 
 Ontology tightening: separate record links from grouping properties, domains and ranges on all properties, disjointness, unique names and characteristics. Several changes alter inferences, so treat this as a breaking change for anyone who queries or reasons over M150-Onto data.
 

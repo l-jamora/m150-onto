@@ -33,9 +33,9 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <vann:preferredNamespacePrefix>m150onto</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://l-jamora.github.io/m150-onto#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="en">M150-Onto</rdfs:label>
-        <owl:versionInfo>0.7.0</owl:versionInfo>
-        <owl:versionIRI rdf:resource="https://l-jamora.github.io/m150-onto/0.7.0"/>
-        <owl:priorVersion rdf:resource="https://l-jamora.github.io/m150-onto/0.6.1"/>
+        <owl:versionInfo>0.8.0</owl:versionInfo>
+        <owl:versionIRI rdf:resource="https://l-jamora.github.io/m150-onto/0.8.0"/>
+        <owl:priorVersion rdf:resource="https://l-jamora.github.io/m150-onto/0.7.0"/>
     </owl:Ontology>
     
 
