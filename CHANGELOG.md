@@ -4,6 +4,24 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ---
 
+## [0.7.0] — 2026-12-02
+
+Parser-only release: no class, property or axiom changes. The OntoParser no longer merges or drops XML records, and no longer mints invalid IRIs. Existing IRIs that were already unique are unchanged; records whose key fields coincide now get their own `_2`, `_3`, ... individuals.
+
+### OntoParser
+
+#### Fixed
+- XML records whose key fields coincide are no longer merged into one individual (issue #45). Examples: two findings with the same code at the same station, the same finding in two inspections of one pipe, two inspections without a date, two pipe sections with the same `HG001`. The first record keeps its IRI; later ones get `_2`, `_3`, ... and a warning. IRIs that were already unique are unchanged.
+- `HZ`/`KZ` records without station or code are kept (`NoStation`/`NoCode`) instead of being skipped silently.
+- `GO`/`GP` geometry records of nodes (`KG`) are parsed; before, only pipe geometry was.
+- Placeholder reference IRIs built from free text are sanitized (issue #46); `_create_individual()` now refuses any name that is not a valid IRI local name.
+
+#### Added
+- Record-count check: after parsing, the parser warns when the number of XML records of a type differs from the individuals created for it.
+- `tests/test_record_uniqueness.py` with a synthetic fixture covering the collision and IRI cases.
+
+---
+
 ## [0.6.1] — 2026-12-01
 
 Metadata-only release: no class, property or axiom changes. Adds the Zenodo DOI and the logo and fixes the findings of the FOOPS! check on 0.6.0 (missing DOI and logo, labels).

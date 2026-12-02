@@ -2,13 +2,13 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
-<https://l-jamora.github.io/m150-onto/0.6.1> a prov:Entity;
+<https://l-jamora.github.io/m150-onto/0.7.0> a prov:Entity;
 	 dc:title "M150-Onto";
 	 prov:wasAttributedTo :agent0;
 	 prov:wasAttributedTo :agent1;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
 	 prov:specializationOf <https://l-jamora.github.io/m150-onto#>;
-	 prov:wasRevisionOf <https://l-jamora.github.io/m150-onto/0.6.0>;
+	 prov:wasRevisionOf <https://l-jamora.github.io/m150-onto/0.6.1>;
 	 prov:wasGeneratedAt "2026-12-01";
 .
 :agent0 a prov:Agent; foaf:name "Luis Jamora (https://orcid.org/0009-0007-7722-7798)".

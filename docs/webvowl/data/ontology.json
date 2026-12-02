@@ -21,7 +21,7 @@
       "undefined" : "M150-Onto"
     },
     "iri" : "https://l-jamora.github.io/m150-onto",
-    "version" : "0.6.1",
+    "version" : "0.7.0",
     "author" : [ "Luis Jamora (https://orcid.org/0009-0007-7722-7798)" ],
     "description" : {
       "en" : "An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology."
@@ -33,7 +33,7 @@
       "priorVersion" : [ {
         "identifier" : "priorVersion",
         "language" : "undefined",
-        "value" : "https://l-jamora.github.io/m150-onto/0.6.0",
+        "value" : "https://l-jamora.github.io/m150-onto/0.6.1",
         "type" : "iri"
       } ],
       "creator" : [ {
@@ -63,7 +63,7 @@
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "0.6.1",
+        "value" : "0.7.0",
         "type" : "label"
       } ],
       "title" : [ {

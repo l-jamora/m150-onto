@@ -13,7 +13,7 @@
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:m150-onto="https://l-jamora.github.io/m150-onto#">
     <owl:Ontology rdf:about="https://l-jamora.github.io/m150-onto">
-        <owl:versionIRI rdf:resource="https://l-jamora.github.io/m150-onto/0.6.1"/>
+        <owl:versionIRI rdf:resource="https://l-jamora.github.io/m150-onto/0.7.0"/>
         <terms:abstract>Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.
 
 To address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures.</terms:abstract>
@@ -24,7 +24,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <terms:description xml:lang="en">An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology.</terms:description>
         <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-08-08</terms:issued>
         <terms:license>https://creativecommons.org/licenses/by/4.0/</terms:license>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-02</terms:modified>
         <terms:publisher xml:lang="en">Institute of Construction Management, Digital Engineering and Robotics in Construction (ICoM), RWTH Aachen University</terms:publisher>
         <terms:source>DWA-M 150 (April 2010, corrected version November 2018): Datenaustauschformat für die Zustandserfassung von Entwässerungssystemen. DWA Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall e. V.</terms:source>
         <terms:title>M150-Onto</terms:title>
@@ -33,8 +33,8 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <vann:preferredNamespacePrefix>m150onto</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://l-jamora.github.io/m150-onto#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="en">M150-Onto</rdfs:label>
-        <owl:priorVersion rdf:resource="https://l-jamora.github.io/m150-onto/0.6.0"/>
-        <owl:versionInfo>0.6.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://l-jamora.github.io/m150-onto/0.6.1"/>
+        <owl:versionInfo>0.7.0</owl:versionInfo>
         <foaf:logo rdf:resource="https://l-jamora.github.io/m150-onto/logo.png"/>
     </owl:Ontology>
     
