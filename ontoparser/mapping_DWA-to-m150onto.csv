@@ -49,14 +49,14 @@ HG409,hasSoilGroup,,,126
 KG409,hasSoilGroup,,,126
 HG003,hasPipeSectionTopNodeDesignation,,,
 HG004,hasPipeSectionBottomNodeDesignation,,,
-HG005,hasPipeSectionEndPointDesignation,,,
+HG005,,hasPipeSectionEndPointDesignation,,
 HG006,hasPipeSectionObjectType,,,128
 HG007,,hasPipeSectionConnectingPipeStationing,,
 HG008,hasPipeSectionConnectingPipeStationingDirection,,,
 HG009,,hasPipeSectionConnectingPipePositioning,,
 HG010,hasPipeSectionEndPointType,,,116
 HG011,,hasPipeSectionPipelineDesignation,,
-HG012,isChildOf,,,
+HG012,,hasPipeSectionParentDesignation,,
 HG305,hasPipeSectionProfileType,,,106
 HG306,,hasPipeSectionProfileWidth,,
 HG307,,hasPipeSectionProfileHeight,,
@@ -164,8 +164,8 @@ HI113,hasSiteManagement,,,
 KI113,hasSiteManagement,,,
 HI114,hasVideoStorageMedium,,,207
 KI114,hasVideoStorageMedium,,,207
-HI115,hasVideoStorageMediumName,,,
-KI115,hasVideoStorageMediumName,,,
+HI115,,hasVideoStorageMediumName,,
+KI115,,hasVideoStorageMediumName,,
 HI116,hasVideoFilename,,,
 KI116,hasVideoFilename,,,
 HI117,hasPhotoStorageMedium,,,208

@@ -44,13 +44,15 @@ _DATETIME_CODES = frozenset({"HI104", "HI105", "KI104", "KI105"})
 # that are not yet defined in the ontology. Keep this in sync with owl:DatatypeProperty declarations in m150-onto.rdf.
 _DATATYPE_PROPERTIES = frozenset({
     "hasInspectionDateTime", "hasReportDate", "hasAssessmentDate", "hasClassificationDate",
+    "hasVideoStorageMediumName",
     # Basic component data (HG/KG) — converted from ObjectProperty in metamodel rework
     "hasDesignation", "hasAlternativeDesignation",
     "hasYearOfConstruction", "hasDepth",
     "hasPipeSectionConnectingPipeStationing", "hasPipeSectionConnectingPipePositioning",
     "hasPipeSectionPipelineDesignation",
     "hasPipeSectionProfileWidth", "hasPipeSectionProfileHeight",
-    "hasPipeSectionLength", "hasPipeSectionGradient",
+    "hasPipeSectionLength", "hasPipeSectionGradient", "hasPipeSectionParentDesignation",
+    "hasPipeSectionEndPointDesignation",
     "hasPipeSectionPipeLength", "hasPipeSectionSelfSupportingLining", "hasPipeSectionWallThickness",
     "hasNodeManholeLength", "hasNodeManholeWidth",
     "hasNodeCoverWidth", "hasNodeCoverLength", "isNodeCoverBolted",
@@ -98,7 +100,6 @@ _NAMED_ENTITY_PROPERTIES: dict = {
     "hasCatchmentAreaCode":                 "CatchmentAreaCode",
     # Inspection media (HI/KI)
     "hasCameraSystemUsed":                  "CameraSystem",
-    "hasVideoStorageMediumName":            "VideoStorageMedium",
     "hasCoordinateSystem":                  "CoordinateSystem",
     "hasVideoFilename":                     "VideoFile",
     "hasNodeInspectionDigitalPhotoName":    "DigitalPhoto",
@@ -233,21 +234,22 @@ def load_mapping(csv_path: Path) -> dict:
 def _coerce_data_value(value: str, prop) -> object:
     """Coerces a raw XML string to the Python type that matches the property's declared rdfs:range.
 
-    Order of attempts: dateTime (if range says so) → date → range-guided type → raw string fallback.
+    Order of attempts: dateTime / date (if the range says so) → range-guided type → raw string fallback.
     """
     ranges = list(prop.range) if hasattr(prop, "range") else []
     r = ranges[0] if ranges else None
 
-    # hasReportDate/hasAssessmentDate/hasClassificationDate are xsd:dateTime (owlready2/HermiT
-    # don't support xsd:date); parse to datetime so the emitted literal matches the declared range.
+    # Follow the declared range for dates: hasInspectionDateTime is xsd:dateTime, hasReportDate/
+    # hasAssessmentDate/hasClassificationDate are xsd:date (D10 fields). Only a property without a
+    # range falls back to guessing a bare date, so free-text string fields stay strings.
     if r is datetime:
         dt_val = parse_datetime(value, "")
         if dt_val is not None:
             return dt_val
-
-    date_val = parse_date(value)
-    if date_val is not None:
-        return date_val
+    elif r is date or not ranges:
+        date_val = parse_date(value)
+        if date_val is not None:
+            return date_val
 
     if ranges:
         # owlready2 maps XSD types to Python natives (bool, int, float); check those first
@@ -457,15 +459,15 @@ class M150XmlParser:
         """Creates GeometryObject/GeometryPoint individuals for the GO/GP records of an HG or KG."""
         object_cls = self._get_class("GeometryObject")
         point_cls = self._get_class("GeometryPoint")
-        has_geom_obj_data_prop = self._get_property("hasGeometryObjectData")
-        has_geom_pt_data_prop = self._get_property("hasGeometryPointData")
+        has_geom_obj_prop = self._get_property("hasGeometryObject")
+        has_geom_pt_prop = self._get_property("hasGeometryPoint")
         for go in parent.findall("GO"):
             go_designation = normalize_text(go.find("GO001")) or code
             go_name = INDIVIDUAL_PREFIX + safe_entity_name("GeometryObject", code, go_designation)
             go_individual = self._mint_record("GO", object_cls, go_name, label=f"GeometryObject[{go_designation}]")
             _tick(self._pbar)
-            if go_individual not in has_geom_obj_data_prop[component]:
-                has_geom_obj_data_prop[component].append(go_individual)
+            if go_individual not in has_geom_obj_prop[component]:
+                has_geom_obj_prop[component].append(go_individual)
             self._assign_properties(go_individual, go)
 
             for gp in go.findall("GP"):
@@ -473,8 +475,8 @@ class M150XmlParser:
                 gp_name = INDIVIDUAL_PREFIX + safe_entity_name("GeometryPoint", code, gp_designation)
                 gp_individual = self._mint_record("GP", point_cls, gp_name, label=f"GeometryPoint[{gp_designation}]")
                 _tick(self._pbar)
-                if gp_individual not in has_geom_pt_data_prop[go_individual]:
-                    has_geom_pt_data_prop[go_individual].append(gp_individual)
+                if gp_individual not in has_geom_pt_prop[go_individual]:
+                    has_geom_pt_prop[go_individual].append(gp_individual)
                 self._assign_properties(gp_individual, gp)
 
     def _warn(self, message: str) -> None:
@@ -495,7 +497,7 @@ class M150XmlParser:
         2. Reference lookup: if rt_table is provided, search for M150_RT{rt_table}_{value} by IRI
            (case-insensitively, since RT code casing is not always consistent). If missing
            (should already exist from migration scripts), a placeholder individual is created
-           with an "_PLACEHOLDER" suffix.
+           with an "_PLACEHOLDER" suffix, typed with the property's rdfs:range class (else Reference).
         3. Named entity: if prop_name is in _NAMED_ENTITY_PROPERTIES, create a typed individual
            of the mapped class and return it (deduplicated by IRI).
         4. Role entity: if prop_name is in _ROLE_ENTITY_PROPERTIES, create a typed Person or
@@ -518,7 +520,9 @@ class M150XmlParser:
                 return existing
             placeholder_name = INDIVIDUAL_PREFIX + safe_entity_name(ref_name, "PLACEHOLDER")
             self._warn(f"  Warning: Reference {ref_name} not found; creating placeholder {placeholder_name}")
-            ref_cls = self._get_class("Reference")
+            # Type the placeholder with the property's declared range class (a Reference subclass), if any.
+            ref_cls = next((c for c in self._get_property(prop_name).range if isinstance(c, owl.ThingClass)), None)
+            ref_cls = ref_cls or self._get_class("Reference")
             return self._create_individual(ref_cls, placeholder_name, label=value)
 
         if prop_name in _NAMED_ENTITY_PROPERTIES:
@@ -553,6 +557,11 @@ class M150XmlParser:
         ind_name = INDIVIDUAL_PREFIX + safe_entity_name(prop_name.replace("has", "", 1), value)
         return self._create_individual(owl.Thing, ind_name, label=value)
 
+    @staticmethod
+    def _set_data_value(individual, prop, value) -> None:
+        """Sets a datatype property value; owlready2 takes a bare value for functional properties and a list otherwise."""
+        setattr(individual, prop.name, value if owl.FunctionalProperty in prop.is_a else [value])
+
     def _apply_mapping(self, individual, entry: dict, value: str) -> None:
         """Applies one CSV mapping entry to an individual for the given element value."""
         entry_type = entry["type"]
@@ -567,10 +576,10 @@ class M150XmlParser:
 
         # Use the ontology property type as ground truth. The CSV type hint is
         # the fallback for properties dynamically created at parse time.
-        if isinstance(prop, owl.DatatypeProperty) or entry_type == "data":
+        if issubclass(prop, owl.DatatypeProperty) or entry_type == "data":
             typed_value = _coerce_data_value(value, prop)
             if typed_value is not None:
-                setattr(individual, prop.name, [typed_value])
+                self._set_data_value(individual, prop, typed_value)
             return
 
         ref_ind = self._resolve_object_individual(prop_name, value, rt_table)
@@ -614,8 +623,11 @@ class M150XmlParser:
 
         inspects_prop = self._get_property("inspects")
         is_child_of_prop = self._get_property("isChildOf")
-        has_node_struct_data_prop = self._get_property("hasNodeStructureData")
-        has_measurement_data_prop = self._get_property("hasMeasurementData")
+        has_node_struct_prop = self._get_property("hasNodeStructure")
+        has_measurement_prop = self._get_property("hasMeasurement")
+        measurement_cls = self._get_class("Measurement")
+        node_structure_cls = self._get_class("NodeStructure")
+        format_data_cls = self._get_class("FormatData")
 
         total = _count_total_items(root)
         self._pbar = tqdm(
@@ -652,8 +664,7 @@ class M150XmlParser:
 
                     datetime_value = parse_datetime(normalize_text(hi.find("HI104")), normalize_text(hi.find("HI105")))
                     if datetime_value is not None:
-                        has_datetime = self._get_property("hasInspectionDateTime")
-                        setattr(inspection_individual, has_datetime.name, [datetime_value])
+                        self._set_data_value(inspection_individual, self._get_property("hasInspectionDateTime"), datetime_value)
 
                     # HI104/HI105 are excluded from self.mapping; no explicit skip needed
                     self._assign_properties(inspection_individual, hi)
@@ -661,10 +672,10 @@ class M150XmlParser:
                     # HM: Measurement Data
                     for hm_idx, hm in enumerate(hi.findall("HM")):
                         hm_name = INDIVIDUAL_PREFIX + safe_entity_name("MeasurementData", inspection_individual.name, str(hm_idx))
-                        hm_individual = self._mint_record("HM", owl.Thing, hm_name)
+                        hm_individual = self._mint_record("HM", measurement_cls, hm_name)
                         _tick(self._pbar)
-                        if hm_individual not in has_measurement_data_prop[inspection_individual]:
-                            has_measurement_data_prop[inspection_individual].append(hm_individual)
+                        if hm_individual not in has_measurement_prop[inspection_individual]:
+                            has_measurement_prop[inspection_individual].append(hm_individual)
                         self._assign_properties(hm_individual, hm)
 
                     # HZ: Pipe Condition Findings
@@ -700,10 +711,10 @@ class M150XmlParser:
                 # KA: Node Structure Component Records
                 for ka_idx, ka in enumerate(kg.findall("KA")):
                     ka_name = INDIVIDUAL_PREFIX + safe_entity_name("NodeStructureData", kg_code, str(ka_idx))
-                    ka_individual = self._mint_record("KA", owl.Thing, ka_name)
+                    ka_individual = self._mint_record("KA", node_structure_cls, ka_name)
                     _tick(self._pbar)
-                    if ka_individual not in has_node_struct_data_prop[node_individual]:
-                        has_node_struct_data_prop[node_individual].append(ka_individual)
+                    if ka_individual not in has_node_struct_prop[node_individual]:
+                        has_node_struct_prop[node_individual].append(ka_individual)
                     self._assign_properties(ka_individual, ka)
 
                 # KI: Node Inspections
@@ -718,8 +729,7 @@ class M150XmlParser:
 
                     datetime_value = parse_datetime(normalize_text(ki.find("KI104")), normalize_text(ki.find("KI105")))
                     if datetime_value is not None:
-                        has_datetime = self._get_property("hasInspectionDateTime")
-                        setattr(inspection_individual, has_datetime.name, [datetime_value])
+                        self._set_data_value(inspection_individual, self._get_property("hasInspectionDateTime"), datetime_value)
 
                     # KI104/KI105 are excluded from self.mapping; no explicit skip needed
                     self._assign_properties(inspection_individual, ki)
@@ -746,7 +756,7 @@ class M150XmlParser:
                 fd001 = normalize_text(fd_elem.find("FD001"))
                 fd002 = normalize_text(fd_elem.find("FD002"))
                 fd_name = INDIVIDUAL_PREFIX + safe_entity_name("FormatData", fd001, fd002)
-                fd_individual = self._mint_record("FD", owl.Thing, fd_name)
+                fd_individual = self._mint_record("FD", format_data_cls, fd_name)
                 _tick(self._pbar)
                 self._assign_properties(fd_individual, fd_elem)
 

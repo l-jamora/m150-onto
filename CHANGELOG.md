@@ -4,6 +4,44 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ---
 
+## [Unreleased]
+
+Ontology tightening: separate record links from grouping properties, domains and ranges on all properties, disjointness, unique names and characteristics. Several changes alter inferences, so treat this as a breaking change for anyone who queries or reasons over M150-Onto data.
+
+### Ontology (`m150-onto.rdf`)
+
+#### Added
+- Classes `NodeStructure` (KA), `Measurement` (HM), `FormatData` (FD) for records that were plain `owl:Thing` individuals, and `Agent` as superclass of `Person` and `Organization`.
+- Record-link properties `hasGeometryObject` (Component to GeometryObject, sub-property of `renderedBy`), `hasGeometryPoint`, `hasMeasurement` and `hasNodeStructure`. They are not under any `*Data` grouping property.
+- `isTopNodeOf` / `isBottomNodeOf` (Node to PipeSection) as the real inverses of `hasPipeSectionTopNodeDesignation` / `hasPipeSectionBottomNodeDesignation`.
+- `hasPipeSectionParentDesignation` (`xsd:string`) for HG012 (Kind von), which was mapped to `isChildOf`.
+- Domains on all grouping properties (`hasBasicData` Component, `hasPipeSectionBasicData` PipeSection, `hasNodeBasicData` Node, `hasInspectionData` InspectionReport, `hasConditionData` ConditionReport, `hasGeometryObjectData` GeometryObject, `hasGeometryPointData` GeometryPoint, `hasMeasurementData` Measurement, `hasNodeStructureData` NodeStructure, and the matching `…DataProperty` groups), on `renderedBy`, `renders`, `inspectedIn`, `hasRole`, `isChildOf` and `isParentOf`.
+- `AllDisjointClasses` for all top-level classes and for the sibling classes of `Reference`, `InformationEntity`, `SpatialEntity`, `Photo`, `Directionality`, `Report` and `Agent`, and for `GeometryObject` / `GeometryPoint`.
+- `owl:AllDifferent` for the named individuals of each `Reference` subclass, of `Role` and of `Directionality`.
+
+#### Changed
+- `ConditionReport` is a subclass of `Report`, no longer of `InspectionReport`. `isChildOf` (domain ConditionReport, range InspectionReport, functional) and `isParentOf` carry the link.
+- `GeometryPoint` is a subclass of `Geometry`, no longer of `GeometryObject`.
+- `hasPipeSectionTopNodeDesignation` / `hasPipeSectionBottomNodeDesignation`: range Node, functional, sub-properties of `flowsFrom` / `flowsTo`; the wrong `owl:inverseOf` between them and the `owl:equivalentProperty` links to `flowsFrom` / `flowsTo` are removed. `flowsFrom` / `flowsTo` now have domain and range Component.
+- `hasConditionData`, `hasMeasurementData` and their `…DataProperty` twins are no longer under `hasInspectionData(Property)`. `hasReport`, `hasReportDate` and `hasReporter`, which both inspection and condition records use, now have domain `Report` and are no longer under `hasInspectionData(Property)`.
+- `hasClient` has range `Agent`; `hasRole` has domain `Agent` and `isRoleOf` range `Agent`.
+- `hasVideoStorageMediumName` (HI115/KI115, free text) is now a datatype property (`xsd:string`) instead of an object property to `VideoStorageMedium`.
+- `hasPipeSectionEndPointDesignation` (HG005, free designation A33) is now a functional datatype property (`xsd:string`) instead of an object property without a range.
+- All leaf datatype properties are functional. `hasPipeSectionInspectionDirection`, `hasPipeSectionConnectingPipeStationingDirection` and `inspects` are functional too.
+
+### OntoParser
+
+#### Changed
+- Records are linked with the new link properties; `NodeStructure`, `Measurement` and `FormatData` individuals are created for KA, HM and FD.
+- Reference placeholders are typed with the `rdfs:range` class of the property, not only with `Reference`.
+- Datatype values are set per functional property; `hasVideoStorageMediumName`, `hasPipeSectionParentDesignation` follow the new mapping, and values are coerced by their declared range. Free-text string fields are no longer turned into dates.
+- `_apply_mapping()` now uses `issubclass(prop, owl.DatatypeProperty)`; the former `isinstance` check was always false, so the CSV column decided.
+
+#### Added
+- `tests/test_domains.py`: every property mapped in the CSV has a domain that fits its record class, and the link properties are not under a `*Data` group.
+
+---
+
 ## [0.7.0] — 2026-12-02
 
 Parser-only release: no class, property or axiom changes. The OntoParser no longer merges or drops XML records, and no longer mints invalid IRIs. Existing IRIs that were already unique are unchanged; records whose key fields coincide now get their own `_2`, `_3`, ... individuals.
