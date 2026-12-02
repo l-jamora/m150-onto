@@ -145,6 +145,7 @@ SpatialEntity/InformationEntity individuals are deduplicated: if two pipe sectio
 - All new individuals are prefixed with `PARSED_` (module constant `INDIVIDUAL_PREFIX`).
 - Names are sanitised through `safe_entity_name()` which collapses non-alphanumeric chars to `_`.
 - Labels (human-readable) omit the prefix: `PipeSection[1204015]`, `Inspection[1204015]_[07.04.2006]`.
+- Every per-record individual (HG, KG, GO, GP, HI, KI, HM, KA, HZ, KZ, FD) is created through `_mint_record()`: if an earlier record in the same run already got the name, it appends `_2`, `_3`, ... (and ` #2` to the label) and warns, so records are never merged. After parsing, `record_counts` compares XML records with created individuals per tag and warns on a mismatch. `_create_individual()` raises on names that `safe_entity_name()` would not produce.
 
 ### How to run
 

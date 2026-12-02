@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic DWA M 150 Type B data (made-up IDs and values) for tests/test_record_uniqueness.py -->
+<DATA>
+  <FD><FD001>M150</FD001><FD002>B</FD002></FD>
+  <HG>
+    <HG001>P100</HG001>
+    <HG003>N1</HG003>
+    <HG004>N2</HG004>
+    <HG402>Town X - Dept 1</HG402>
+    <GO><GO001>P100</GO001><GP><GP001>P100_A</GP001></GP><GP><GP001>P100_B</GP001></GP></GO>
+    <HI>
+      <HI104>01.01.2020</HI104>
+      <HZ><HZ001>12.5</HZ001><HZ002>BAH</HZ002><HZ014>2</HZ014></HZ>
+      <HZ><HZ001>12.5</HZ001><HZ002>BAH</HZ002><HZ014>10</HZ014></HZ>
+      <HZ><HZ001>12,5</HZ001><HZ002>BAH</HZ002></HZ>
+      <HZ><HZ002>BDB</HZ002></HZ>
+    </HI>
+    <HI>
+      <HI104>01.01.2021</HI104>
+      <HZ><HZ001>12.5</HZ001><HZ002>BAH</HZ002></HZ>
+    </HI>
+  </HG>
+  <HG>
+    <HG001>P200</HG001>
+    <HI><HZ><HZ001>0</HZ001><HZ002>BCD</HZ002></HZ></HI>
+    <HI><HZ><HZ001>0</HZ001><HZ002>BCD</HZ002></HZ></HI>
+  </HG>
+  <HG>
+    <HG001>P100</HG001>
+    <HG003>N2</HG003>
+  </HG>
+  <KG>
+    <KG001>N1</KG001>
+    <GO><GO001>N1</GO001><GO002>G</GO002><GP><GP001>N1</GP001></GP></GO>
+    <GO><GO001>N1</GO001><GO002>D</GO002><GP><GP001>N1</GP001></GP></GO>
+    <KA><KA001>1</KA001></KA>
+    <KI>
+      <KI104>01.01.2020</KI104>
+      <KZ><KZ001>1.0</KZ001><KZ002>DAB</KZ002></KZ>
+      <KZ><KZ001>1.0</KZ001><KZ002>DAB</KZ002></KZ>
+    </KI>
+  </KG>
+</DATA>

@@ -26,6 +26,7 @@ except ImportError:
     from run_log import RunLogger
 
 INDIVIDUAL_PREFIX = "PARSED_"
+_VALID_NAME = re.compile(r"[A-Za-z0-9_]+")  # what safe_entity_name() produces
 
 DEFAULT_ONTOLOGY = Path(__file__).resolve().parents[1] / "m150-onto.rdf"
 DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "m150-onto-parsed.rdf"
@@ -299,6 +300,8 @@ def _count_total_items(root: ET.Element) -> int:
 
     for kg in root.findall("KG"):
         total += 1  # Node
+        for go in kg.findall("GO"):
+            total += 1 + len(go.findall("GP"))  # GeometryObject + GeometryPoints
         total += len(kg.findall("KA"))  # NodeStructureData
         for ki in kg.findall("KI"):
             total += 1  # Inspection
@@ -339,6 +342,8 @@ class M150XmlParser:
         self._node_cls = None  # set during parse() for use in _resolve_object_individual
         self._pbar = None  # set during parse() for use in _warn
         self._run_logger = run_logger
+        self._minted: set = set()  # names minted for one XML record each in this run
+        self.record_counts: dict = {}  # XML tag -> [records in XML, individuals minted]
 
     def _log(self, message: str) -> None:
         """Prints message to stdout and appends it to the run log, if active."""
@@ -419,6 +424,8 @@ class M150XmlParser:
 
         Searches by IRI to avoid duplicates across parse runs.
         """
+        if not _VALID_NAME.fullmatch(entity_name):
+            raise ValueError(f"Not a valid IRI local name: {entity_name!r}; build it with safe_entity_name()")
         existing = self.onto.search_one(iri=self._entity_iri(entity_name))
         if existing is not None:
             return existing
@@ -428,6 +435,47 @@ class M150XmlParser:
         if label:
             individual.label = [label]
         return individual
+
+    def _mint_record(self, tag: str, cls, base_name: str, label: Optional[str] = None):
+        """Creates the individual for one XML record, never reusing one minted for another record.
+
+        The name stays base_name unless an earlier record of this run got it; then _2, _3, ... is
+        appended (with a warning), so records whose key fields coincide are not merged silently.
+        """
+        name, n = base_name, 1
+        while name in self._minted:
+            n += 1
+            name = f"{base_name}_{n}"
+        if n > 1:
+            self._warn(f"  Warning: {tag} record would collide with {base_name}; created {name}")
+            label = f"{label} #{n}" if label else None
+        self._minted.add(name)
+        self.record_counts.setdefault(tag, [0, 0])[1] += 1
+        return self._create_individual(cls, name, label=label)
+
+    def _parse_geometry(self, parent: ET.Element, code: str, component) -> None:
+        """Creates GeometryObject/GeometryPoint individuals for the GO/GP records of an HG or KG."""
+        object_cls = self._get_class("GeometryObject")
+        point_cls = self._get_class("GeometryPoint")
+        has_geom_obj_data_prop = self._get_property("hasGeometryObjectData")
+        has_geom_pt_data_prop = self._get_property("hasGeometryPointData")
+        for go in parent.findall("GO"):
+            go_designation = normalize_text(go.find("GO001")) or code
+            go_name = INDIVIDUAL_PREFIX + safe_entity_name("GeometryObject", code, go_designation)
+            go_individual = self._mint_record("GO", object_cls, go_name, label=f"GeometryObject[{go_designation}]")
+            _tick(self._pbar)
+            if go_individual not in has_geom_obj_data_prop[component]:
+                has_geom_obj_data_prop[component].append(go_individual)
+            self._assign_properties(go_individual, go)
+
+            for gp in go.findall("GP"):
+                gp_designation = normalize_text(gp.find("GP001")) or f"GP_{go_designation}"
+                gp_name = INDIVIDUAL_PREFIX + safe_entity_name("GeometryPoint", code, gp_designation)
+                gp_individual = self._mint_record("GP", point_cls, gp_name, label=f"GeometryPoint[{gp_designation}]")
+                _tick(self._pbar)
+                if gp_individual not in has_geom_pt_data_prop[go_individual]:
+                    has_geom_pt_data_prop[go_individual].append(gp_individual)
+                self._assign_properties(gp_individual, gp)
 
     def _warn(self, message: str) -> None:
         """Prints a warning, routing through the active progress bar's write() to avoid corrupting it."""
@@ -464,11 +512,11 @@ class M150XmlParser:
         if rt_table:
             # Normalize the code: uppercase and strip hyphens to match ontology naming convention
             norm_value = value.upper().replace("-", "")
-            ref_name = f"M150_RT{rt_table}_{norm_value}"
+            ref_name = safe_entity_name(f"M150_RT{rt_table}", norm_value)
             existing = self._search_case_insensitive(ref_name)
             if existing is not None:
                 return existing
-            placeholder_name = f"{INDIVIDUAL_PREFIX}{ref_name}_PLACEHOLDER"
+            placeholder_name = INDIVIDUAL_PREFIX + safe_entity_name(ref_name, "PLACEHOLDER")
             self._warn(f"  Warning: Reference {ref_name} not found; creating placeholder {placeholder_name}")
             ref_cls = self._get_class("Reference")
             return self._create_individual(ref_cls, placeholder_name, label=value)
@@ -561,15 +609,11 @@ class M150XmlParser:
         node_cls = self._get_class("Node")
         inspection_cls = self._get_class("InspectionReport")
         condition_cls = self._get_class("ConditionReport")
-        object_cls = self._get_class("GeometryObject")
-        point_cls = self._get_class("GeometryPoint")
         reference_cls = self._get_class("Reference")
         self._node_cls = node_cls
 
         inspects_prop = self._get_property("inspects")
         is_child_of_prop = self._get_property("isChildOf")
-        has_geom_obj_data_prop = self._get_property("hasGeometryObjectData")
-        has_geom_pt_data_prop = self._get_property("hasGeometryPointData")
         has_node_struct_data_prop = self._get_property("hasNodeStructureData")
         has_measurement_data_prop = self._get_property("hasMeasurementData")
 
@@ -589,40 +633,18 @@ class M150XmlParser:
                     continue
 
                 pipe_name = INDIVIDUAL_PREFIX + safe_entity_name("PipeSection", hg_code)
-                pipe_individual = self._create_individual(pipe_cls, pipe_name, label=f"PipeSection[{hg_code}]")
+                pipe_individual = self._mint_record("HG", pipe_cls, pipe_name, label=f"PipeSection[{hg_code}]")
                 _tick(self._pbar)
 
                 self._assign_properties(pipe_individual, hg)
 
-                # GO: Geometry Objects
-                for go in hg.findall("GO"):
-                    go_designation = normalize_text(go.find("GO001")) or hg_code
-                    go_name = INDIVIDUAL_PREFIX + safe_entity_name("GeometryObject", hg_code, go_designation)
-                    go_individual = self._create_individual(
-                        object_cls, go_name, label=f"GeometryObject[{go_designation}]"
-                    )
-                    _tick(self._pbar)
-                    if go_individual not in has_geom_obj_data_prop[pipe_individual]:
-                        has_geom_obj_data_prop[pipe_individual].append(go_individual)
-                    self._assign_properties(go_individual, go)
-
-                    # GP: Geometry Points
-                    for gp in go.findall("GP"):
-                        gp_designation = normalize_text(gp.find("GP001")) or f"GP_{go_designation}"
-                        gp_name = INDIVIDUAL_PREFIX + safe_entity_name("GeometryPoint", hg_code, gp_designation)
-                        gp_individual = self._create_individual(
-                            point_cls, gp_name, label=f"GeometryPoint[{gp_designation}]"
-                        )
-                        _tick(self._pbar)
-                        if gp_individual not in has_geom_pt_data_prop[go_individual]:
-                            has_geom_pt_data_prop[go_individual].append(gp_individual)
-                        self._assign_properties(gp_individual, gp)
+                self._parse_geometry(hg, hg_code, pipe_individual)
 
                 # HI: Pipe Inspections
                 for hi in hg.findall("HI"):
                     inspection_name = self._inspection_name(hg_code, hi)
                     inspection_label = self._inspection_label(hg_code, hi)
-                    inspection_individual = self._create_individual(inspection_cls, inspection_name, label=inspection_label)
+                    inspection_individual = self._mint_record("HI", inspection_cls, inspection_name, label=inspection_label)
                     _tick(self._pbar)
 
                     if pipe_individual not in inspects_prop[inspection_individual]:
@@ -638,8 +660,8 @@ class M150XmlParser:
 
                     # HM: Measurement Data
                     for hm_idx, hm in enumerate(hi.findall("HM")):
-                        hm_name = INDIVIDUAL_PREFIX + safe_entity_name("MeasurementData", inspection_name, str(hm_idx))
-                        hm_individual = self._create_individual(owl.Thing, hm_name)
+                        hm_name = INDIVIDUAL_PREFIX + safe_entity_name("MeasurementData", inspection_individual.name, str(hm_idx))
+                        hm_individual = self._mint_record("HM", owl.Thing, hm_name)
                         _tick(self._pbar)
                         if hm_individual not in has_measurement_data_prop[inspection_individual]:
                             has_measurement_data_prop[inspection_individual].append(hm_individual)
@@ -647,14 +669,12 @@ class M150XmlParser:
 
                     # HZ: Pipe Condition Findings
                     for hz in hi.findall("HZ"):
-                        hz_station = normalize_text(hz.find("HZ001"))
-                        hz_code = normalize_text(hz.find("HZ002"))
-                        if not hz_station or not hz_code:
-                            continue
+                        hz_station = normalize_text(hz.find("HZ001")) or "NoStation"
+                        hz_code = normalize_text(hz.find("HZ002")) or "NoCode"
 
                         condition_name = INDIVIDUAL_PREFIX + safe_entity_name("Condition", hg_code, hz_station, hz_code)
-                        condition_individual = self._create_individual(
-                            condition_cls, condition_name,
+                        condition_individual = self._mint_record(
+                            "HZ", condition_cls, condition_name,
                             label=f"Condition[{hg_code}]_[{hz_station}]_[{hz_code}]"
                         )
                         _tick(self._pbar)
@@ -670,15 +690,17 @@ class M150XmlParser:
                     continue
 
                 node_name = INDIVIDUAL_PREFIX + safe_entity_name("Node", kg_code)
-                node_individual = self._create_individual(node_cls, node_name, label=f"Node[{kg_code}]")
+                node_individual = self._mint_record("KG", node_cls, node_name, label=f"Node[{kg_code}]")
                 _tick(self._pbar)
 
                 self._assign_properties(node_individual, kg)
 
+                self._parse_geometry(kg, kg_code, node_individual)
+
                 # KA: Node Structure Component Records
                 for ka_idx, ka in enumerate(kg.findall("KA")):
                     ka_name = INDIVIDUAL_PREFIX + safe_entity_name("NodeStructureData", kg_code, str(ka_idx))
-                    ka_individual = self._create_individual(owl.Thing, ka_name)
+                    ka_individual = self._mint_record("KA", owl.Thing, ka_name)
                     _tick(self._pbar)
                     if ka_individual not in has_node_struct_data_prop[node_individual]:
                         has_node_struct_data_prop[node_individual].append(ka_individual)
@@ -688,7 +710,7 @@ class M150XmlParser:
                 for ki in kg.findall("KI"):
                     inspection_name = self._inspection_name(kg_code, ki)
                     inspection_label = self._inspection_label(kg_code, ki)
-                    inspection_individual = self._create_individual(inspection_cls, inspection_name, label=inspection_label)
+                    inspection_individual = self._mint_record("KI", inspection_cls, inspection_name, label=inspection_label)
                     _tick(self._pbar)
 
                     if node_individual not in inspects_prop[inspection_individual]:
@@ -704,14 +726,12 @@ class M150XmlParser:
 
                     # KZ: Node Condition Findings
                     for kz in ki.findall("KZ"):
-                        kz_station = normalize_text(kz.find("KZ001"))
-                        kz_code = normalize_text(kz.find("KZ002"))
-                        if not kz_station or not kz_code:
-                            continue
+                        kz_station = normalize_text(kz.find("KZ001")) or "NoStation"
+                        kz_code = normalize_text(kz.find("KZ002")) or "NoCode"
 
                         condition_name = INDIVIDUAL_PREFIX + safe_entity_name("Condition", kg_code, kz_station, kz_code)
-                        condition_individual = self._create_individual(
-                            condition_cls, condition_name,
+                        condition_individual = self._mint_record(
+                            "KZ", condition_cls, condition_name,
                             label=f"Condition[{kg_code}]_[{kz_station}]_[{kz_code}]"
                         )
                         _tick(self._pbar)
@@ -726,7 +746,7 @@ class M150XmlParser:
                 fd001 = normalize_text(fd_elem.find("FD001"))
                 fd002 = normalize_text(fd_elem.find("FD002"))
                 fd_name = INDIVIDUAL_PREFIX + safe_entity_name("FormatData", fd001, fd002)
-                fd_individual = self._create_individual(owl.Thing, fd_name)
+                fd_individual = self._mint_record("FD", owl.Thing, fd_name)
                 _tick(self._pbar)
                 self._assign_properties(fd_individual, fd_elem)
 
@@ -768,6 +788,13 @@ class M150XmlParser:
                 self._run_logger.write(str(self._pbar))
             self._pbar.close()
             self._pbar = None
+
+        for tag in ("HG", "GO", "GP", "HI", "HM", "HZ", "KG", "KA", "KI", "KZ", "FD"):
+            n_xml = sum(1 for _ in root.iter(tag))
+            counts = self.record_counts.setdefault(tag, [0, 0])
+            counts[0] = n_xml
+            if counts[1] != n_xml:
+                self._warn(f"WARNING: {n_xml} {tag} records in the XML, but {counts[1]} individuals created")
 
     def _inspection_name(self, component_code: str, inspection_elem: ET.Element) -> str:
         """Generates a unique IRI-safe name for an inspection individual based on component ID and date."""
