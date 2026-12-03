@@ -6,6 +6,13 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ## [Unreleased]
 
+## [0.9.1] — 2026-12-03
+
+Patch release: removes leftover example individuals. No change to classes, properties or reference-table individuals.
+
+### Removed
+- The five example individuals `Manhole001`, `Manhole002`, `Manhole003`, `PipeSection001` and `PipeSection002` (Protégé test data from May 2026, linked via `flowsTo`; used nowhere in the repository). The other individuals (`M150_RT*` reference-table entries, `Role`, `Orientation` and `FlowingDirection` values) stay.
+
 ## [0.9.0] — 2026-12-03
 
 Persistent IRI: the ontology moves from GitHub Pages to a w3id.org IRI. The motivation is the FAIR check with FOOPS!, which flagged the missing persistent IRI (PURL1), a version IRI that did not resolve (VER2), the assessed URL differing from the ontology IRI (URI2) and the ontology not being listed in LOV. The documentation and serializations stay on GitHub Pages; https://w3id.org/m150-onto redirects to them (content negotiation), and https://w3id.org/m150-onto/<version> redirects to the files of the release tag.
