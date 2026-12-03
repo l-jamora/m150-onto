@@ -4,6 +4,12 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ---
 
+## [Unreleased]
+
+### Fixed
+
+- The logo on the WIDOCO page (`docs/index.html`) is shown at a readable size (160 px wide instead of WIDOCO's malformed `width="50/"`).
+
 ## [0.8.0] — 2026-12-02
 
 Ontology tightening: separate record links from grouping properties, domains and ranges on all properties, disjointness, unique names and characteristics. Several changes alter inferences, so treat this as a breaking change for anyone who queries or reasons over M150-Onto data.
