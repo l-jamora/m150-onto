@@ -1643,13 +1643,13 @@
     "@value" : "M150-Onto"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://l-jamora.github.io/m150-onto/0.8.0"
-  } ],
-  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
     "@id" : "https://w3id.org/m150-onto/0.9.0"
   } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "https://w3id.org/m150-onto/0.9.1"
+  } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.9.0"
+    "@value" : "0.9.1"
   } ],
   "http://xmlns.com/foaf/0.1/logo" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto/logo.png"
@@ -7662,42 +7662,6 @@
     "@value" : "Temperature"
   } ]
 }, {
-  "@id" : "https://w3id.org/m150-onto#Manhole001",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/m150-onto#Node"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "manhole 001"
-  } ],
-  "https://w3id.org/m150-onto#flowsTo" : [ {
-    "@id" : "https://w3id.org/m150-onto#PipeSection001"
-  } ]
-}, {
-  "@id" : "https://w3id.org/m150-onto#Manhole002",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/m150-onto#Node"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "manhole 002"
-  } ],
-  "https://w3id.org/m150-onto#flowsTo" : [ {
-    "@id" : "https://w3id.org/m150-onto#PipeSection002"
-  } ]
-}, {
-  "@id" : "https://w3id.org/m150-onto#Manhole003",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/m150-onto#Node"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "manhole 003"
-  } ]
-}, {
   "@id" : "https://w3id.org/m150-onto#Material",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -8067,41 +8031,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/m150-onto#Component"
-  } ]
-}, {
-  "@id" : "https://w3id.org/m150-onto#PipeSection001",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/m150-onto#PipeSection"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "pipe section 001"
-  } ],
-  "https://w3id.org/m150-onto#flowsTo" : [ {
-    "@id" : "https://w3id.org/m150-onto#Manhole002"
-  } ],
-  "https://w3id.org/m150-onto#hasMaterial" : [ {
-    "@id" : "https://w3id.org/m150-onto#M150_RT105_B"
-  } ],
-  "https://w3id.org/m150-onto#hasSewerType" : [ {
-    "@id" : "https://w3id.org/m150-onto#M150_RT103_K"
-  } ],
-  "https://w3id.org/m150-onto#hasWaterProtectionZone" : [ {
-    "@id" : "https://w3id.org/m150-onto#M150_RT111_III"
-  } ]
-}, {
-  "@id" : "https://w3id.org/m150-onto#PipeSection002",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/m150-onto#PipeSection"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "pipe section 002"
-  } ],
-  "https://w3id.org/m150-onto#flowsTo" : [ {
-    "@id" : "https://w3id.org/m150-onto#Manhole003"
   } ]
 }, {
   "@id" : "https://w3id.org/m150-onto#PipeSectionInspectionReferencePoint",

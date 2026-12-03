@@ -1,5 +1,5 @@
 <https://w3id.org/m150-onto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/m150-onto/0.9.0> .
+<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/m150-onto/0.9.1> .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/abstract> "Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.\n\nTo address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures." .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/bibliographicCitation> "Jamora, L. (2026). M150-Onto. Zenodo. https://doi.org/10.5281/zenodo.24711762" .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/contributor> "Raquel Valles (https://orcid.org/0009-0009-1744-1658)" .
@@ -17,8 +17,8 @@
 <https://w3id.org/m150-onto> <http://purl.org/vocab/vann/preferredNamespacePrefix> "m150onto" .
 <https://w3id.org/m150-onto> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/m150-onto#"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
 <https://w3id.org/m150-onto> <http://www.w3.org/2000/01/rdf-schema#label> "M150-Onto"@en .
-<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#priorVersion> <https://l-jamora.github.io/m150-onto/0.8.0> .
-<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionInfo> "0.9.0" .
+<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#priorVersion> <https://w3id.org/m150-onto/0.9.0> .
+<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionInfo> "0.9.1" .
 <https://w3id.org/m150-onto> <http://xmlns.com/foaf/0.1/logo> <https://l-jamora.github.io/m150-onto/logo.png> .
 # 
 # 
@@ -5288,38 +5288,6 @@
 <https://w3id.org/m150-onto#M150_RT401_T> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "DWA-M 150 Reference Table 401" .
 <https://w3id.org/m150-onto#M150_RT401_T> <http://www.w3.org/2000/01/rdf-schema#label> "Temperatur"@de .
 <https://w3id.org/m150-onto#M150_RT401_T> <http://www.w3.org/2000/01/rdf-schema#label> "Temperature"@en .
-# 
-# https://w3id.org/m150-onto#Manhole001
-<https://w3id.org/m150-onto#Manhole001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://w3id.org/m150-onto#Manhole001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/m150-onto#Node> .
-<https://w3id.org/m150-onto#Manhole001> <https://w3id.org/m150-onto#flowsTo> <https://w3id.org/m150-onto#PipeSection001> .
-<https://w3id.org/m150-onto#Manhole001> <http://www.w3.org/2000/01/rdf-schema#label> "manhole 001"@en .
-# 
-# https://w3id.org/m150-onto#Manhole002
-<https://w3id.org/m150-onto#Manhole002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://w3id.org/m150-onto#Manhole002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/m150-onto#Node> .
-<https://w3id.org/m150-onto#Manhole002> <https://w3id.org/m150-onto#flowsTo> <https://w3id.org/m150-onto#PipeSection002> .
-<https://w3id.org/m150-onto#Manhole002> <http://www.w3.org/2000/01/rdf-schema#label> "manhole 002"@en .
-# 
-# https://w3id.org/m150-onto#Manhole003
-<https://w3id.org/m150-onto#Manhole003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://w3id.org/m150-onto#Manhole003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/m150-onto#Node> .
-<https://w3id.org/m150-onto#Manhole003> <http://www.w3.org/2000/01/rdf-schema#label> "manhole 003"@en .
-# 
-# https://w3id.org/m150-onto#PipeSection001
-<https://w3id.org/m150-onto#PipeSection001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://w3id.org/m150-onto#PipeSection001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/m150-onto#PipeSection> .
-<https://w3id.org/m150-onto#PipeSection001> <https://w3id.org/m150-onto#flowsTo> <https://w3id.org/m150-onto#Manhole002> .
-<https://w3id.org/m150-onto#PipeSection001> <https://w3id.org/m150-onto#hasMaterial> <https://w3id.org/m150-onto#M150_RT105_B> .
-<https://w3id.org/m150-onto#PipeSection001> <https://w3id.org/m150-onto#hasSewerType> <https://w3id.org/m150-onto#M150_RT103_K> .
-<https://w3id.org/m150-onto#PipeSection001> <https://w3id.org/m150-onto#hasWaterProtectionZone> <https://w3id.org/m150-onto#M150_RT111_III> .
-<https://w3id.org/m150-onto#PipeSection001> <http://www.w3.org/2000/01/rdf-schema#label> "pipe section 001"@en .
-# 
-# https://w3id.org/m150-onto#PipeSection002
-<https://w3id.org/m150-onto#PipeSection002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://w3id.org/m150-onto#PipeSection002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/m150-onto#PipeSection> .
-<https://w3id.org/m150-onto#PipeSection002> <https://w3id.org/m150-onto#flowsTo> <https://w3id.org/m150-onto#Manhole003> .
-<https://w3id.org/m150-onto#PipeSection002> <http://www.w3.org/2000/01/rdf-schema#label> "pipe section 002"@en .
 # 
 # https://w3id.org/m150-onto#Reporter
 <https://w3id.org/m150-onto#Reporter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
