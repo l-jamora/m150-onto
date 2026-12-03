@@ -26,7 +26,7 @@ from pathlib import Path
 from rdflib import OWL, RDF, RDFS, Graph, URIRef, XSD
 from rdflib.namespace import SKOS
 
-NS = "https://l-jamora.github.io/m150-onto#"
+NS = "https://w3id.org/m150-onto#"
 SCRIPT_DIR = Path(__file__).parent
 DEFAULT_ONTOLOGY = SCRIPT_DIR.parent / "m150-onto.rdf"
 MAPPING_CSV = SCRIPT_DIR.parent / "ontoparser" / "mapping_DWA-to-m150onto.csv"

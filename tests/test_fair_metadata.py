@@ -5,8 +5,8 @@ from rdflib import OWL, RDF, RDFS, Graph, Literal, URIRef
 from rdflib.namespace import DCTERMS, SKOS, VANN
 
 REPO_ROOT = Path(__file__).parent.parent
-NS = "https://l-jamora.github.io/m150-onto#"
-ONTOLOGY = URIRef("https://l-jamora.github.io/m150-onto")
+NS = "https://w3id.org/m150-onto#"
+ONTOLOGY = URIRef("https://w3id.org/m150-onto")
 BIBO = "http://purl.org/ontology/bibo/"
 
 

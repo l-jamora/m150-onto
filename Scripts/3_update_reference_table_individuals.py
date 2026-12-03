@@ -22,7 +22,7 @@ from pathlib import Path
 
 # Define XML namespaces
 NAMESPACES = {
-    '': 'https://l-jamora.github.io/m150-onto/',
+    '': 'https://w3id.org/m150-onto/',
     'rdf': 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
     'rdfs': 'http://www.w3.org/2000/01/rdf-schema#',
     'owl': 'http://www.w3.org/2002/07/owl#',
@@ -91,7 +91,7 @@ def update_individual(elem, new_name, rt_number, rdf_type, german_label, english
     """Update an individual element with new data."""
     
     # Update the rdf:about attribute and comment
-    base_uri = "https://l-jamora.github.io/m150-onto/"
+    base_uri = "https://w3id.org/m150-onto/"
     new_uri = f"{base_uri}{new_name}"
     elem.set(f'{{{namespace["rdf"]}}}about', new_uri)
     

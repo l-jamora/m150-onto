@@ -31,7 +31,7 @@ Key design decisions are documented in [docs/ontology-structure-changes.md](docs
 - `Reference` subclasses (Material, SewerType, etc.) are **individuals**, not classes, to prevent reasoners from inferring that a pipe section *is* a material.
 - `SpatialEntity` subclasses (`Street`, `District`, `TreatmentPlant`) and `InformationEntity` subclasses (`StreetCode`, `DistrictCode`, `MunicipalityCode`, `AreaCode`, `CatchmentAreaCode`) are also individuals, created dynamically when parsing location/code data from XML.
 - `Directionality` individuals (`InFlowingDirection`, `AgainstFlowingDirection`) are pre-defined named individuals used to encode direction codes in sewer connectivity data.
-- Inspection data is modelled with `InspectionReport` and `ConditionReport` (a `ConditionReport` is a child of an `InspectionReport`). All IRIs are hash-based (`https://l-jamora.github.io/m150-onto#`).
+- Inspection data is modelled with `InspectionReport` and `ConditionReport` (a `ConditionReport` is a child of an `InspectionReport`). All IRIs are hash-based (`https://w3id.org/m150-onto#`, a persistent w3id.org IRI).
 - Most `hasX` object properties are declared `owl:FunctionalProperty`, `owl:AsymmetricProperty`, and `owl:IrreflexiveProperty`, reflecting their one-to-one, directed, non-self-referential nature. Some exceptions are made for object properties such as super-object properties `hasBasicData`.
 - Network topology properties (`flowsTo`, `flowsFrom`, `connectedWith`) and inspection linkage properties (`inspects`, `inspectedIn`, `isChildOf`, `isParentOf`, `renders`, `renderedBy`) are intentionally exempt from the functional constraint.
 

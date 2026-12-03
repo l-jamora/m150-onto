@@ -12,7 +12,7 @@ import rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 
 PREFIX = "m150"
-NAMESPACE = "https://l-jamora.github.io/m150-onto#"
+NAMESPACE = "https://w3id.org/m150-onto#"
 INDIVIDUAL_PREFIX = "PARSED_"  # mirrors ontoparser.parser.INDIVIDUAL_PREFIX
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent

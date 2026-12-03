@@ -16,7 +16,7 @@ from rdflib.namespace import RDF
 
 REPO_ROOT = Path(__file__).parent.parent
 FIXTURE = REPO_ROOT / "tests" / "fixtures" / "record_collisions.xml"
-NS = "https://l-jamora.github.io/m150-onto#"
+NS = "https://w3id.org/m150-onto#"
 
 # XML record tag -> class of the individual minted for it
 TAG_CLASS = {

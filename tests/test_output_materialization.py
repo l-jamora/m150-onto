@@ -37,12 +37,12 @@ def test_output_imports_base_ontology_and_skips_tbox_duplication(parser_output):
     out_graph = rdflib.Graph()
     out_graph.parse(str(output_path), format="xml")
 
-    base_onto_iri = rdflib.URIRef("https://l-jamora.github.io/m150-onto")
+    base_onto_iri = rdflib.URIRef("https://w3id.org/m150-onto")
     output_onto_iri = rdflib.URIRef(OUTPUT_ONTOLOGY_IRI)
 
     assert (output_onto_iri, OWL.imports, base_onto_iri) in out_graph
 
-    pipe_section_cls = rdflib.URIRef("https://l-jamora.github.io/m150-onto#PipeSection")
+    pipe_section_cls = rdflib.URIRef("https://w3id.org/m150-onto#PipeSection")
     assert (pipe_section_cls, RDF.type, OWL.Class) not in out_graph, (
         "base ontology's PipeSection class must not be redeclared in the output"
     )

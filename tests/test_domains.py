@@ -9,7 +9,7 @@ from rdflib import Graph, RDFS, URIRef
 REPO_ROOT = Path(__file__).parent.parent
 CSV_PATH = REPO_ROOT / "ontoparser" / "mapping_DWA-to-m150onto.csv"
 RDF_PATH = REPO_ROOT / "m150-onto.rdf"
-NS = "https://l-jamora.github.io/m150-onto#"
+NS = "https://w3id.org/m150-onto#"
 
 RECORD_CLASS = {
     "HG": "PipeSection", "KG": "Node", "GO": "GeometryObject", "GP": "GeometryPoint",

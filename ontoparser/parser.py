@@ -35,7 +35,7 @@ CSV_MAPPING_PATH = Path(__file__).resolve().parent / "mapping_DWA-to-m150onto.cs
 # Identity of the derived output ontology. Individuals keep the base ontology's own
 # namespace (self.onto.base_iri) unchanged -- this IRI only labels the output file
 # itself as a distinct artifact that imports the base ontology rather than duplicating it.
-OUTPUT_ONTOLOGY_IRI = "https://l-jamora.github.io/m150-onto-parsed"
+OUTPUT_ONTOLOGY_IRI = "https://w3id.org/m150-onto/parsed"
 
 # HI104/HI105/KI104/KI105 are combined into one hasInspectionDateTime assignment; exclude from generic mapping
 _DATETIME_CODES = frozenset({"HI104", "HI105", "KI104", "KI105"})

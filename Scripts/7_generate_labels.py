@@ -22,7 +22,7 @@ from pathlib import Path
 
 from rdflib import OWL, RDF, RDFS, Graph
 
-NS = "https://l-jamora.github.io/m150-onto#"
+NS = "https://w3id.org/m150-onto#"
 DEFAULT_ONTOLOGY = Path(__file__).parent.parent / "m150-onto.rdf"
 KINDS = {
     OWL.Class: "class",

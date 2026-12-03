@@ -24,7 +24,7 @@ ONTOLOGY_PATH = REPO_ROOT / "m150-onto.rdf"
 INSTANCE_DATA_PATH = REPO_ROOT / "m150-onto-parsed-DWA.rdf"
 DEFAULT_STORE_PATH = Path(__file__).resolve().parent / "store"
 
-BASE_IRI = "https://l-jamora.github.io/m150-onto"
+BASE_IRI = "https://w3id.org/m150-onto"
 M150 = rdflib.Namespace(BASE_IRI + "#")
 
 # hasPipeSectionBottomNodeDesignation is declared owl:inverseOf

@@ -92,7 +92,7 @@ verbose = True
 > Who inspected pipe section 1204015?
 
 [SPARQL]
-PREFIX m150: <https://l-jamora.github.io/m150-onto#>
+PREFIX m150: <https://w3id.org/m150-onto#>
 SELECT ?inspection ?person WHERE {
   ?inspection m150:inspects m150:PARSED_PipeSection_1204015 .
   ?inspection m150:hasInspector ?person .

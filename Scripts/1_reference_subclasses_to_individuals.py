@@ -85,7 +85,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--reference-iri",
-        default="https://l-jamora.github.io/m150-onto/Reference",
+        default="https://w3id.org/m150-onto/Reference",
         help="IRI of the Reference class in the ontology",
     )
     parser.add_argument(
