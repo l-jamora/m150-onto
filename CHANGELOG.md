@@ -25,7 +25,7 @@ The ontology has no other changes: the axioms are the same as in 0.8.0 apart fro
 
 ### Fixed
 
-- The logo on the WIDOCO page (`docs/index.html`) is shown at a readable size (160 px wide instead of WIDOCO's malformed `width="50/"`).
+- The logo on the WIDOCO page (`docs/index.html`) is shown at a readable size (160 px high instead of WIDOCO's malformed `width="50/"`).
 
 ## [0.8.0] — 2026-12-02
 
