@@ -6,6 +6,23 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ## [Unreleased]
 
+## [0.9.0] — 2026-12-03
+
+Persistent IRI: the ontology moves from GitHub Pages to a w3id.org IRI. The motivation is the FAIR check with FOOPS!, which flagged the missing persistent IRI (PURL1), a version IRI that did not resolve (VER2), the assessed URL differing from the ontology IRI (URI2) and the ontology not being listed in LOV. The documentation and serializations stay on GitHub Pages; https://w3id.org/m150-onto redirects to them (content negotiation), and https://w3id.org/m150-onto/<version> redirects to the files of the release tag.
+
+**Breaking: ontology IRI and namespace moved to https://w3id.org/m150-onto.** Every class, property and individual IRI changed from `https://l-jamora.github.io/m150-onto#X` to `https://w3id.org/m150-onto#X`. Downstream users must:
+- change the prefix/namespace in queries, SHACL shapes and code to `https://w3id.org/m150-onto#`;
+- change `owl:imports` to `https://w3id.org/m150-onto` (and the entry in `catalog-v001.xml`, which maps the new IRI to the local `m150-onto.rdf`);
+- regenerate parsed data with the OntoParser, since existing `m150-onto-parsed.rdf` files use the old namespace.
+
+The ontology has no other changes: the axioms are the same as in 0.8.0 apart from the IRIs.
+
+### Changed
+- `owl:Ontology` IRI, `xml:base`, default namespace and `vann:preferredNamespaceUri` are `https://w3id.org/m150-onto(#)`; `owl:versionIRI` is `https://w3id.org/m150-onto/0.9.0`; `owl:priorVersion` points to the old `https://l-jamora.github.io/m150-onto/0.8.0` for continuity.
+- OntoParser output imports `https://w3id.org/m150-onto`; the parsed ontology is named `https://w3id.org/m150-onto/parsed`.
+- Scripts, tests, chatbot and README use the new namespace.
+- WIDOCO documentation in `docs/` rebuilt for 0.9.0 (with a newer WIDOCO release than 0.8.0).
+
 ### Fixed
 
 - The logo on the WIDOCO page (`docs/index.html`) is shown at a readable size (160 px wide instead of WIDOCO's malformed `width="50/"`).
