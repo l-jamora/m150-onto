@@ -11,7 +11,8 @@
      xmlns:bibo="http://purl.org/ontology/bibo/"
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:vann="http://purl.org/vocab/vann/"
-     xmlns:foaf="http://xmlns.com/foaf/0.1/">
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:geo="http://www.opengis.net/ont/geosparql#">
     <owl:Ontology rdf:about="https://w3id.org/m150-onto">
         <term:abstract>Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.
 
@@ -709,6 +710,12 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     
 
 
+    <!-- http://www.opengis.net/ont/geosparql#hasGeometry -->
+
+    <owl:ObjectProperty rdf:about="http://www.opengis.net/ont/geosparql#hasGeometry"/>
+    
+
+
     <!-- https://w3id.org/m150-onto#connectedWith -->
 
     <owl:ObjectProperty rdf:about="https://w3id.org/m150-onto#connectedWith">
@@ -1031,12 +1038,13 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <!-- https://w3id.org/m150-onto#hasGeometryObject -->
 
     <owl:ObjectProperty rdf:about="https://w3id.org/m150-onto#hasGeometryObject">
+        <rdfs:subPropertyOf rdf:resource="http://www.opengis.net/ont/geosparql#hasGeometry"/>
         <rdfs:subPropertyOf rdf:resource="https://w3id.org/m150-onto#renderedBy"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/m150-onto#Component"/>
         <rdfs:range rdf:resource="https://w3id.org/m150-onto#GeometryObject"/>
-        <rdfs:comment xml:lang="en">Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive. Aligned with geo:hasGeometry of GeoSPARQL 1.1.</rdfs:comment>
         <rdfs:label xml:lang="de">hatGeometrieobjekt</rdfs:label>
         <rdfs:label xml:lang="en">has geometry object</rdfs:label>
     </owl:ObjectProperty>
@@ -3532,10 +3540,41 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     
 
 
+    <!-- http://xmlns.com/foaf/0.1/Agent -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Agent"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Organization -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    
+
+
+    <!-- http://www.opengis.net/ont/geosparql#Feature -->
+
+    <owl:Class rdf:about="http://www.opengis.net/ont/geosparql#Feature"/>
+    
+
+
+    <!-- http://www.opengis.net/ont/geosparql#Geometry -->
+
+    <owl:Class rdf:about="http://www.opengis.net/ont/geosparql#Geometry"/>
+    
+
+
     <!-- https://w3id.org/m150-onto#Agent -->
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Agent">
-        <rdfs:comment xml:lang="en">An actor named in the inspection data: either a person or an organization. Its function is given with hasRole.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+        <rdfs:comment xml:lang="en">An actor named in the inspection data: either a person or an organization. Its function is given with hasRole. Aligned with foaf:Agent.</rdfs:comment>
         <rdfs:label xml:lang="de">Akteur</rdfs:label>
         <rdfs:label xml:lang="en">Agent</rdfs:label>
     </owl:Class>
@@ -3688,7 +3727,8 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     <!-- https://w3id.org/m150-onto#Component -->
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Component">
-        <rdfs:comment xml:lang="en">A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:comment xml:lang="en">A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects. Aligned with geo:Feature of GeoSPARQL 1.1: a component is a feature whose geometry is given by geometry objects.</rdfs:comment>
         <rdfs:label xml:lang="de">Komponente</rdfs:label>
         <rdfs:label xml:lang="en">Component</rdfs:label>
     </owl:Class>
@@ -3888,8 +3928,9 @@ Individuals for geometric points are labelled with the template:
     <!-- https://w3id.org/m150-onto#GeometryObject -->
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#GeometryObject">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Geometry"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/m150-onto#Geometry"/>
-        <rdfs:comment xml:lang="en">A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape. Aligned with geo:Geometry of GeoSPARQL 1.1 (GO003: point, line, polygon, circular arc or area). The coordinates are kept as geometry points (GP), not as a WKT or GML literal (geo:asWKT), so GeoSPARQL spatial functions do not apply to them directly.</rdfs:comment>
         <rdfs:isDefinedBy>DWA-M 150</rdfs:isDefinedBy>
         <rdfs:label xml:lang="de">Geometrieobjekt</rdfs:label>
         <rdfs:label xml:lang="en">Geometry object</rdfs:label>
@@ -4173,8 +4214,9 @@ Individuals for geometric points are labelled with the template:
     <!-- https://w3id.org/m150-onto#Organization -->
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Organization">
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/m150-onto#Agent"/>
-        <rdfs:comment xml:lang="en">An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole.</rdfs:comment>
+        <rdfs:comment xml:lang="en">An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole. Aligned with foaf:Organization.</rdfs:comment>
         <rdfs:label xml:lang="de">Organisation</rdfs:label>
         <rdfs:label xml:lang="en">Organization</rdfs:label>
     </owl:Class>
@@ -4208,8 +4250,9 @@ Individuals for geometric points are labelled with the template:
     <!-- https://w3id.org/m150-onto#Person -->
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Person">
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/m150-onto#Agent"/>
-        <rdfs:comment xml:lang="en">A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole. Aligned with foaf:Person.</rdfs:comment>
         <rdfs:label xml:lang="de">Person</rdfs:label>
         <rdfs:label xml:lang="en">Person</rdfs:label>
     </owl:Class>

@@ -6,6 +6,9 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ## [Unreleased]
 
+### Added
+- Alignments with established vocabularies (declared, not imported, so no external axioms enter the ontology or its importers): `Agent`, `Person` and `Organization` are subclasses of `foaf:Agent`, `foaf:Person` and `foaf:Organization`; `Component` is a subclass of `geo:Feature`, `GeometryObject` of `geo:Geometry` and `hasGeometryObject` a sub-property of `geo:hasGeometry` (GeoSPARQL 1.1). The coordinates stay as geometry points (GP), not as `geo:asWKT` literals. Motivation: FOOPS! check VOC2 (reuse of external vocabularies), which annotation properties such as `dcterms:` do not satisfy.
+
 ## [0.9.1] — 2026-12-03
 
 Patch release: removes leftover example individuals. No change to classes, properties or reference-table individuals.
