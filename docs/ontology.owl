@@ -12,7 +12,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/m150-onto">
-        <owl:versionIRI rdf:resource="https://w3id.org/m150-onto/0.9.1"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/m150-onto/0.10.0"/>
         <terms:abstract>Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.
 
 To address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures.</terms:abstract>
@@ -23,7 +23,7 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <terms:description xml:lang="en">An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology.</terms:description>
         <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-08-08</terms:issued>
         <terms:license>https://creativecommons.org/licenses/by/4.0/</terms:license>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-05</terms:modified>
         <terms:publisher xml:lang="en">Institute of Construction Management, Digital Engineering and Robotics in Construction (ICoM), RWTH Aachen University</terms:publisher>
         <terms:source>DWA-M 150 (April 2010, corrected version November 2018): Datenaustauschformat für die Zustandserfassung von Entwässerungssystemen. DWA Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall e. V.</terms:source>
         <terms:title>M150-Onto</terms:title>
@@ -32,8 +32,8 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
         <vann:preferredNamespacePrefix>m150onto</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://w3id.org/m150-onto#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="en">M150-Onto</rdfs:label>
-        <owl:priorVersion rdf:resource="https://w3id.org/m150-onto/0.9.0"/>
-        <owl:versionInfo>0.9.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://w3id.org/m150-onto/0.9.1"/>
+        <owl:versionInfo>0.10.0</owl:versionInfo>
         <foaf:logo rdf:resource="https://l-jamora.github.io/m150-onto/logo.png"/>
     </owl:Ontology>
     
@@ -797,6 +797,13 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     
 
 
+    <!-- http://www.opengis.net/ont/geosparql#hasGeometry -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.opengis.net/ont/geosparql#hasGeometry"/>
+    
+
+
     <!-- https://w3id.org/m150-onto#connectedWith -->
 
 
@@ -1143,12 +1150,13 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/m150-onto#hasGeometryObject">
+        <rdfs:subPropertyOf rdf:resource="http://www.opengis.net/ont/geosparql#hasGeometry"/>
         <rdfs:subPropertyOf rdf:resource="https://w3id.org/m150-onto#renderedBy"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
         <rdfs:domain rdf:resource="https://w3id.org/m150-onto#Component"/>
         <rdfs:range rdf:resource="https://w3id.org/m150-onto#GeometryObject"/>
-        <rdfs:comment xml:lang="en">Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive. Aligned with geo:hasGeometry of GeoSPARQL 1.1.</rdfs:comment>
         <rdfs:label xml:lang="en">has geometry object</rdfs:label>
         <rdfs:label xml:lang="de">hatGeometrieobjekt</rdfs:label>
     </owl:ObjectProperty>
@@ -3837,11 +3845,47 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
     
 
 
+    <!-- http://www.opengis.net/ont/geosparql#Feature -->
+
+
+    <owl:Class rdf:about="http://www.opengis.net/ont/geosparql#Feature"/>
+    
+
+
+    <!-- http://www.opengis.net/ont/geosparql#Geometry -->
+
+
+    <owl:Class rdf:about="http://www.opengis.net/ont/geosparql#Geometry"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Agent -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Agent"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Organization -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    
+
+
     <!-- https://w3id.org/m150-onto#Agent -->
 
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Agent">
-        <rdfs:comment xml:lang="en">An actor named in the inspection data: either a person or an organization. Its function is given with hasRole.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+        <rdfs:comment xml:lang="en">An actor named in the inspection data: either a person or an organization. Its function is given with hasRole. Aligned with foaf:Agent.</rdfs:comment>
         <rdfs:label xml:lang="en">Agent</rdfs:label>
         <rdfs:label xml:lang="de">Akteur</rdfs:label>
     </owl:Class>
@@ -4008,7 +4052,8 @@ To address these gaps, this thesis introduces M150-Onto, a novel ontology design
 
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Component">
-        <rdfs:comment xml:lang="en">A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:comment xml:lang="en">A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects. Aligned with geo:Feature of GeoSPARQL 1.1: a component is a feature whose geometry is given by geometry objects.</rdfs:comment>
         <rdfs:label xml:lang="en">Component</rdfs:label>
         <rdfs:label xml:lang="de">Komponente</rdfs:label>
     </owl:Class>
@@ -4226,9 +4271,10 @@ Individuals for geometric points are labelled with the template:
 
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#GeometryObject">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Geometry"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/m150-onto#Geometry"/>
         <owl:disjointWith rdf:resource="https://w3id.org/m150-onto#GeometryPoint"/>
-        <rdfs:comment xml:lang="en">A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape. Aligned with geo:Geometry of GeoSPARQL 1.1 (GO003: point, line, polygon, circular arc or area). The coordinates are kept as geometry points (GP), not as a WKT or GML literal (geo:asWKT), so GeoSPARQL spatial functions do not apply to them directly.</rdfs:comment>
         <rdfs:isDefinedBy>DWA-M 150</rdfs:isDefinedBy>
         <rdfs:label xml:lang="de">Geometrieobjekt</rdfs:label>
         <rdfs:label xml:lang="en">Geometry object</rdfs:label>
@@ -4536,9 +4582,10 @@ Individuals for geometric points are labelled with the template:
 
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Organization">
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/m150-onto#Agent"/>
         <owl:disjointWith rdf:resource="https://w3id.org/m150-onto#Person"/>
-        <rdfs:comment xml:lang="en">An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole.</rdfs:comment>
+        <rdfs:comment xml:lang="en">An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole. Aligned with foaf:Organization.</rdfs:comment>
         <rdfs:label xml:lang="de">Organisation</rdfs:label>
         <rdfs:label xml:lang="en">Organization</rdfs:label>
     </owl:Class>
@@ -4575,8 +4622,9 @@ Individuals for geometric points are labelled with the template:
 
 
     <owl:Class rdf:about="https://w3id.org/m150-onto#Person">
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/m150-onto#Agent"/>
-        <rdfs:comment xml:lang="en">A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole. Aligned with foaf:Person.</rdfs:comment>
         <rdfs:label xml:lang="de">Person</rdfs:label>
         <rdfs:label xml:lang="en">Person</rdfs:label>
     </owl:Class>

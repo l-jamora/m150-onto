@@ -94,9 +94,13 @@ This section provides details for each class and property defined by M150-Onto.
   <h3>Agent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/m150-onto#Agent</p>
   <div class="comment">
-   <span class="markdown">An actor named in the inspection data: either a person or an organization. Its function is given with hasRole.</span>
+   <span class="markdown">An actor named in the inspection data: either a person or an organization. Its function is given with hasRole. Aligned with foaf:Agent.</span>
   </div>
   <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="http://xmlns.com/foaf/0.1/Agent" target="_blank" title="http://xmlns.com/foaf/0.1/Agent">Agent</a> <sup class="type-c" title="class">c</sup>
+   </dd>
    <dt>has sub-classes</dt>
    <dd>
     <a href="#Organization" title="https://w3id.org/m150-onto#Organization">Organization</a> <sup class="type-c" title="class">c</sup>, <a href="#Person" title="https://w3id.org/m150-onto#Person">Person</a> <sup class="type-c" title="class">c</sup>
@@ -447,9 +451,13 @@ This section provides details for each class and property defined by M150-Onto.
   <h3>Component<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/m150-onto#Component</p>
   <div class="comment">
-   <span class="markdown">A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects.</span>
+   <span class="markdown">A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects. Aligned with geo:Feature of GeoSPARQL 1.1: a component is a feature whose geometry is given by geometry objects.</span>
   </div>
   <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="http://www.opengis.net/ont/geosparql#Feature" target="_blank" title="http://www.opengis.net/ont/geosparql#Feature">Feature</a> <sup class="type-c" title="class">c</sup>
+   </dd>
    <dt>has sub-classes</dt>
    <dd>
     <a href="#Node" title="https://w3id.org/m150-onto#Node">Node</a> <sup class="type-c" title="class">c</sup>, <a href="#PipeSection" title="https://w3id.org/m150-onto#PipeSection">Pipe section</a> <sup class="type-c" title="class">c</sup>
@@ -871,7 +879,7 @@ This section provides details for each class and property defined by M150-Onto.
   <h3>Geometry object<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/m150-onto#GeometryObject</p>
   <div class="comment">
-   <span class="markdown">A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape.</span>
+   <span class="markdown">A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape. Aligned with geo:Geometry of GeoSPARQL 1.1 (GO003: point, line, polygon, circular arc or area). The coordinates are kept as geometry points (GP), not as a WKT or GML literal (geo:asWKT), so GeoSPARQL spatial functions do not apply to them directly.</span>
   </div>
   <dl class="definedBy">
    <dt>Is defined by</dt>
@@ -880,7 +888,7 @@ This section provides details for each class and property defined by M150-Onto.
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#Geometry" title="https://w3id.org/m150-onto#Geometry">Geometry</a> <sup class="type-c" title="class">c</sup>
+    <a href="http://www.opengis.net/ont/geosparql#Geometry" target="_blank" title="http://www.opengis.net/ont/geosparql#Geometry">Geometry</a> <sup class="type-c" title="class">c</sup>, <a href="#Geometry" title="https://w3id.org/m150-onto#Geometry">Geometry</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in domain of</dt>
    <dd>
@@ -1547,12 +1555,12 @@ This section provides details for each class and property defined by M150-Onto.
   <h3>Organization<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/m150-onto#Organization</p>
   <div class="comment">
-   <span class="markdown">An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole.</span>
+   <span class="markdown">An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole. Aligned with foaf:Organization.</span>
   </div>
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#Agent" title="https://w3id.org/m150-onto#Agent">Agent</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Agent" title="https://w3id.org/m150-onto#Agent">Agent</a> <sup class="type-c" title="class">c</sup>, <a href="http://xmlns.com/foaf/0.1/Organization" target="_blank" title="http://xmlns.com/foaf/0.1/Organization">Organization</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in range of</dt>
    <dd>
@@ -1626,12 +1634,12 @@ This section provides details for each class and property defined by M150-Onto.
   <h3>Person<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/m150-onto#Person</p>
   <div class="comment">
-   <span class="markdown">A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole.</span>
+   <span class="markdown">A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole. Aligned with foaf:Person.</span>
   </div>
   <dl class="description">
    <dt>has super-classes</dt>
    <dd>
-    <a href="#Agent" title="https://w3id.org/m150-onto#Agent">Agent</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Agent" title="https://w3id.org/m150-onto#Agent">Agent</a> <sup class="type-c" title="class">c</sup>, <a href="http://xmlns.com/foaf/0.1/Person" target="_blank" title="http://xmlns.com/foaf/0.1/Person">Person</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>is in domain of</dt>
    <dd>
@@ -3053,14 +3061,14 @@ This section provides details for each class and property defined by M150-Onto.
   <h3>has geometry object<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/m150-onto#hasGeometryObject</p>
   <div class="comment">
-   <span class="markdown">Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive.</span>
+   <span class="markdown">Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive. Aligned with geo:hasGeometry of GeoSPARQL 1.1.</span>
   </div>
   <div class="description">
    <p><strong>has characteristics: </strong> asymmetric, irreflexive</p>
    <dl>
     <dt>has super-properties</dt>
     <dd>
-     <a href="#renderedBy" title="https://w3id.org/m150-onto#renderedBy">rendered by</a> <sup class="type-op" title="object property">op</sup>
+     <a href="http://www.opengis.net/ont/geosparql#hasGeometry" target="_blank" title="http://www.opengis.net/ont/geosparql#hasGeometry">has Geometry</a> <sup class="type-op" title="object property">op</sup>, <a href="#renderedBy" title="https://w3id.org/m150-onto#renderedBy">rendered by</a> <sup class="type-op" title="object property">op</sup>
     </dd>
     <dt>has domain</dt>
     <dd>

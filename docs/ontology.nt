@@ -1,5 +1,5 @@
 <https://w3id.org/m150-onto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/m150-onto/0.9.1> .
+<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/m150-onto/0.10.0> .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/abstract> "Underground sewage infrastructure maintenance faces challenges due to fragmented, analog asset data, hindering effective real-time monitoring and predictive maintenance. While digital twins offer promising technological potential, their practical implementation is constrained by complex data integration challenges. Ontologies emerge as a critical approach to establish data relationships, providing a structured framework for bridging these systemic information gaps.\n\nTo address these gaps, this thesis introduces M150-Onto, a novel ontology designed to enhance the data management of sewage infrastructure by aligning with German regulatory frameworks and supporting interoperability among diverse data sources. This work explores an ontological approach with a particular focus on enabling more efficient querying and reasoning capabilities, allowing for advanced data retrieval and automated inference to support sewer infrastructure data management. M150-Onto is developed and tested within Protégé, demonstrating its potential to improve data accessibility, integration, and predictive maintenance strategies. By identifying the strengths and limitations of current ontological frameworks and proposing M150-Onto as a targeted solution, this research contributes to the digital transformation of sewage infrastructure management. The emphasis on efficient querying and reasoning enhances data-driven decision-making and sustainable maintenance strategies, addressing the critical need for improved infrastructure management amidst growing urbanization and environmental pressures." .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/bibliographicCitation> "Jamora, L. (2026). M150-Onto. Zenodo. https://doi.org/10.5281/zenodo.24711762" .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/contributor> "Raquel Valles (https://orcid.org/0009-0009-1744-1658)" .
@@ -8,7 +8,7 @@
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/description> "An OWL ontology of the DWA-M 150 data exchange format for the condition assessment of drain and sewer systems (Type B). It models pipe sections and nodes, their inspection and condition reports, the reference tables and the related geometry, people and media as classes, properties and named individuals, and is the target vocabulary of the OntoParser, which converts DWA-M 150 XML files into OWL individuals. It is imported by SDCO, the Sewer Damage Classification Ontology."@en .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/issued> "2025-08-08"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/" .
-<https://w3id.org/m150-onto> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/m150-onto> <http://purl.org/dc/terms/modified> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/publisher> "Institute of Construction Management, Digital Engineering and Robotics in Construction (ICoM), RWTH Aachen University"@en .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/source> "DWA-M 150 (April 2010, corrected version November 2018): Datenaustauschformat für die Zustandserfassung von Entwässerungssystemen. DWA Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall e. V." .
 <https://w3id.org/m150-onto> <http://purl.org/dc/terms/title> "M150-Onto" .
@@ -17,8 +17,8 @@
 <https://w3id.org/m150-onto> <http://purl.org/vocab/vann/preferredNamespacePrefix> "m150onto" .
 <https://w3id.org/m150-onto> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/m150-onto#"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
 <https://w3id.org/m150-onto> <http://www.w3.org/2000/01/rdf-schema#label> "M150-Onto"@en .
-<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#priorVersion> <https://w3id.org/m150-onto/0.9.0> .
-<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionInfo> "0.9.1" .
+<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#priorVersion> <https://w3id.org/m150-onto/0.9.1> .
+<https://w3id.org/m150-onto> <http://www.w3.org/2002/07/owl#versionInfo> "0.10.0" .
 <https://w3id.org/m150-onto> <http://xmlns.com/foaf/0.1/logo> <https://l-jamora.github.io/m150-onto/logo.png> .
 # 
 # 
@@ -374,6 +374,9 @@
 # #################################################################
 # 
 # 
+# http://www.opengis.net/ont/geosparql#hasGeometry
+<http://www.opengis.net/ont/geosparql#hasGeometry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+# 
 # https://w3id.org/m150-onto#connectedWith
 <https://w3id.org/m150-onto#connectedWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/m150-onto#connectedWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#SymmetricProperty> .
@@ -603,12 +606,13 @@
 # 
 # https://w3id.org/m150-onto#hasGeometryObject
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.opengis.net/ont/geosparql#hasGeometry> .
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/m150-onto#renderedBy> .
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AsymmetricProperty> .
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#IrreflexiveProperty> .
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/m150-onto#Component> .
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/m150-onto#GeometryObject> .
-<https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#comment> "Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive."@en .
+<https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#comment> "Object property linking a component to one of its geometry objects (GO record). Sub-property of renderedBy. It is the record link only; the fields of the geometry object are given with the sub-properties of hasGeometryObjectData. Characteristics: asymmetric and irreflexive. Aligned with geo:hasGeometry of GeoSPARQL 1.1."@en .
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#label> "has geometry object"@en .
 <https://w3id.org/m150-onto#hasGeometryObject> <http://www.w3.org/2000/01/rdf-schema#label> "hatGeometrieobjekt"@de .
 # 
@@ -2333,9 +2337,25 @@
 # #################################################################
 # 
 # 
+# http://www.opengis.net/ont/geosparql#Feature
+<http://www.opengis.net/ont/geosparql#Feature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.opengis.net/ont/geosparql#Geometry
+<http://www.opengis.net/ont/geosparql#Geometry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://xmlns.com/foaf/0.1/Agent
+<http://xmlns.com/foaf/0.1/Agent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://xmlns.com/foaf/0.1/Organization
+<http://xmlns.com/foaf/0.1/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
 # https://w3id.org/m150-onto#Agent
 <https://w3id.org/m150-onto#Agent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/m150-onto#Agent> <http://www.w3.org/2000/01/rdf-schema#comment> "An actor named in the inspection data: either a person or an organization. Its function is given with hasRole."@en .
+<https://w3id.org/m150-onto#Agent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Agent> .
+<https://w3id.org/m150-onto#Agent> <http://www.w3.org/2000/01/rdf-schema#comment> "An actor named in the inspection data: either a person or an organization. Its function is given with hasRole. Aligned with foaf:Agent."@en .
 <https://w3id.org/m150-onto#Agent> <http://www.w3.org/2000/01/rdf-schema#label> "Agent"@en .
 <https://w3id.org/m150-onto#Agent> <http://www.w3.org/2000/01/rdf-schema#label> "Akteur"@de .
 # 
@@ -2437,7 +2457,8 @@
 # 
 # https://w3id.org/m150-onto#Component
 <https://w3id.org/m150-onto#Component> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/m150-onto#Component> <http://www.w3.org/2000/01/rdf-schema#comment> "A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects."@en .
+<https://w3id.org/m150-onto#Component> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Feature> .
+<https://w3id.org/m150-onto#Component> <http://www.w3.org/2000/01/rdf-schema#comment> "A physical asset of a sewer network as described in DWA-M 150: either a pipe section or a node. Components are the subjects of inspection reports and of geometry objects. Aligned with geo:Feature of GeoSPARQL 1.1: a component is a feature whose geometry is given by geometry objects."@en .
 <https://w3id.org/m150-onto#Component> <http://www.w3.org/2000/01/rdf-schema#label> "Component"@en .
 <https://w3id.org/m150-onto#Component> <http://www.w3.org/2000/01/rdf-schema#label> "Komponente"@de .
 # 
@@ -2562,9 +2583,10 @@
 # 
 # https://w3id.org/m150-onto#GeometryObject
 <https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.opengis.net/ont/geosparql#Geometry> .
 <https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/m150-onto#Geometry> .
 <https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/m150-onto#GeometryPoint> .
-<https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2000/01/rdf-schema#comment> "A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape."@en .
+<https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2000/01/rdf-schema#comment> "A geometry object (GO) that renders a pipe section or a node and groups the geometry points that describe its shape. Aligned with geo:Geometry of GeoSPARQL 1.1 (GO003: point, line, polygon, circular arc or area). The coordinates are kept as geometry points (GP), not as a WKT or GML literal (geo:asWKT), so GeoSPARQL spatial functions do not apply to them directly."@en .
 <https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "DWA-M 150" .
 <https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2000/01/rdf-schema#label> "Geometrieobjekt"@de .
 <https://w3id.org/m150-onto#GeometryObject> <http://www.w3.org/2000/01/rdf-schema#label> "Geometry object"@en .
@@ -2752,9 +2774,10 @@
 # 
 # https://w3id.org/m150-onto#Organization
 <https://w3id.org/m150-onto#Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/m150-onto#Organization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Organization> .
 <https://w3id.org/m150-onto#Organization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/m150-onto#Agent> .
 <https://w3id.org/m150-onto#Organization> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/m150-onto#Person> .
-<https://w3id.org/m150-onto#Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole."@en .
+<https://w3id.org/m150-onto#Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "An organization named in the inspection data, such as the inspecting company. Its function is given with hasRole. Aligned with foaf:Organization."@en .
 <https://w3id.org/m150-onto#Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organisation"@de .
 <https://w3id.org/m150-onto#Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organization"@en .
 # 
@@ -2776,8 +2799,9 @@
 # 
 # https://w3id.org/m150-onto#Person
 <https://w3id.org/m150-onto#Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/m150-onto#Person> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://xmlns.com/foaf/0.1/Person> .
 <https://w3id.org/m150-onto#Person> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/m150-onto#Agent> .
-<https://w3id.org/m150-onto#Person> <http://www.w3.org/2000/01/rdf-schema#comment> "A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole."@en .
+<https://w3id.org/m150-onto#Person> <http://www.w3.org/2000/01/rdf-schema#comment> "A natural person named in the inspection data, such as an inspector, a site manager, a reporter or an assessor. Their function is given with hasRole. Aligned with foaf:Person."@en .
 <https://w3id.org/m150-onto#Person> <http://www.w3.org/2000/01/rdf-schema#label> "Person"@de .
 <https://w3id.org/m150-onto#Person> <http://www.w3.org/2000/01/rdf-schema#label> "Person"@en .
 # 
