@@ -1609,7 +1609,7 @@
     "@value" : "Jamora, L. (2026). M150-Onto. Zenodo. https://doi.org/10.5281/zenodo.24711762"
   } ],
   "http://purl.org/dc/terms/contributor" : [ {
-    "@value" : "Raquel Valles (https://orcid.org/0009-0009-1744-1658)"
+    "@value" : "Raquel Valles Gómez (https://orcid.org/0009-0009-1744-1658)"
   } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -1631,7 +1631,7 @@
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-12-05"
+    "@value" : "2026-12-08"
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@language" : "en",
@@ -1661,13 +1661,13 @@
     "@value" : "M150-Onto"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://w3id.org/m150-onto/0.9.1"
-  } ],
-  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
     "@id" : "https://w3id.org/m150-onto/0.10.0"
   } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "https://w3id.org/m150-onto/0.10.1"
+  } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.10.0"
+    "@value" : "0.10.1"
   } ],
   "http://xmlns.com/foaf/0.1/logo" : [ {
     "@id" : "https://l-jamora.github.io/m150-onto/logo.png"
