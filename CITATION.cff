@@ -8,8 +8,8 @@ authors:
     given-names: Luis
     affiliation: RWTH Aachen University
     orcid: "https://orcid.org/0009-0007-7722-7798"
-version: 0.10.0
-date-released: 2026-12-05
+version: 0.10.1
+date-released: 2026-12-08
 doi: 10.5281/zenodo.24711762
 license: CC-BY-4.0
 repository-code: "https://github.com/l-jamora/m150-onto"

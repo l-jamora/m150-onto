@@ -6,6 +6,14 @@ All notable changes to M150-Onto are documented here. This project follows [Sema
 
 ## [Unreleased]
 
+## [0.10.1] — 2026-12-08
+
+Patch release: contributor metadata. No change to classes, properties or individuals.
+
+### Changed
+- `dcterms:contributor` gives the full name, Raquel Valles Gómez (ORCID unchanged); the OntoParser banner uses the same name.
+- WIDOCO documentation in `docs/` rebuilt for 0.10.1.
+
 ## [0.10.0] — 2026-12-05
 
 Minor release: alignments with FOAF and GeoSPARQL 1.1. No existing class, property or individual changed its IRI; parsed data stays valid.
