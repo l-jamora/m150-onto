@@ -21,7 +21,7 @@ MASCOT = r"""
 
 _DESCRIPTION = "DWA M 150 XML -> OWL parser for the M150-Onto ontology"
 _CREDIT_LINE = (
-    "Developed by Luis Jamora and Raquel Valles, as part of the KaSyTwin Project."
+    "Developed by Luis Jamora and Raquel Valles Gómez, as part of the KaSyTwin Project."
 )
 
 
